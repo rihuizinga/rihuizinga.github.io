@@ -1,0 +1,28 @@
+---
+import Arrow from './Arrow.astro';
+const { project } = Astro.props;
+const d = project.data;
+const ribbon = (d.ribbons.length ? d.ribbons : d.tags);
+const repeat = (arr: string[]) => Array.from({ length: 6 }, () => arr).flat();
+---
+<div class="stack__item">
+  <div class="ribbons" data-color={d.ribbonColor} aria-hidden="true">
+    <div class="ribbon ribbon--1 marquee" style="--speed:38s">
+      <div class="marquee__track">{repeat(ribbon).map((t) => <span>{t}</span>)}</div>
+      <div class="marquee__track">{repeat(ribbon).map((t) => <span>{t}</span>)}</div>
+    </div>
+    <div class="ribbon ribbon--2 marquee reverse" style="--speed:44s">
+      <div class="marquee__track">{repeat([...ribbon].reverse()).map((t) => <span>{t}</span>)}</div>
+      <div class="marquee__track">{repeat([...ribbon].reverse()).map((t) => <span>{t}</span>)}</div>
+    </div>
+  </div>
+  <a class="work-card" href={`/projects/${project.id}`}>
+    <div class="work-card__img"><img src={d.cover} alt={d.title} loading="lazy" /></div>
+    <div class="work-card__body">
+      <h3>{d.title}</h3>
+      <p>{d.cardSummary ?? d.summary}</p>
+      <div class="chips">{d.tags.map((t: string) => <span class="chip">{t}</span>)}</div>
+      <span class="round-btn"><Arrow size={18} /></span>
+    </div>
+  </a>
+</div>

@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+
+const work = [
+  {
+    logo: '/images/logos/miniclip.png', name: 'Miniclip Netherlands', role: 'UI/UX Designer', date: 'Mar 2022 – Present',
+    roles: [{ t: 'Medior Designer', d: 'Mar 2025 – Present' }, { t: 'Junior Designer', d: 'Mar 2022 – Mar 2025' }],
+  },
+  { logo: '/images/logos/manualise.png', name: 'Manualise', role: 'Technical writer & illustrator', date: 'May 2019 to Aug 2019', roles: [] },
+];
+const education = [
+  { logo: '/images/logos/tudelft.png', name: 'Bachelor of Industrial Design Engineering', role: 'TU Delft (Industrial Design)', date: 'Sep 2017 – Nov 2021' },
+  { logo: '/images/logos/tudelft.png', name: 'Minor House Of The Future', role: 'TU Delft (Architecture)', date: 'Sep 2019 – Mar 2020' },
+];
+const skills = [
+  { t: 'User Interface', items: ['Product Design', 'Wireframing', 'Prototyping', 'Design Systems', 'Figma', 'Adobe Creative Cloud', 'Claude', 'ChatGPT'] },
+  { t: 'User Research and Strategy', items: ['Usability Testing', 'Surveys', 'User Interviews'] },
+  { t: 'Data & Validation', items: ['A/B Testing', 'Product Analytics', 'KPI Analysis'] },
+];
+const hobbies = [
+  ['fitness', 'Fitness'], ['designing', 'Designing'], ['traveling', 'Traveling'],
+  ['singing', 'Singing'], ['gaming', 'Gaming'], ['photography', 'Photography'],
+];
+---
+<Base title="About" description="Product Designer with 4+ years of experience in UI design, design systems, and web design. Focused on creating intuitive interfaces and scalable systems that bridge design and development.">
+  <section class="frame about-hero">
+    <div class="about-card" data-reveal="scale">
+      <div class="ph"><img src="/images/misc/portrait.jpg" alt="Portret van Rachelle Huizinga" /></div>
+      <div class="t">
+        <p class="hello" data-reveal="letters">Hello!</p>
+        <h1 data-reveal="letters">I'm Rachelle Huizinga.</h1>
+        <h2 data-reveal="letters">A Product Designer</h2>
+      </div>
+      <svg class="stripes" viewBox="0 0 140 320" fill="none" aria-hidden="true">
+        {Array.from({ length: 9 }, (_, i) => (
+          <path d={`M${20 + i * 3} ${18 + i * 34} C ${70} ${6 + i * 34}, ${120} ${28 + i * 34}, ${140} ${20 + i * 34}`} stroke="#f39a4f" stroke-width="15" stroke-linecap="round" opacity={0.9} />
+        ))}
+      </svg>
+    </div>
+    <p class="about-intro" data-scroll-text>
+      Product Designer with over 4 years of experience designing digital products for iOS, Android, and web. Specialized in end-to-end product design, UX/UI, research, and data-driven optimization. I combine product strategy with close collaboration with developers and data analysts, while improving workflows through automation powered by AI.
+    </p>
+  </section>
+
+  <section class="frame about-block">
+    <div class="panel">
+      <h3 data-reveal="letters">Work Experience</h3>
+      {work.map((w, i) => (
+        <div class="xp" data-reveal="up" style={`--d:${i * 120}ms`}>
+          <img src={w.logo} alt="" loading="lazy" />
+          <div><h5>{w.name}</h5><div class="sub">{w.role}</div></div>
+          <div class="date">{w.date}</div>
+          {w.roles.length > 0 && (
+            <div class="roles">
+              {w.roles.map((r) => <div class="role"><b>{r.t}</b><span>{r.d}</span></div>)}
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  </section>
+  <div class="frame about-gap"></div>
+
+  <section class="frame about-block">
+    <div class="panel">
+      <h3 data-reveal="letters">Education</h3>
+      {education.map((w, i) => (
+        <div class="xp" data-reveal="up" style={`--d:${i * 120}ms`}>
+          <img src={w.logo} alt="" loading="lazy" />
+          <div><h5>{w.name}</h5><div class="sub">{w.role}</div></div>
+          <div class="date">{w.date}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <div class="frame about-gap"></div>
+
+  <section class="frame about-block">
+    <div class="panel">
+      <h3 data-reveal="letters">Core Skills</h3>
+      {skills.map((s, i) => (
+        <details class="acc" data-reveal="up" style={`--d:${i * 100}ms`}>
+          <summary>{s.t}<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6l5 5 5-5"/></svg></summary>
+          <div class="body"><div><div class="pills">{s.items.map((it) => <span>{it}</span>)}</div></div></div>
+        </details>
+      ))}
+    </div>
+  </section>
+  <div class="frame about-gap"></div>
+
+  <section class="frame about-block" style="border-bottom:1px solid var(--line)">
+    <div class="panel">
+      <h3 data-reveal="letters">My Hobbies</h3>
+      <div class="hobbies marquee fade-edges" style="--speed:28s">
+        {[0, 1].map((k) => (
+          <div class="marquee__track" aria-hidden={k === 1 ? 'true' : undefined}>
+            {hobbies.map(([f, t]) => <div class="hobby"><div><img src={`/images/hobbies/${f}.png`} alt="" loading="lazy" /></div><span>{t}</span></div>)}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

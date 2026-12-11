@@ -1,0 +1,214 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import WorkCard from '../components/WorkCard.astro';
+import { site } from '../data/site';
+
+const projects = (await getCollection('projects'))
+  .filter((p) => p.data.featured)
+  .sort((a, b) => a.data.order - b.data.order);
+
+const skills = ['Product Strategy', 'UI / UX Design', 'User Research', 'Prototyping', 'Design Systems', 'A/B Testing', 'Automation'];
+
+const words = [
+  { word: 'Motivate', color: '#1c6ffa' },
+  { word: 'Simplify', color: '#ea6c11' },
+  { word: 'Scale', color: '#00a825' },
+];
+
+const how = [
+  { t: 'Product Thinking', d: 'I turn complex problems into clear product opportunities, balancing user needs, business goals and technical constraints.', icon: 'brain' },
+  { t: 'UX & Interaction Design', d: 'I structure complex flows and information into intuitive experiences, from early concepts and wireframes to detailed interactions.', icon: 'phone' },
+  { t: 'Research & Validation', d: 'I incorporate user research, usability testing, competitor insights, A/B testing product data to understand problems and validate decisions.', icon: 'chart' },
+  { t: 'UI & Prototyping', d: 'I translate concepts into polished interfaces and interactive prototypes that make ideas tangible and easy to evaluate.', icon: 'cursor' },
+  { t: 'Tools & Automation', d: 'I look beyond the product itself, using AI to write scripts and automate repetitive work and help teams work more efficiently.', icon: 'bolt' },
+  { t: 'Design Systems', d: 'I create reusable components and tokens that improve consistency across platforms and make designs easy to scale.', icon: 'grid' },
+];
+
+const icons: Record<string, string> = {
+  brain: '<path d="M9 4.5a3 3 0 0 0-3 3 3 3 0 0 0-1.5 5.6A3 3 0 0 0 9 17.5V4.5zM15 4.5a3 3 0 0 1 3 3 3 3 0 0 1 1.5 5.6 3 3 0 0 1-4.5 4.4V4.5zM9 4.5a3 3 0 0 1 6 0M9 17.5a3 3 0 0 0 6 0M6 10h3M15 10h3M12 8v8"/>',
+  phone: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 6h4M11 18h2"/>',
+  chart: '<rect x="4" y="4" width="16" height="12" rx="1"/><path d="M9 13v-3M12 13V8M15 13v-5M8 20l2-4M16 20l-2-4M12 4V2"/>',
+  cursor: '<path d="M5 3l14 7-6 2-2 6z"/><path d="M13 12l5 5"/>',
+  bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  grid: '<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><circle cx="16.5" cy="16.5" r="3.5"/>',
+};
+
+const toolIcons = [
+  ['figma.png', 'Figma'], ['illustrator.png', 'Adobe Illustrator'], ['photoshop.webp', 'Adobe Photoshop'],
+  ['claude.png', 'Claude'], ['notion.webp', 'Notion'], ['after-effects.png', 'After Effects'],
+  ['miro.png', 'Miro'], ['jira.webp', 'Jira'], ['chatgpt.png', 'ChatGPT'],
+];
+const toolCards = [
+  { img: 'figma.png', t: 'Figma', d: 'Expert-level UI/UX design, prototyping, auto-layout, component libraries and design systems.' },
+  { img: 'adobe-cc.png', t: 'Adobe Creative Suite', d: 'Illustrator for branding, Photoshop for editing, After Effects for motion and micro-interactions.' },
+  { img: 'claude.png', t: 'Claude', d: 'Used to develop scripts and automate repetitive production workflows, including Photoshop scripting and other design-related tasks.' },
+];
+const langs = [['Dutch - native', 100], ['English - advanced', 90], ['Spanish - good', 63], ['French - basic', 30]];
+const steps = ['Research', 'Design', 'Ship', 'Measure', 'Iterate'];
+---
+<Base title="Rachelle Huizinga — Product Designer Portfolio">
+  <!-- HERO -->
+  <section class="frame">
+    <div class="hero">
+      <div class="hero__text">
+        <h1 class="kicker" data-reveal="letters">Product Designer</h1>
+        <h2 class="h-xl">
+          <span data-reveal="letters" style="display:block;max-width:7em">I create designs that</span>
+          <span class="typewriter" data-typewriter={JSON.stringify(words)}><span class="txt"></span><span class="caret"></span></span>
+        </h2>
+        <p data-reveal="up" style="--d:500ms">Product Designer with 4+ years of experience at OSM turning complex challenges into intuitive, rewarding user experiences — while building systems and automations that help teams work smarter.</p>
+        <a class="btn" href={site.resume} target="_blank" rel="noopener" data-reveal="up" style="--d:700ms">Open Resume <Arrow /></a>
+        <div class="hero__glow" aria-hidden="true"></div>
+      </div>
+      <div class="hero__photo" data-pixels>
+        <img src="/images/misc/portrait.jpg" alt="Portret van Rachelle Huizinga" fetchpriority="high" />
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><div class="num"><span data-count data-from="1" data-to="4"></span><em>+</em></div><div class="lbl">Years at OSM</div></div>
+        <div class="stat"><div class="num"><span data-count data-from="1" data-to="3" data-delay="150"></span></div><div class="lbl">Platforms</div></div>
+        <div class="stat"><div class="num">&gt;<span data-count data-from="1" data-to="3" data-delay="300"></span><em>M</em></div><div class="lbl">Monthly users</div></div>
+      </div>
+    </div>
+    <div class="skills-band marquee" style="--speed:45s" aria-label={skills.join(', ')}>
+      <div class="marquee__track">{skills.map((s) => <div class="item">{s}</div>)}</div>
+      <div class="marquee__track" aria-hidden="true">{skills.map((s) => <div class="item">{s}</div>)}</div>
+    </div>
+  </section>
+
+  <!-- HOW I WORK -->
+  <section class="frame section how" style="border-top:1px solid var(--line)">
+    <div class="inner">
+      <div class="how__head">
+        <div>
+          <div class="kicker" data-reveal="letters">How I Work</div>
+          <h2 class="h-lg" data-reveal="letters" style="margin-top:6px">From complex problems to thoughtful products.</h2>
+        </div>
+        <div class="how__shapes" aria-hidden="true">
+          <div class="shape shape--a" data-parallax="-0.12" data-rotate="4"><img src="/images/misc/shape-cubes.png" alt="" /></div>
+          <div class="shape shape--b" data-parallax="-0.2" data-rotate="-20"><img src="/images/misc/shape-star.png" alt="" /></div>
+        </div>
+      </div>
+      <div class="how__grid">
+        {how.map((h, i) => (
+          <div class="how__card" data-reveal="up" style={`--d:${(i % 3) * 120}ms`}>
+            <div class="icon-box"><i></i><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" set:html={icons[h.icon]} /></div>
+            <h3>{h.t}</h3>
+            <p>{h.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORKS -->
+  <section class="frame section works">
+    <div class="works__head">
+      <div class="kicker" data-reveal="letters">Portfolio</div>
+      <h2 class="h-lg" data-reveal="letters">Selected Works</h2>
+    </div>
+    <div class="stack">
+      {projects.map((p) => <WorkCard project={p} />)}
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="frame section dark tools" style="border-color:var(--dark-line)">
+    <div class="inner">
+      <div class="tools__head">
+        <div>
+          <div class="eyebrow" data-reveal="letters">Expertise</div>
+          <h2 class="h-lg" data-reveal="letters">I’m skilled in<br />the tools that matter.</h2>
+        </div>
+        <div class="tool-icons marquee fade-edges" style="--speed:30s">
+          <div class="marquee__track">{toolIcons.map(([f, a]) => <img src={`/images/tools/${f}`} alt={a} loading="lazy" />)}</div>
+          <div class="marquee__track" aria-hidden="true">{toolIcons.map(([f]) => <img src={`/images/tools/${f}`} alt="" loading="lazy" />)}</div>
+        </div>
+      </div>
+      <div class="tools__grid">
+        {toolCards.map((c, i) => (
+          <div class="tool-card" data-reveal="up" style={`--d:${i * 120}ms`}>
+            <img src={`/images/tools/${c.img}`} alt="" loading="lazy" />
+            <h3>{c.t}</h3>
+            <p>{c.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO -->
+  <section class="frame section bento-wrap">
+    <div class="bento">
+      <div class="b-photo" data-reveal="scale"><img src="/images/misc/portrait.jpg" alt="" loading="lazy" /></div>
+      <div class="b-ds">
+        <h3>Design Systems</h3>
+        <div class="mini marquee fade-edges" style="--speed:16s">
+          {[0, 1].map(() => (
+            <div class="marquee__track">
+              <figure>
+                <svg width="48" height="44" viewBox="0 0 48 44"><circle cx="17" cy="16" r="12" fill="#7ad36b" opacity=".9"/><circle cx="31" cy="16" r="12" fill="#7aa2f7" opacity=".9"/><circle cx="24" cy="28" r="12" fill="#f0645c" opacity=".9"/></svg>
+                <figcaption>FOUNDATIONS</figcaption>
+              </figure>
+              <figure>
+                <svg width="52" height="44" viewBox="0 0 52 44"><rect x="2" y="10" width="44" height="20" rx="3" fill="#c9d4fb"/><path d="M36 22l12 6-5 2-2 5z" fill="#7c8cf5"/></svg>
+                <figcaption>COMPONENTS</figcaption>
+              </figure>
+              <figure>
+                <svg width="48" height="44" viewBox="0 0 48 44"><rect x="4" y="4" width="40" height="14" rx="3" fill="#9fb4f8"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#9fb4f8"/><rect x="4" y="30" width="26" height="4" rx="2" fill="#9fb4f8"/></svg>
+                <figcaption>PATTERNS</figcaption>
+              </figure>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="b-auto" data-reveal="up">
+        <svg class="cursor" width="22" height="24" viewBox="0 0 22 24" fill="#fff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"><path d="M2 2l18 10-8 2-4 8z"/></svg>
+        <h3>Automation</h3>
+        <p>Why repeat a task when I can automate it — faster and more reliably?</p>
+      </div>
+      <div class="b-exp">
+        <div class="eyebrow">Experience</div>
+        <div class="laurel">
+          <svg width="60" height="112" viewBox="0 0 60 112" fill="#e8a43a" aria-hidden="true">{Array.from({ length: 7 }, (_, i) => <ellipse cx={30 + Math.cos(2.2 + i * 0.32) * 26} cy={56 - Math.sin(2.2 + i * 0.32) * 46} rx="9" ry="4.5" transform={`rotate(${-60 + i * 22} ${30 + Math.cos(2.2 + i * 0.32) * 26} ${56 - Math.sin(2.2 + i * 0.32) * 46})`} />)}</svg>
+          <div style="text-align:center;min-width:90px">
+            <div class="num"><span data-count data-from="2" data-to="4"></span><em>+</em></div>
+            <small>Years</small>
+          </div>
+          <svg width="60" height="112" viewBox="0 0 60 112" fill="#e8a43a" style="transform:scaleX(-1)" aria-hidden="true">{Array.from({ length: 7 }, (_, i) => <ellipse cx={30 + Math.cos(2.2 + i * 0.32) * 26} cy={56 - Math.sin(2.2 + i * 0.32) * 46} rx="9" ry="4.5" transform={`rotate(${-60 + i * 22} ${30 + Math.cos(2.2 + i * 0.32) * 26} ${56 - Math.sin(2.2 + i * 0.32) * 46})`} />)}</svg>
+        </div>
+        <h4>Crafting Digital Products</h4>
+        <p>Designing user-centered web and mobile experiences for OSM.</p>
+      </div>
+      <div class="b-collab">
+        <div class="eyebrow">Collaboration</div>
+        <h4>Cross-functional Workflow</h4>
+        <p>Working closely with product and development teams.</p>
+        <div class="tag-cursor john" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="#3aa33f"><path d="M1 1l14 6-6 2-2 6z"/></svg><b>John</b></div>
+        <div class="tag-cursor olivia" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="#d14ab0"><path d="M15 1L1 7l6 2 2 6z"/></svg><b>Olivia</b></div>
+      </div>
+      <div class="b-users">
+        <div>
+          <h3>Worldwide Users</h3>
+          <p>Designing experiences used by 10M+ OSM players worldwide</p>
+        </div>
+        <div class="big"><b>&gt;</b><span data-count data-from="1" data-to="10"></span>M</div>
+      </div>
+      <div class="b-lang" data-inview>
+        <span class="glyph" aria-hidden="true">文A</span>
+        <h3>Languages</h3>
+        <div class="langs">
+          {langs.map(([l, w], i) => <div class="lang"><span>{l}</span><div class="bar"><i style={`--w:${w}%;--d:${i * 150}ms`}></i></div></div>)}
+        </div>
+      </div>
+      <div class="b-data">
+        <h3>Data-Driven Design</h3>
+        <div class="steps" data-steps>
+          <span class="progress"></span>
+          {steps.map((s) => <div class="step"><i><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2"><path d="M2.5 6.5l2.2 2L9.5 3.5"/></svg></i>{s}</div>)}
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

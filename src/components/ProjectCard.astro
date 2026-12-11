@@ -1,0 +1,12 @@
+---
+const { project, i = 0 } = Astro.props;
+const d = project.data;
+---
+<a class="p-card" href={`/projects/${project.id}`} data-reveal="up" style={`--d:${i * 120}ms`}>
+  <div class="imgs">
+    <img src={d.cover} alt={d.title} loading="lazy" />
+    {d.hoverImage && <img src={d.hoverImage} alt="" loading="lazy" />}
+  </div>
+  <h3>{d.shortTitle ?? d.title}</h3>
+  <p>{d.summary}</p>
+</a>

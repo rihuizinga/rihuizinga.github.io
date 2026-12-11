@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((p) => ({ params: { slug: p.id }, props: { project: p, all: projects } }));
+}
+
+const { project, all } = Astro.props;
+const d = project.data;
+const others = all.filter((p) => p.id !== project.id).sort((a, b) => a.data.order - b.data.order).slice(0, 2);
+
+// Zet de impact-kaartjes op de plek van <!-- impact --> in de tekst.
+const impactCard = (m: { value: string; label: string }, i: number) =>
+  '<div data-reveal="up" style="--d:' + i * 120 + 'ms"><strong>' + m.value + '</strong><span>' + m.label + '</span></div>';
+const impactHtml = d.impact.length ? '<div class="impact">' + d.impact.map(impactCard).join('') + '</div>' : '';
+const html = (project.rendered?.html ?? '').replace('<!-- impact -->', impactHtml);
+---
+<Base title={d.title} description={d.summary} image={d.cover}>
+  <section class="frame">
+    <div class="case-head">
+      <div class="t">
+        <h1 data-reveal="letters">{d.title}</h1>
+        <p data-reveal="up" style="--d:300ms">{d.summary}</p>
+      </div>
+      <dl class="case-meta">
+        <div data-reveal="up" style="--d:100ms"><dt>Role</dt><dd>{d.role}</dd></div>
+        <div data-reveal="up" style="--d:200ms"><dt>Duration</dt><dd>{d.duration}</dd></div>
+        <div data-reveal="up" style="--d:300ms"><dt>Tools</dt><dd>{d.tools}</dd></div>
+        <div data-reveal="up" style="--d:400ms"><dt>Team</dt><dd>{d.team}</dd></div>
+      </dl>
+    </div>
+    <div class="case-hero"><img src={d.cover} alt={d.title} /></div>
+  </section>
+  <section class="frame section">
+    <article class="prose" set:html={html} />
+  </section>
+  {others.length > 0 && (
+    <section class="frame section recent">
+      <h2 data-reveal="letters">Recent Case Studies</h2>
+      <div class="inner cards">
+        {others.map((p, i) => <ProjectCard project={p} i={i} />)}
+      </div>
+    </section>
+  )}
+  <script is:inline>
+    // Laat de tekstblokken van het verhaal rustig invliegen.
+    document.querySelectorAll('.prose > h2, .prose > p, .prose > ul, .prose > ol, .prose .callout, .prose .stats, .prose .embed').forEach((el) => {
+      if (!el.hasAttribute('data-reveal')) el.setAttribute('data-reveal', 'up');
+    });
+  </script>
+</Base>

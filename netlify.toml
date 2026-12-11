@@ -1,0 +1,22 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Oude Framer-adressen doorsturen naar de nieuwe projectpagina's
+[[redirects]]
+  from = "/projects/munchrun---food-delivery-app-redesign"
+  to = "/projects/dailylogin"
+  status = 301
+
+[[redirects]]
+  from = "/projects/flowpay-fintech"
+  to = "/projects/osmwidgets"
+  status = 301
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

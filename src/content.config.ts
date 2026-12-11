@@ -1,0 +1,28 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const projects = defineCollection({
+  // Elk .md-bestand in src/content/projects wordt automatisch een project.
+  // Bestanden die met een _ beginnen (zoals _voorbeeld.md) worden overgeslagen.
+  loader: glob({ pattern: ['**/*.md', '!**/_*.md'], base: './src/content/projects' }),
+  schema: z.object({
+    title: z.string(),
+    shortTitle: z.string().optional(),
+    summary: z.string(),
+    cardSummary: z.string().optional(),
+    cover: z.string(),
+    hoverImage: z.string().optional(),
+    order: z.number().default(99),
+    featured: z.boolean().default(true),
+    role: z.string(),
+    duration: z.string(),
+    tools: z.string(),
+    team: z.string(),
+    tags: z.array(z.string()).default([]),
+    ribbons: z.array(z.string()).default([]),
+    ribbonColor: z.enum(['purple', 'yellow', 'green', 'pink', 'blue', 'orange']).default('purple'),
+    impact: z.array(z.object({ value: z.string(), label: z.string() })).default([]),
+  }),
+});
+
+export const collections = { projects };
