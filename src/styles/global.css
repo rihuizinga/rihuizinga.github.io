@@ -386,7 +386,8 @@ button { font: inherit; color: inherit; }
 .rotator .words span.out { opacity: 0; filter: blur(10px); transform: translateY(-16px); }
 .rotator .better { color: #3f3f3f; }
 .footer .meta { margin-top: 110px; color: #8c8c8c; font-size: 16px; }
-.footer .meta .val { color: #f2f2f2; font-size: 18px; margin-top: 4px; }
+.footer .meta .val { color: #f2f2f2; font-size: 18px; margin-top: 4px; margin-bottom: 20px; }
+.footer .meta .val a:hover { color: var(--accent, #ea6c11); }
 .socials { display: flex; gap: 12px; margin-top: 8px; margin-bottom: 40px; }
 .socials a { width: 40px; height: 40px; border-radius: 8px; background: #2c2c2c; display: grid; place-items: center; transition: background .3s, transform .4s var(--ease); }
 .socials a:hover { background: #3a3a3a; transform: translateY(-3px); }
