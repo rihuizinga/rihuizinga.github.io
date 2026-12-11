@@ -30,6 +30,12 @@ Together with my business partner I built the company. I designed the branding, 
 <div><strong>7</strong><span>Countries we've designed in</span></div>
 </div>
 
+## Branding
+
+Fedara is a high-end studio with modern, clean designs, so the brand had to feel luxurious and calm, with neutral tones. It didn't need much colour: the renders already do that job, adding colour and atmosphere. So the branding is mainly about the logo and the font.
+
+The logo is a row of houses drawn with simple lines. Hidden in those lines are the letters **D**, **R** and **F**, for Daniela, Rachelle and Fernando. You hardly notice them, but it means the logo is built on a story instead of being a generic house icon.
+
 ## One site for every kind of client
 
 The website is organised around what visitors come for:
@@ -53,6 +59,9 @@ I designed the Fedara Arquitectos branding, helped build the website with Claude
 
 ## Key choices
 
+- **Luxurious and neutral,** because the studio is high-end and its designs are modern and clean.
+- **Let the renders bring the colour,** so the brand itself stays quiet and the work stands out.
+- **A logo with a story:** the house lines hide the founders' initials D, R and F.
 - **The site is organised around what visitors come for,** finished projects, developments, construction and contact, instead of around the company.
 - **Contact goes straight to WhatsApp, email or phone,** so clients can start a project in the way they prefer.
 
