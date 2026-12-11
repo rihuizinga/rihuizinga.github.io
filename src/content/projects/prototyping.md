@@ -4,7 +4,7 @@ shortTitle: FHC Prototype & Kit
 summary: A clickable phone prototype of FHC, including onboarding, and the kit I made so colleagues can build their own features on top, or a prototype for their own game.
 cardSummary: A clickable base prototype of FHC, including onboarding, and a starter kit so colleagues can prototype their own ideas with Claude Code.
 cover: /images/prototypes/prototyping-cover.jpg
-hoverImage: /images/prototypes/fhc-roster.jpg
+hoverImage: /images/prototypes/fhc-roster-screen.jpg
 groups: [FHC]
 order: 0
 featured: true
