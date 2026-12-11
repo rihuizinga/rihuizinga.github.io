@@ -1,32 +1,89 @@
 ---
-title: From idea to prototype
-shortTitle: Prototyping with Claude Code
-summary: Three clickable prototypes that run on your own phone. I built them with Claude Code to test ideas in context, with real players, before development starts.
-cardSummary: Clickable phone prototypes for OSM, FHC and my own app Dutchlingo, built with Claude Code and tested with real users.
+title: Playable Game Prototypes & Prototype Kit
+shortTitle: Game Prototypes & Prototype Kit
+summary: Clickable phone prototypes of OSM and FHC, including onboarding, and the kit I made so colleagues can build their own features on top, or a prototype for their own game.
+cardSummary: Clickable base prototypes of OSM and FHC, including onboarding, and a starter kit so colleagues can prototype their own ideas with Claude Code.
 cover: /images/prototypes/prototyping-cover.jpg
-hoverImage: /images/prototypes/fhc-contract.jpg
+hoverImage: /images/prototypes/osm-home.jpg
 order: 0
 featured: true
 role: UX/UI Designer & Prototyper
 duration: Ongoing
-tools: Claude Code, Figma, Photoshop, ChatGPT
-team: Solo, with game designers and testers
-tags: [AI Workflow, 3 Prototypes]
+tools: Claude Code, Figma, Photoshop, GitHub Pages
+team: Solo, used by designers across the studio
+tags: [AI Workflow, Prototype Kit]
 ribbons: [Built with Claude Code, Tested on real phones]
 ribbonColor: orange
 impact:
   - { value: "40+", label: "Clickable OSM screens, rebuilt in ~9½ hours" }
-  - { value: "3", label: "User test rounds for FHC Tour Challenge" }
-  - { value: "In dev", label: "Tour Challenge, built from the prototype’s code" }
+  - { value: "2", label: "Games with a playable base prototype" }
+  - { value: "1", label: "Starter kit, now used by colleagues" }
 ---
 
 ## Why prototypes
 
 **Static mock-ups don't show how a feature feels. A working prototype does.**
 
-In Figma, a new idea lives on an empty canvas. Players never see it like that: they see it between the screens they already know, on their own phone, with their thumbs and a notch in the way. I wanted to test ideas in that context, before a single line of production code is written.
+In Figma, a new idea lives on an empty canvas. Players never see it like that: they see it between the screens they already know, on their own phone, with their thumbs and a notch in the way. I wanted designers to test ideas in that context, before a single line of production code is written.
 
-So I built a way of working with Claude Code that turns an idea or a spec into a prototype people can install like an app. You don't need to write code to do it: I stay the designer and director, Claude is the engine.
+So I rebuilt OSM and Football Head Coach as clickable phone prototypes, from the very first screen of onboarding to the home screen and beyond. They are the base that new features are built on.
+
+<div class="proto">
+<div class="proto-text" data-reveal="up">
+<span class="proto-kicker">Base prototype · Online Soccer Manager</span>
+<h3>OSM 26/27</h3>
+<p>The full start of the game: accept the terms, choose a competition and a club, sign your contract, claim your welcome gift and land on the home screen with your to-do list. From there, every main screen is clickable: line-up, training, transfer list, shop, stadium, missions and matches.</p>
+<p>It is built from screenshots of the live game as reference and more than 960 real asset files from the design drive. Colleagues now use it to work out new onboarding ideas and test them with users.</p>
+<ul class="proto-facts"><li><strong>~9½ h</strong>of work over two days</li><li><strong>40+</strong>clickable screens</li><li><strong>20+</strong>live updates</li></ul>
+</div>
+<div class="proto-demo" data-reveal="up" style="--d:150ms">
+<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/osm-prototype/" data-w="844" data-h="390">
+<div class="screen slides"><img src="/images/prototypes/osm.jpg" alt="OSM onboarding: choose a competition" loading="lazy"><img src="/images/prototypes/osm-home.jpg" alt="The OSM home screen" loading="lazy"><img src="/images/projects/matchprep-list.jpg" alt="The Match Preparation list" loading="lazy"></div>
+<button class="device-play" type="button">Play it here</button>
+</div>
+<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/osm-prototype/" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-osm.svg" alt="QR code to the OSM prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
+</div>
+</div>
+
+<div class="proto">
+<div class="proto-text" data-reveal="up">
+<span class="proto-kicker">Base prototype · Football Head Coach</span>
+<h3>FHC '27</h3>
+<p>For FHC I built the same kind of base: the onboarding where you open your head coach contract, pick a logo, name yourself and your franchise and meet your new roster, followed by the main screens of the game.</p>
+<p>Colleagues use the FHC base to work out new social ideas, such as playing with friends and clans. New features, like <a href="/projects/tourchallenge">Tour Challenge</a>, start from a copy of it.</p>
+<ul class="proto-facts"><li><strong>Onboarding</strong>contract, logo and roster</li><li><strong>Real</strong>assets from the Figma library</li><li><strong>Base</strong>for every new FHC feature</li></ul>
+</div>
+<div class="proto-demo" data-reveal="up" style="--d:150ms">
+<div class="device landscape" data-device>
+<div class="screen slides"><img src="/images/prototypes/fhc-cover.jpg" alt="FHC onboarding: the head coach contract" loading="lazy"><img src="/images/prototypes/fhc-contract.jpg" alt="Sign the contract and pick a logo" loading="lazy"><img src="/images/prototypes/fhc-roster.jpg" alt="Your new roster" loading="lazy"></div>
+</div>
+</div>
+</div>
+
+## The prototype kit
+
+**I turned the way I work into a kit, so anyone in the studio can build a prototype like this, without writing code.**
+
+The kit is a folder that Claude Code reads. You open it in the Code tab of the Claude desktop app, type *start*, and it guides you from there. It asks about your role and how technical you are, and adjusts how it explains things and what it checks for you. It never types passwords: you always sign in yourself.
+
+<div class="flow">
+<div data-reveal="up" style="--d:0ms"><b>01</b><strong>Only an idea</strong><span>Nothing built yet. Start with a simple first version and expand later.</span></div>
+<div data-reveal="up" style="--d:100ms"><b>02</b><strong>Specs or designs</strong><span>A spec, wireframes or Figma. Claude agrees the scope and flow with you.</span></div>
+<div data-reveal="up" style="--d:200ms"><b>03</b><strong>Idea + base</strong><span>Build your idea on a copy of your team's base prototype.</span></div>
+<div data-reveal="up" style="--d:300ms"><b>04</b><strong>A prototype</strong><span>HTML, a Claude artifact or a repository that you want to take further.</span></div>
+<div data-reveal="up" style="--d:400ms"><b>05</b><strong>Build, test, publish</strong><span>Real assets, a check at phone size, then GitHub Pages with an install screen.</span></div>
+</div>
+
+Inside the kit:
+
+- **START HERE:** how to begin, also in Dutch.
+- **CLAUDE.md:** short core rules, such as real assets only and nothing goes live without your OK.
+- **my-workflow.md:** your own preferences, which Claude follows every session.
+- **Guides and reference code:** details per step, an example install screen and full-screen code for phones.
+
+The kit comes as a zip and as a Claude Code plugin, so studios can install and update it from their own plugin marketplace. Together with the kit I wrote a guide, *From idea to prototype using Claude Code*, and shared the way of working in knowledge sessions.
+
+## The way of working
 
 <div class="flow">
 <div data-reveal="up" style="--d:0ms"><b>01</b><strong>Share</strong><span>A game screenshot, a PSD or a spec, plus one sentence.</span></div>
@@ -36,78 +93,18 @@ So I built a way of working with Claude Code that turns an idea or a spec into a
 <div data-reveal="up" style="--d:400ms"><b>05</b><strong>“Yes, push”</strong><span>Only then it goes live on a public link, with an install screen.</span></div>
 </div>
 
-Most rounds take minutes. Every prototype opens full screen with its own icon, keeps clear of notches and rounded corners, and gets a new version on every push so testers always see the latest build.
-
-## The prototypes
-
-<div class="proto">
-<div class="proto-text" data-reveal="up">
-<span class="proto-kicker">01 · Base prototype · Online Soccer Manager</span>
-<h3>OSM 26/27</h3>
-<p>I rebuilt the current game as a clickable phone prototype, so designers can build new ideas on top of the real screens instead of starting from an empty canvas.</p>
-<p>It is built from screenshots of the live game as reference, and more than 960 real asset files from the design drive. Designers can ask for their own copy, with its own link, to try an idea without getting in each other's way. Good ideas move back into the base.</p>
-<p>Colleagues now use it to work out new onboarding ideas and test them with users.</p>
-<ul class="proto-facts"><li><strong>~9½ h</strong>of work over two days</li><li><strong>40+</strong>clickable screens</li><li><strong>20+</strong>live updates</li></ul>
-</div>
-<div class="proto-demo" data-reveal="up" style="--d:150ms">
-<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/osm-prototype/" data-w="844" data-h="390">
-<div class="screen"><img src="/images/prototypes/osm.jpg" alt="OSM prototype: choose a competition" loading="lazy"></div>
-<button class="device-play" type="button">Play it here</button>
-</div>
-<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/osm-prototype/" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-osm.svg" alt="QR code to the OSM prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
-</div>
-</div>
-
-<div class="proto">
-<div class="proto-text" data-reveal="up">
-<span class="proto-kicker">02 · New feature · Football Head Coach</span>
-<h3>FHC Tour Challenge</h3>
-<p>Tour Challenge is a new game mode for FHC. Based on the game design specs from my colleague, I designed the whole feature myself, made the images for the comics and built the prototype.</p>
-<p>The comic images had to be approved by the NFLPA. To make those review rounds easy, I also built a small review site that shows each comic before and after, next to the feedback and the player photos.</p>
-<p>Tour Challenge is now being built by the developers. Because the prototype is real HTML, they can take over all the animations and assets directly. Colleagues also use the FHC prototype to work out new social ideas, such as playing with friends and clans.</p>
-<ul class="proto-facts"><li><strong>3</strong>test rounds</li><li><strong>6</strong>testers on iOS and Android</li><li><strong>In dev</strong>now being built</li></ul>
-</div>
-<div class="proto-demo" data-reveal="up" style="--d:150ms">
-<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/FHCTourChallengePrototype/" data-w="844" data-h="390">
-<div class="screen slides"><img src="/images/prototypes/fhc-cover.jpg" alt="FHC Tour Challenge: the head coach contract" loading="lazy"><img src="/images/prototypes/fhc-contract.jpg" alt="Sign the contract and pick a logo" loading="lazy"><img src="/images/prototypes/fhc-roster.jpg" alt="Your new roster" loading="lazy"></div>
-<button class="device-play" type="button">Play it here</button>
-</div>
-<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/FHCTourChallengePrototype/" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-fhc.svg" alt="QR code to the FHC Tour Challenge prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
-</div>
-</div>
-
-<div class="rounds">
-<div data-reveal="up" style="--d:0ms"><span>Round 1 · Test your test</span><p><strong>Found:</strong> unclear tasks, a test that ran long, an install hint pointing to the wrong place.</p><p><strong>Changed:</strong> tasks with a clear end point, 20 minutes, install steps that name the button.</p></div>
-<div data-reveal="up" style="--d:120ms"><span>Round 2 · Test the experience</span><p><strong>Found:</strong> a tester got stuck, because nothing pointed to the control the to-do asked for.</p><p><strong>Changed:</strong> clearer wording, an outline and a “!” on the exact control, a coach tip.</p></div>
-<div data-reveal="up" style="--d:240ms"><span>Round 3 · Confirm the fixes</span><p><strong>Found:</strong> testers followed the “!” straight to the right control.</p><p><strong>Result:</strong> nothing new to fix. Testers called the requirements “very, very clear”.</p></div>
-</div>
-
-<div class="proto">
-<div class="proto-text" data-reveal="up">
-<span class="proto-kicker">03 · My own app</span>
-<h3>Dutchlingo</h3>
-<p>An educational app for people who live, study or settle in the Netherlands and need to pass the A2 or B1 civic integration exam. Short daily lessons, games to practise, friends and a weekly league, and Tula: an AI trainer that practises speaking and pronunciation like in the real exam.</p>
-<p>This one is all mine: I wrote the code with Claude Code, made the illustrations with ChatGPT, and host it with GitHub and Netlify. I also built a dashboard to follow the data online, such as feedback, drop-off and retention, so I can see where learners get stuck and improve the app.</p>
-<ul class="proto-facts"><li><strong>A0 → B1</strong>learning path</li><li><strong>AI</strong>speaking trainer</li><li><strong>Live</strong>dashboard for feedback, drop-off and retention</li></ul>
-</div>
-<div class="proto-demo" data-reveal="up" style="--d:150ms">
-<div class="device portrait" data-device>
-<div class="screen slides"><img src="/images/prototypes/dutchlingo-welcome.jpg" alt="Dutchlingo: learn Dutch while you play" loading="lazy"><img src="/images/prototypes/dutchlingo-start.jpg" alt="Hello, I'm Tula" loading="lazy"><img src="/images/prototypes/dutchlingo-promise.jpg" alt="Shake Tula's hand to seal your promise" loading="lazy"></div>
-</div>
-<div class="proto-links"><a class="btn" href="https://dutchlingo.netlify.app/" target="_blank" rel="noopener">Open Dutchlingo <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-dutchlingo.svg" alt="QR code to Dutchlingo"><figcaption>Scan to open on your phone</figcaption></figure></div>
-</div>
-</div>
+Most rounds take minutes. Every prototype opens full screen with its own icon, keeps clear of notches and rounded corners, and gets a new version on every push, so testers always see the latest build. Designers can ask for their own copy of a base, with its own link, and try an idea without getting in each other's way. Good ideas move back into the base.
 
 ## Impact
 
 <!-- impact -->
 
-I wrote down this way of working in a guide and a starter kit: a folder that Claude Code reads, so anyone in the studio can start from an idea, a spec or an existing base prototype. Several colleagues at Miniclip now prototype this way: they build onboarding ideas on the OSM base and social features like playing with friends and clans on the FHC base. Tour Challenge is the first feature built like this that is now in development, and the developers reuse the prototype's animations and assets.
+Several colleagues now prototype this way: they build onboarding ideas on the OSM base and social features on the FHC base. The first feature built like this, Tour Challenge, is now in development.
 
 ## Lessons Learned
 
 1. **I'm the director, Claude is the engine.** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
 2. **Real assets only.** Screenshots are reference, never cut up as art. When assets are missing, the prototype says so instead of hiding it.
-3. **Always test on a real phone.** Some issues, like overlapping tiles or a wrong install hint, only showed on a device.
-4. **Test your test.** The first round with colleagues fixed the test itself, so the next rounds taught us about the feature itself.
+3. **Always test on a real phone.** Some issues, like overlapping tiles, only showed on a device.
+4. **Build a base first.** Rebuilding the game's main screens once means every new idea starts in context, instead of from zero.
 5. **Build in layers.** First the flow and structure, then states and edge cases, then the visual design. Changes are cheapest at the bottom.

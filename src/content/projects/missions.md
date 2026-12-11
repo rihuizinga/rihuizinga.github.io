@@ -5,7 +5,7 @@ summary: Weekly challenges that give managers more to do while they improve thei
 cardSummary: Weekly missions give managers more things to do and challenges to complete while they improve their roster, and earn extra rewards.
 cover: /images/projects/missions-cover.jpg
 hoverImage: /images/projects/missions-screen.jpg
-order: 4
+order: 6
 featured: false
 role: Product Designer
 duration: OSM 26/27

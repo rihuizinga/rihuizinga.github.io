@@ -5,7 +5,7 @@ summary: Secret Training and Training Camp on one page with a clear order, and a
 cardSummary: Team Training on one page in two clear steps, with a visible boost on the home screen for you and your opponent.
 cover: /images/projects/teamtraining-cover.jpg
 hoverImage: /images/projects/teamtraining-after.jpg
-order: 5
+order: 7
 featured: false
 role: Product Designer
 duration: OSM 26/27

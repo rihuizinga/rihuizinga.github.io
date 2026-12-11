@@ -4,7 +4,7 @@ summary: A 3-day hackaton project featuring a companion that motivates users to 
 cardSummary: Keeping managers connected to OSM and giving them a reason to come back.
 cover: /images/projects/osmwidgets-cover.jpg
 hoverImage: /images/projects/osmwidgets-widgets.jpg
-order: 1
+order: 3
 role: Product Designer
 duration: 3 days
 tools: Figma, Photoshop
