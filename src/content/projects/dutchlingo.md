@@ -4,7 +4,7 @@ shortTitle: Dutchlingo
 summary: My own app to learn Dutch for people who live, study or settle in the Netherlands and need to pass the A2 or B1 civic integration exam.
 cardSummary: A playful app to learn Dutch from A0 to B1, with an AI speaking trainer. Designed, built and launched by me.
 cover: /images/prototypes/dutchlingo-cover.jpg
-hoverImage: /images/prototypes/dutchlingo-farm.jpg
+hoverImage: /images/prototypes/dutchlingo-games.jpg
 groups: [Dutchlingo]
 order: 2
 featured: true
@@ -32,7 +32,7 @@ Short daily lessons, games to practise what you learned, friends and a weekly le
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device portrait" data-device>
-<div class="screen slides"><img src="/images/prototypes/dutchlingo-start.jpg" alt="Onboarding: Hello, I'm Tula" loading="lazy"><img src="/images/prototypes/dutchlingo-class.jpg" alt="A class: your first words, with pictures and audio" loading="lazy"><img src="/images/prototypes/dutchlingo-farm.jpg" alt="Tula's farm: build your farm and serve customers in Dutch" loading="lazy"></div>
+<div class="screen slides"><img src="/images/prototypes/dutchlingo-path.jpg" alt="The learning path: units and classes from A0 to B1" loading="lazy"><img src="/images/prototypes/dutchlingo-class.jpg" alt="A class: your first words, with pictures and audio" loading="lazy"><img src="/images/prototypes/dutchlingo-games.jpg" alt="The games: Tula's farm, Tulpentuin, word search and more" loading="lazy"></div>
 </div>
 <div class="proto-links"><a class="btn" href="https://dutchlingo.netlify.app/" target="_blank" rel="noopener">Open Dutchlingo <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-dutchlingo.svg" alt="QR code to Dutchlingo"><figcaption>Scan to open on your phone</figcaption></figure></div>
 </div>
