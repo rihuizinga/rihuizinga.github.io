@@ -10,9 +10,10 @@ const groups = [
   { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
   { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
 ].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
-// Het draaiende wiel bovenaan: afbeelding in /images/orbit + het project waar hij naartoe linkt.
-const wheel = [['o1', 'prototyping'], ['o2', 'osmprototype'], ['o3', 'dutchlingo'], ['o4', 'teamtraining'], ['o5', 'tourchallenge'], ['o6', 'matchpreparation'], ['o7', 'dailylogin'], ['o8', 'missions']]
-  .map(([img, id]) => { const p = projects.find((x) => x.id === id); return { img, id, title: p?.data.shortTitle ?? p?.data.title ?? id, group: p?.data.groups?.[0] ?? '' }; });
+// Het draaiende wiel bovenaan: één mockup per project (afbeelding /images/orbit/<id>.jpg),
+// in dezelfde volgorde als de taartpunten, zodat elk mockup midden in de punt van zijn product staat.
+const wheelItems = groups.flatMap((g) => g.items.map((p) => ({ id: p.id, title: p.data.shortTitle ?? p.data.title, group: g.id })));
+const wheel = wheelItems.map((w, i) => ({ ...w, a: +(((i + 0.5) / wheelItems.length) * 360).toFixed(2) }));
 // Taartdiagram in het midden van het wiel: één punt per product, grootte = aantal projecten.
 const pieColors: Record<string, string> = { FHC: '#f07a1a', OSM: '#2b5fe0', Dutchlingo: '#19a55a', Fedara: '#c2925f' };
 const total = groups.reduce((n, g) => n + g.items.length, 0);
@@ -51,8 +52,8 @@ const slices = groups.map((g) => {
       </div>
       <div class="orbit" data-orbit>
         {wheel.map((w, i) => (
-          <div class="orbit__slot" style={`--a:${i * 360 / wheel.length}deg`}>
-            <a class={`orbit__dev${w.img === 'o3' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={i * 360 / wheel.length} data-title={w.title} data-group={w.group} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.img}.jpg`} alt="" loading="lazy" draggable="false" /></a>
+          <div class="orbit__slot" style={`--a:${w.a}deg`}>
+            <a class={`orbit__dev${w.id === 'dutchlingo' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={w.a} data-title={w.title} data-group={w.group} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.id}.jpg`} alt="" loading="lazy" draggable="false" /></a>
           </div>
         ))}
       </div>
