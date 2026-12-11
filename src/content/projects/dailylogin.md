@@ -5,7 +5,7 @@ summary: A new flexible reward system that motivates users to come back daily an
 cardSummary: Daily Login reimagines OSM’s existing daily reward as a more engaging and flexible reward system designed to build daily habits and improve retention.
 cover: /images/projects/dailylogin-cover.png
 hoverImage: /images/projects/dailylogin-screen-1.png
-order: 2
+order: 4
 role: Product Designer
 duration: 4 months
 tools: Figma, Procreate, Illustrator
