@@ -27,6 +27,8 @@ impact:
 
 A new feature never stands on its own. Players reach it from the home screen, tap through it on a small phone and go back to their team. I wanted designers to test ideas exactly like that, inside the real game flow, before developers start building them.
 
+It's also much faster than linking every screen together in Figma. With Claude Code, a change is done in minutes, so we can try more versions in less time. Once the design is final, the final screens go into Figma as documentation for the team.
+
 So I rebuilt Football Head Coach as a clickable phone prototype, from the very first screen of onboarding to the main screens of the game. It is the base that new features are built on. I did the same for OSM: see the [OSM base prototype](/projects/osmprototype).
 
 <div class="proto">
