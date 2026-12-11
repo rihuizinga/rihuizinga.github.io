@@ -1,12 +1,12 @@
 ---
 title: Fedara Arquitectos
 shortTitle: Fedara Arquitectos
-summary: The company I built with my business partner, and the portfolio website I designed for it.
-cardSummary: An international studio for architecture, interior design and construction that I built with my business partner, and its portfolio website.
+summary: The company I built with my business partner. I helped build its portfolio website with Claude and Netlify.
+cardSummary: An international studio for architecture, interior design and construction that I built with my business partner. I helped build its website with Claude.
 cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
 order: 9
-role: Co-founder & Web Designer
+role: Co-founder, helped build the website
 duration: Ongoing
 tools: Claude, Netlify
 team: 2 Co-founders
@@ -19,7 +19,7 @@ ribbonColor: pink
 
 **Fedara Arquitectos is an international studio for architecture, interior design and construction, active in the Americas, Europe and Australia.**
 
-Together with my business partner I built the company, and I designed its portfolio website: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/). The site had to feel as calm and precise as the architecture itself, so it uses a lot of white space, a classic serif and large photography.
+Together with my business partner I built the company. My partner designed the portfolio website, and I helped build it with Claude and put it online with Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
 
 ![The Fedara Arquitectos homepage](/images/projects/fedara-home.jpg)
 
@@ -31,7 +31,7 @@ Together with my business partner I built the company, and I designed its portfo
 
 ## One site for every kind of client
 
-The website is built around what visitors come for:
+The website is organised around what visitors come for:
 
 - **Proyectos:** finished houses, renovations and interiors.
 - **Desarrollos:** residential developments the studio designs, develops and builds, with lots for sale.
