@@ -39,12 +39,15 @@ Short daily lessons, games to practise what you learned, friends and a weekly le
 
 ## What's inside
 
-- **Learn:** short lessons, step by step, from the first words to B1.
+- **Lots of classes:** short lessons, step by step, from the first words to B1, with vocabulary in every class.
+- **Practice exams:** for every part of the exam, so you know what to expect on the day.
+- **Knowledge of Dutch society (KNM):** culture and rules, geography, politics, history, work, healthcare and more.
 - **Practise:** word cards, drills for your weak words, a dictionary and a sentence builder.
 - **Living in the Netherlands:** the weather, holidays, news and where to practise near you.
 - **AI trainers:** talk with Tula, train task by task for the speaking exam, describe a picture, or take a short exam of six tasks with points and tips.
 - **Pronunciation:** the hard sounds like g, ui, ij, eu and oe. Listen, repeat and record yourself.
-- **Play and friends:** games to practise what you learned, and a weekly league with friends.
+- **Games:** play alone or with friends to practise what you learned.
+- **Motivation:** daily streaks, avatar customization and leaderboards, including a weekly league with friends.
 
 ## How I built it
 
