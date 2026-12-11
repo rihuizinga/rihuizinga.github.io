@@ -35,7 +35,6 @@ So I rebuilt Football Head Coach as a clickable phone prototype, from the very f
 <h3>FHC '27</h3>
 <p>For FHC I built the same kind of base: the onboarding where you open your head coach contract, pick a logo, name yourself and your franchise and meet your new roster, followed by the main screens of the game.</p>
 <p>Colleagues use the FHC base to work out new social ideas, such as playing with friends and clans. New features, like <a href="/projects/tourchallenge">Tour Challenge</a>, start from a copy of it.</p>
-<ul class="proto-facts"><li><strong>Onboarding</strong>contract, logo and roster</li><li><strong>Real</strong>assets from the Figma library</li><li><strong>Base</strong>for every new FHC feature</li></ul>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device landscape" data-device>
