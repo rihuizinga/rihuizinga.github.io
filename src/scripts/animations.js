@@ -329,6 +329,8 @@ function initOrbit() {
   if (!orbit) return;
   const devs = [...orbit.querySelectorAll('.orbit__dev')];
   const label = banner.querySelector('[data-orbit-label]');
+  const pie = banner.querySelector('[data-pie]');
+  const pieName = pie?.querySelector('[data-pie-name]'), pieN = pie?.querySelector('[data-pie-n]');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let t = 0, v = 0, drag = null, moved = false, hover = false, last = performance.now(), active = null;
   const center = () => { const r = orbit.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
@@ -341,6 +343,11 @@ function initOrbit() {
     if (best !== active) {
       active?.classList.remove('is-active'); best.classList.add('is-active'); active = best;
       label.href = best.getAttribute('href'); label.querySelector('span').textContent = best.dataset.title;
+      if (pie) {
+        pie.querySelectorAll('a').forEach((a) => a.classList.toggle('is-on', a.dataset.group === best.dataset.group));
+        const on = pie.querySelector('a.is-on');
+        if (on) { pieName.textContent = best.dataset.group; pieN.textContent = on.getAttribute('aria-label').split(', ')[1]; }
+      }
     }
   }
   function tick(now) {
