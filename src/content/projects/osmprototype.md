@@ -16,7 +16,6 @@ ribbons: [Built with Claude Code, Tested on real phones]
 ribbonColor: orange
 impact:
   - { value: "40+", label: "Clickable OSM screens" }
-  - { value: "~9½ h", label: "Of work over two days" }
   - { value: "960+", label: "Real asset files used" }
 ---
 
@@ -32,7 +31,7 @@ In Figma, a new idea lives on an empty canvas. Players never see it like that: t
 <h3>OSM 26/27</h3>
 <p>The full start of the game: accept the terms, choose a competition and a club, sign your contract, claim your welcome gift and land on the home screen with your to-do list. From there, every main screen is clickable: line-up, training, transfer list, shop, stadium, missions and matches.</p>
 <p>It is built from screenshots of the live game as reference and more than 960 real asset files from the design drive. Colleagues now use it to work out new onboarding ideas and test them with users.</p>
-<ul class="proto-facts"><li><strong>~9½ h</strong>of work over two days</li><li><strong>40+</strong>clickable screens</li><li><strong>20+</strong>live updates</li></ul>
+<ul class="proto-facts"><li><strong>40+</strong>clickable screens</li></ul>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/osm-prototype/" data-w="844" data-h="390">
