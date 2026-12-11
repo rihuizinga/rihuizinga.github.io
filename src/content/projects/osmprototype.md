@@ -23,7 +23,7 @@ impact:
 
 **Static mock-ups don't show how a feature feels. A working prototype does.**
 
-In Figma, a new idea lives on an empty canvas. Players never see it like that: they see it between the screens they already know, on their own phone. So I rebuilt OSM as a clickable phone prototype that designers can build new ideas on. I built it with Claude Code, with the [prototype kit](/projects/prototyping) way of working.
+A new feature never stands on its own. Players reach it from the home screen, tap through it on a small phone and go back to their team. So I rebuilt OSM as a clickable phone prototype that designers can build new ideas on. I built it with Claude Code, with the [prototype kit](/projects/prototyping) way of working.
 
 <div class="proto">
 <div class="proto-text" data-reveal="up">
@@ -43,8 +43,21 @@ In Figma, a new idea lives on an empty canvas. Players never see it like that: t
 </div>
 
 
+## What I did
+
+I rebuilt OSM as a clickable phone prototype in two days with Claude Code, using the real game assets, so the OSM designers can build and test new ideas on it.
+
+## Key choices
+
+- **Real assets and real screens,** so ideas are tested in the game as players know it.
+- **The same way of working as the [FHC prototype kit](/projects/prototyping),** so designers can switch between games easily.
+
 ## Impact
 
 <!-- impact -->
 
 Colleagues now use the OSM base to work out new onboarding ideas and test them with users.
+
+## What I learned
+
+Once the kit and the way of working exist, a full base for a new game takes days instead of weeks.

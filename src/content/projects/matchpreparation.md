@@ -7,10 +7,10 @@ cover: /images/projects/matchprep-cover.jpg
 hoverImage: /images/projects/matchprep-list.jpg
 groups: [OSM]
 order: 5
-role: Product Designer
+role: Product Designer, research & testing
 duration: OSM 26/27
 tools: Photoshop, Figma, UserTesting
-team: OSM product team
+team: OSM product team, design led by a colleague
 tags: [Home Screen, iOS · Android · Web]
 ribbons: [Get Match Ready, Feature Design]
 ribbonColor: blue
@@ -45,3 +45,17 @@ The list opens with the next match: both teams, their strength, a countdown to k
 As managers work through the list, the status on the home screen climbs from Critical up to Great. Daily Login was later added to the same list, so it became the one place to check before every match.
 
 The feature was built on iOS, Android and Web. You can try it yourself in the [OSM prototype](https://gamebasicsbv.github.io/osm-prototype/).
+
+## What I did
+
+I was part of the design team, with a colleague leading the design. I ran the surveys and user tests, did the design checks, and was involved in the UX decisions from start to finish. I worked with the data analysts: I asked for the data we needed and used it to make design decisions.
+
+## Key choices
+
+- **One checklist instead of scattered tips,** so managers have one place to check before every match.
+- **A status bar from Critical to Great on the home screen,** so you see how prepared you are without opening anything.
+- **Every task says why it matters,** not just what to do.
+
+## What I learned
+
+Testing early showed what managers skipped before a match. That made it clear which tasks belonged on the list and how to phrase them. When Daily Login was added later, the list held up without a redesign.
