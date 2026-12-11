@@ -5,6 +5,7 @@ summary: More ways to play. Short matches against other clubs that give instant 
 cardSummary: Quick Match gives managers more chances to play between league matches, get feedback on their team and earn rewards.
 cover: /images/projects/quickmatch-cover.jpg
 hoverImage: /images/projects/quickmatch-result.jpg
+groups: [OSM]
 order: 8
 featured: false
 role: Product Designer

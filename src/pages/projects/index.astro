@@ -3,7 +3,13 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 
-const projects = (await getCollection('projects')).sort((a, b) => b.data.order - a.data.order);
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const groups = [
+  { id: 'FHC', name: 'FHC', text: 'Football Head Coach at Miniclip, the game I work on now.' },
+  { id: 'OSM', name: 'OSM', text: 'Online Soccer Manager at Miniclip, my first four years as a designer.' },
+  { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
+  { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
+].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
 ---
 <Base title="Case Studies & Projects" description="Explore selected product design projects, detailed case studies, and UX processes focused on solving real problems with meaningful outcomes.">
   <section class="frame">
@@ -20,9 +26,18 @@ const projects = (await getCollection('projects')).sort((a, b) => b.data.order -
       </svg>
     </div>
   </section>
-  <section class="frame section">
-    <div class="inner cards">
-      {projects.map((p, i) => <ProjectCard project={p} i={i} />)}
-    </div>
-  </section>
+  <nav class="frame group-nav" aria-label="Products">
+    {groups.map((g) => <a href={`#${g.id.toLowerCase()}`}>{g.name}<span>{g.items.length}</span></a>)}
+  </nav>
+  {groups.map((g) => (
+    <section class="frame section project-group" id={g.id.toLowerCase()}>
+      <header class="group-head" data-reveal="up">
+        <h2>{g.name}</h2>
+        <p>{g.text}</p>
+      </header>
+      <div class="inner cards">
+        {g.items.map((p, i) => <ProjectCard project={p} i={i} />)}
+      </div>
+    </section>
+  ))}
 </Base>
