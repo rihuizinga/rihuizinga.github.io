@@ -5,7 +5,7 @@ summary: The company I built with my business partner, and the portfolio website
 cardSummary: An international studio for architecture, interior design and construction that I built with my business partner, and its portfolio website.
 cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
-order: 6
+order: 7
 role: Co-founder & Web Designer
 duration: Ongoing
 tools: Claude, Netlify
