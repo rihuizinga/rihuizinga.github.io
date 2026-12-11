@@ -68,6 +68,23 @@ Once the concept was more mature, we ran **usability tests with real users throu
 
 ![Daily Login reward track in OSM](/images/projects/dailylogin-screen-2.png)
 
+## Play it yourself
+
+<div class="proto">
+<div class="proto-text" data-reveal="up">
+<span class="proto-kicker">Try it yourself</span>
+<h3>Daily Login in the OSM prototype</h3>
+<p>Claim your reward for today and see the login streak and Team Boost grow. Use "simulate next day" at the bottom to move through the week. This prototype was rebuilt later for this portfolio; the feature itself was designed and tested in Figma.</p>
+</div>
+<div class="proto-demo" data-reveal="up" style="--d:150ms">
+<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/osm-prototype/?shot=daily&amp;run=document.documentElement.classList.remove(%27shot%27)" data-w="844" data-h="390">
+<div class="screen slides"><img src="/images/projects/dailylogin-proto.jpg" alt="Daily Rewards with the login streak in the OSM prototype" loading="lazy"><img src="/images/projects/dailylogin-rewards.jpg" alt="The reward track and Team Boost" loading="lazy"><img src="/images/projects/dailylogin-screen-2.png" alt="Daily Login reward track in OSM" loading="lazy"></div>
+<button class="device-play" type="button">Play it here</button>
+</div>
+<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/osm-prototype/?shot=daily&amp;run=document.documentElement.classList.remove(%27shot%27)" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-dailylogin.svg" alt="QR code to the Daily Login prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
+</div>
+</div>
+
 ## Impact
 
 <!-- impact -->
