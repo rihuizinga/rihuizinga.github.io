@@ -9,7 +9,7 @@ groups: [OSM]
 order: 5
 role: Product Designer
 duration: OSM 26/27
-tools: Figma, Claude Code
+tools: Photoshop, Figma, UserTesting
 team: OSM product team
 tags: [Home Screen, iOS · Android · Web]
 ribbons: [Get Match Ready, Feature Design]

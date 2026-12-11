@@ -640,7 +640,11 @@ button { font: inherit; color: inherit; }
   .case-head .t { padding: 48px 24px; }
   .case-meta { grid-template-columns: 1fr; padding: 32px 24px; }
   .case-hero { height: 50vh; }
-  .about-card { grid-template-columns: 110px 1fr; height: 220px; }
+  .about-card { grid-template-columns: 112px 1fr; height: auto; min-height: 220px; width: calc(100% - 40px); }
+  .about-card .t { padding: 22px 16px; }
+  .about-card .hello { font-size: 16px; }
+  .about-card h1 { font-size: 27px; line-height: 1.15; }
+  .about-card h2 { font-size: 21px; line-height: 1.2; margin-top: 6px; }
   .about-card .stripes { opacity: .35; }
   .about-block .panel { padding: 50px 22px; }
   .xp { grid-template-columns: 40px 1fr; }

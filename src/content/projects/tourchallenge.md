@@ -35,11 +35,11 @@ Based on the game design specs from my colleague, I designed the whole feature m
 <ul class="proto-facts"><li><strong>32</strong>franchises to beat</li><li><strong>3</strong>games per series</li><li><strong>288</strong>stars to earn</li></ul>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
-<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/FHCTourChallengePrototype/" data-w="844" data-h="390">
+<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/FHCTourChallengePrototype/?tour" data-w="844" data-h="390">
 <div class="screen slides"><img src="/images/prototypes/fhc-campaign.jpg" alt="The Tour Challenge campaign map" loading="lazy"><img src="/images/prototypes/fhc-comic.jpg" alt="A comic that introduces the next franchise" loading="lazy"><img src="/images/prototypes/fhc-howtoplay.jpg" alt="How to play Tour Challenge" loading="lazy"></div>
 <button class="device-play" type="button">Play it here</button>
 </div>
-<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/FHCTourChallengePrototype/" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-fhc.svg" alt="QR code to the Tour Challenge prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
+<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/FHCTourChallengePrototype/?tour" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-fhc.svg" alt="QR code to the Tour Challenge prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
 </div>
 </div>
 
