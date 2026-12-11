@@ -2,7 +2,7 @@
 title: Client House Presentation for Fedara
 shortTitle: Fedara Client Tool
 summary: An interactive presentation of a client's house, with 360° tours, renders, materials and plans in one place. Built with the help of Claude.
-cardSummary: An interactive tool that shows clients their house before it is built: 360° tours, renders, materials and plans in one place.
+cardSummary: "An interactive tool that shows clients their house before it is built: 360° tours, renders, materials and plans in one place."
 cover: /images/projects/fedaratool-cover.jpg
 hoverImage: /images/projects/tour-renders.jpg
 groups: [Fedara]

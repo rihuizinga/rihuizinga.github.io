@@ -1,11 +1,11 @@
 ---
-title: Playable Game Prototypes & Prototype Kit
-shortTitle: Game Prototypes & Prototype Kit
-summary: Clickable phone prototypes of OSM and FHC, including onboarding, and the kit I made so colleagues can build their own features on top, or a prototype for their own game.
-cardSummary: Clickable base prototypes of OSM and FHC, including onboarding, and a starter kit so colleagues can prototype their own ideas with Claude Code.
+title: FHC Base Prototype & Prototype Kit
+shortTitle: FHC Prototype & Kit
+summary: A clickable phone prototype of FHC, including onboarding, and the kit I made so colleagues can build their own features on top, or a prototype for their own game.
+cardSummary: A clickable base prototype of FHC, including onboarding, and a starter kit so colleagues can prototype their own ideas with Claude Code.
 cover: /images/prototypes/prototyping-cover.jpg
-hoverImage: /images/prototypes/osm-home.jpg
-groups: [FHC, OSM]
+hoverImage: /images/prototypes/fhc-roster.jpg
+groups: [FHC]
 order: 0
 featured: true
 role: UX/UI Designer & Prototyper
@@ -16,8 +16,8 @@ tags: [AI Workflow, Prototype Kit]
 ribbons: [Built with Claude Code, Tested on real phones]
 ribbonColor: orange
 impact:
-  - { value: "40+", label: "Clickable OSM screens, rebuilt in ~9½ hours" }
-  - { value: "2", label: "Games with a playable base prototype" }
+  - { value: "1", label: "Playable FHC base, from onboarding to the main screens" }
+  - { value: "2", label: "Games prototyped with the kit so far, FHC and OSM" }
   - { value: "1", label: "Starter kit, now used by colleagues" }
 ---
 
@@ -27,24 +27,7 @@ impact:
 
 In Figma, a new idea lives on an empty canvas. Players never see it like that: they see it between the screens they already know, on their own phone, with their thumbs and a notch in the way. I wanted designers to test ideas in that context, before a single line of production code is written.
 
-So I rebuilt OSM and Football Head Coach as clickable phone prototypes, from the very first screen of onboarding to the home screen and beyond. They are the base that new features are built on.
-
-<div class="proto">
-<div class="proto-text" data-reveal="up">
-<span class="proto-kicker">Base prototype · Online Soccer Manager</span>
-<h3>OSM 26/27</h3>
-<p>The full start of the game: accept the terms, choose a competition and a club, sign your contract, claim your welcome gift and land on the home screen with your to-do list. From there, every main screen is clickable: line-up, training, transfer list, shop, stadium, missions and matches.</p>
-<p>It is built from screenshots of the live game as reference and more than 960 real asset files from the design drive. Colleagues now use it to work out new onboarding ideas and test them with users.</p>
-<ul class="proto-facts"><li><strong>~9½ h</strong>of work over two days</li><li><strong>40+</strong>clickable screens</li><li><strong>20+</strong>live updates</li></ul>
-</div>
-<div class="proto-demo" data-reveal="up" style="--d:150ms">
-<div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/osm-prototype/" data-w="844" data-h="390">
-<div class="screen slides"><img src="/images/prototypes/osm.jpg" alt="OSM onboarding: choose a competition" loading="lazy"><img src="/images/prototypes/osm-home.jpg" alt="The OSM home screen" loading="lazy"><img src="/images/projects/matchprep-list.jpg" alt="The Match Preparation list" loading="lazy"></div>
-<button class="device-play" type="button">Play it here</button>
-</div>
-<div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/osm-prototype/" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-osm.svg" alt="QR code to the OSM prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
-</div>
-</div>
+So I rebuilt Football Head Coach as a clickable phone prototype, from the very first screen of onboarding to the main screens of the game. It is the base that new features are built on. I did the same for OSM: see the [OSM base prototype](/projects/osmprototype).
 
 <div class="proto">
 <div class="proto-text" data-reveal="up">
@@ -100,7 +83,7 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 
 <!-- impact -->
 
-Several colleagues now prototype this way: they build onboarding ideas on the OSM base and social features on the FHC base. The first feature built like this, Tour Challenge, is now in development.
+Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this, Tour Challenge, is now in development.
 
 ## Lessons Learned
 
