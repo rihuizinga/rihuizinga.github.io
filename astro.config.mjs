@@ -1,7 +1,12 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://rachellehuizinga.netlify.app',
+  site: 'https://rihuizinga.github.io',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
+  // Oude Framer-adressen doorsturen naar de nieuwe projectpagina's
+  redirects: {
+    '/projects/munchrun---food-delivery-app-redesign': '/projects/dailylogin',
+    '/projects/flowpay-fintech': '/projects/osmwidgets',
+  },
 });
