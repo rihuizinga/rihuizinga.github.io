@@ -14,6 +14,10 @@ team: OSM product team
 tags: [Home Screen, iOS · Android · Web]
 ribbons: [Get Match Ready, Feature Design]
 ribbonColor: blue
+impact:
+  - { value: "2×", label: "Managers with every task done (1.6% → 3.5%)" }
+  - { value: "2×", label: "Managers missing 1 task at most (8% → 16%)" }
+  - { value: "−13 pts", label: "Managers missing 4 or more tasks (48% → 35%)" }
 ---
 
 ## Project Overview
@@ -45,3 +49,21 @@ The list opens with the next match: both teams, their strength, a countdown to k
 As managers work through the list, the status on the home screen climbs from Critical up to Great. Daily Login was later added to the same list, so it became the one place to check before every match.
 
 The feature was built on iOS, Android and Web. You can try it yourself in the [OSM prototype](https://gamebasicsbv.github.io/osm-prototype/).
+
+## Impact
+
+We looked at how many checklist items managers still had open before a match, in September 2024 and again in March 2025.
+
+<!-- impact -->
+
+The whole group moved towards being better prepared. The share of managers who completed everything **more than doubled**, and so did the share missing just one task. Meanwhile, the groups missing four, five or all tasks all shrank.
+
+| Checklist items | Sep 2024 | Mar 2025 | Change |
+|---|---|---|---|
+| Completed all | 1.59% | 3.47% | +1.9 pts |
+| Missing 1 item | 6.55% | 12.06% | +5.5 pts |
+| Missing 2 items | 17.15% | 22.30% | +5.2 pts |
+| Missing 3 items | 26.87% | 27.26% | +0.4 pts |
+| Missing 4 items | 30.10% | 23.35% | −6.8 pts |
+| Missing 5 items | 14.86% | 9.88% | −5.0 pts |
+| Missing all items | 2.88% | 1.68% | −1.2 pts |
