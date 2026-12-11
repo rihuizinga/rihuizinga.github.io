@@ -25,7 +25,7 @@ impact:
 
 **Static mock-ups don't show how a feature feels. A working prototype does.**
 
-In Figma, a new idea lives on an empty canvas. Players never see it like that: they see it between the screens they already know, on their own phone, with their thumbs and a notch in the way. I wanted designers to test ideas in that context, before a single line of production code is written.
+A new feature never stands on its own. Players reach it from the home screen, tap through it on a small phone and go back to their team. I wanted designers to test ideas exactly like that, inside the real game flow, before developers start building them.
 
 So I rebuilt Football Head Coach as a clickable phone prototype, from the very first screen of onboarding to the main screens of the game. It is the base that new features are built on. I did the same for OSM: see the [OSM base prototype](/projects/osmprototype).
 
