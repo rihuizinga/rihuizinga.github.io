@@ -8,10 +8,10 @@ hoverImage: /images/projects/missions-screen.jpg
 groups: [OSM]
 order: 6
 featured: false
-role: Product Designer
+role: Product Designer, research & testing
 duration: OSM 26/27
 tools: Photoshop, Figma, UserTesting
-team: OSM product team
+team: OSM product team, design led by a colleague
 tags: [Engagement, iOS · Android · Web]
 ribbons: [More To Do, Feature Design]
 ribbonColor: purple
@@ -32,3 +32,17 @@ Completing missions moves you along a seven-day track. Every day unlocks a new r
 Missions has its own tile on the home screen, so it is always one tap away.
 
 The feature was built on iOS, Android and Web. You can try it yourself in the [OSM prototype](https://gamebasicsbv.github.io/osm-prototype/).
+
+## What I did
+
+I was part of the design team, with a colleague leading the design. I ran the surveys and user tests, did the design checks, and was involved in the UX decisions from start to finish. I worked with the data analysts: I asked for the data we needed and used it to make design decisions.
+
+## Key choices
+
+- **Missions match what managers already do,** like transfers, analysing and training, so they guide good habits instead of adding extra work.
+- **Every mission can be swapped,** so there is always one that fits how you play.
+- **A seven-day track with a countdown** and a bigger reward on day 7, so there is a reason to come back every day.
+
+## What I learned
+
+Players responded best to small, achievable goals, and having a choice made missions feel less like homework.

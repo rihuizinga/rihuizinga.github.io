@@ -56,7 +56,7 @@ This one is all mine. I designed the app and wrote the code with Claude Code, ma
 
 I also built a dashboard to follow the data online, such as feedback, drop-off and retention. It shows me where learners get stuck, so I know what to improve next.
 
-## Lessons Learned
+## What I learned
 
 1. **Habits beat motivation.** Asking learners for a daily time and a small promise makes coming back part of their day.
 2. **Measure from day one.** With feedback, drop-off and retention in one dashboard, I can see the effect of every change.

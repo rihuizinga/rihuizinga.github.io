@@ -35,3 +35,16 @@ The first one was for Casa Entreclaros in Cuernavaca. Instead of a stack of PDFs
 ![Materials with sizes and where they are used](/images/projects/tour-materials.jpg)
 
 The presentation is private, so it is shown here with screenshots only.
+
+## What I did
+
+I helped build an interactive house presentation for our clients with Claude, with 360° tours, renders, materials, fittings and plans in one place.
+
+## Key choices
+
+- **One interactive page instead of a stack of PDFs,** so clients can explore their house before anything is built.
+- **Materials link to the rooms where you can see them,** so choices make sense in context.
+
+## What I learned
+
+Clients understand a design much better when they can walk through it themselves, and it cuts down on back-and-forth questions.

@@ -46,3 +46,16 @@ The website is organised around what visitors come for:
 ![Obra: from plan to finished building](/images/projects/fedara-obra.jpg)
 
 We also built an interactive house presentation for our clients: see [Client House Presentation](/projects/fedaratool).
+
+## What I did
+
+I designed the Fedara Arquitectos branding, helped build the website with Claude, and put it online with Netlify.
+
+## Key choices
+
+- **The site is organised around what visitors come for,** finished projects, developments, construction and contact, instead of around the company.
+- **Contact goes straight to WhatsApp, email or phone,** so clients can start a project in the way they prefer.
+
+## What I learned
+
+With Claude, a designer can build and launch a real website without a developer. The design decisions still matter most.

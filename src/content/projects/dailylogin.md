@@ -24,7 +24,7 @@ impact:
 
 **Daily Login reimagines OSM’s existing daily reward as a more engaging and flexible reward system designed to build daily habits and improve retention.**
 
-I designed the feature end-to-end, introducing varied rewards, streaks, milestone rewards and an increasing Match Boost to give managers more reasons to return each day. After development, I design checked the implementation across iOS, Android and Web. The feature was validated through an A/B test and successfully increased retention.
+I designed the feature end-to-end, introducing varied rewards, streaks, milestone rewards and an increasing Match Boost to give managers more reasons to return each day. After development, I design checked the implementation across iOS, Android and Web. I worked with the data analysts: I asked for the data we needed and used it to make design decisions. The feature was validated through an A/B test and successfully increased retention.
 
 The UI is completely mine, including all the animations. The fire animation was hand-drawn frame by frame in Procreate and then turned into a WebP animation. To make sure managers don't miss their reward, Daily Login was also added to the to-do list, with a toast on the home screen and in the career center.
 
@@ -89,7 +89,7 @@ Once the concept was more mature, we ran **usability tests with real users throu
 
 <!-- impact -->
 
-## Lessons Learned
+## What I learned
 
 1. **Align on structure before visual design.** Starting with wireframes and low-fidelity prototypes would have helped us align on layout and information hierarchy earlier, reducing unnecessary high-fidelity iterations.
 2. **Impact isn’t always immediate.** The initial impact was smaller than we hoped, but Daily Login created a **flexible, future-proof system**. Reward tracks can be updated, segmented and A/B tested without redesigning the feature, giving us a foundation to continuously experiment and improve its impact.

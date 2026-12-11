@@ -86,7 +86,7 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 
 Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this, Tour Challenge, is now in development.
 
-## Lessons Learned
+## What I learned
 
 1. **I'm the director, Claude is the engine.** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
 2. **Real assets only.** Screenshots are reference, never cut up as art. When assets are missing, the prototype says so instead of hiding it.

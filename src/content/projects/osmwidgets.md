@@ -84,7 +84,7 @@ I built high-fidelity designs in Figma that the developers could reference in re
 
 **As a bonus, we won a LEGO FIFA World Cup trophy that still lives in our office — and its clever modular construction became an unexpected source of inspiration for how we approached our design system.**
 
-## Lessons Learned
+## What I learned
 
 1. **Focus enables speed.** A dedicated, distraction-free team can brainstorm, design, build, test and present a working prototype in just three days.
 2. **AI accelerates development.** Developers could use screenshots of the designs to quickly translate concepts into working widgets, although AI credit limits became a constraint during intensive use.

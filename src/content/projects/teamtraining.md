@@ -48,6 +48,16 @@ This also works the other way around: if your opponent activated a camp, you see
 
 The feature was built on iOS, Android and Web.
 
+## What I did
+
+I redesigned Secret Training and Training Camp into one page, and designed how an active boost shows on the home screen. I worked with the data analysts: I asked for the data we needed and used it to make design decisions.
+
+## Key choices
+
+- **One page with Step 1 and Step 2,** so the order is clear.
+- **The next opponent and their form next to the boosts,** so you see why you would train.
+- **A visible camp on the home screen,** with the fire ring, characters and boost percentage, also on your opponent's side.
+
 ## Impact
 
 We compared the Boss Coins (BC) that managers spent on Team Training per daily active user, before and after the release.
@@ -67,3 +77,7 @@ Spending went up on every platform. The biggest jump was on **Secret Training**:
 | Android, Training Camp | 1.12 | 1.17 | +4% |
 | Android, Secret Training | 0.28 | 0.34 | +23% |
 | **Android, total** | **1.55** | **1.67** | **+7%** |
+
+## What I learned
+
+If players can't see what a boost does, it doesn't feel worth it. Making it visible and giving it a clear place in the flow raised spending on every platform, most of all on Secret Training.

@@ -75,7 +75,7 @@ I tested the prototype with UserTesting in three rounds of two testers each, on 
 
 Tour Challenge is now being built by the developers. Because the prototype is real HTML, they can take over all the animations and assets directly, instead of rebuilding them from a design file.
 
-## Lessons Learned
+## What I learned
 
 1. **Test your test.** The first round fixed the test itself, so the next rounds taught us about the feature.
 2. **Point at the exact control.** A to-do only helps if players can see where to act. The “!” on the control solved it.
