@@ -36,6 +36,21 @@ Fedara is a high-end studio with modern, clean designs, so the brand had to feel
 
 The logo is a row of houses drawn with simple lines. Hidden in those lines are the letters **D**, **R** and **F**, for Daniela, Rachelle and Fernando. You hardly notice them, but it means the logo is built on a story instead of being a generic house icon.
 
+<div class="fedara-logo" aria-label="The Fedara logo turns sideways to show the letters D, R and F hidden in its lines">
+<svg viewBox="-40 -110 760 500" role="img">
+<g class="fl-turn">
+<g class="fl-base"><line x1="12" y1="268" x2="12" y2="152"/><line x1="12" y1="152" x2="160" y2="5"/><line x1="160" y1="5" x2="215" y2="62"/><line x1="160" y1="268" x2="160" y2="152"/><line x1="160" y1="152" x2="305" y2="5"/><line x1="305" y1="5" x2="362" y2="62"/><line x1="235" y1="82" x2="305" y2="152"/><line x1="305" y1="152" x2="305" y2="268"/><line x1="305" y1="152" x2="450" y2="8"/><line x1="378" y1="82" x2="452" y2="152"/><line x1="452" y1="152" x2="452" y2="268"/></g>
+<line class="fl-stem" x1="12" y1="268" x2="452" y2="268"/>
+<g class="fl-letter fl-d"><line x1="12" y1="268" x2="12" y2="152"/><line x1="12" y1="152" x2="160" y2="5"/><line x1="160" y1="5" x2="215" y2="62"/><line x1="235" y1="82" x2="305" y2="152"/><line x1="305" y1="152" x2="305" y2="268"/><line x1="12" y1="268" x2="452" y2="268"/></g>
+<g class="fl-letter fl-r"><line x1="12" y1="268" x2="12" y2="152"/><line x1="12" y1="152" x2="160" y2="5"/><line x1="160" y1="5" x2="215" y2="62"/><line x1="235" y1="82" x2="305" y2="152"/><line x1="305" y1="152" x2="305" y2="268"/><line x1="305" y1="152" x2="450" y2="8"/><line x1="12" y1="268" x2="452" y2="268"/></g>
+<g class="fl-letter fl-f"><line x1="160" y1="268" x2="160" y2="152"/><line x1="305" y1="152" x2="305" y2="268"/><line x1="12" y1="268" x2="452" y2="268"/></g>
+</g>
+<text class="fl-label fl-d" x="560" y="150">D <tspan>Daniela</tspan></text>
+<text class="fl-label fl-r" x="560" y="150">R <tspan>Rachelle</tspan></text>
+<text class="fl-label fl-f" x="560" y="150">F <tspan>Fernando</tspan></text>
+</svg>
+</div>
+
 ## One site for every kind of client
 
 The website is organised around what visitors come for:
