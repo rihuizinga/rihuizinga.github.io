@@ -25,6 +25,10 @@ impact:
 
 I designed the feature end-to-end, introducing varied rewards, streaks, milestone rewards and an increasing Match Boost to give managers more reasons to return each day. After development, I design checked the implementation across iOS, Android and Web. The feature was validated through an A/B test and successfully increased retention.
 
+The UI is completely mine, including all the animations. The fire animation was hand-drawn frame by frame in Procreate and then turned into a WebP animation. To make sure managers don't miss their reward, Daily Login was also added to the to-do list, with a toast on the home screen and in the career center.
+
+![Daily Rewards with the login streak and Team Boost](/images/projects/dailylogin-rewards.jpg)
+
 <div class="callout">
 
 ## Problem Statement
