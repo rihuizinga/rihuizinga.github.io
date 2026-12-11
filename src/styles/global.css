@@ -652,3 +652,14 @@ button { font: inherit; color: inherit; }
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
   [data-reveal] , [data-reveal] .ch { opacity: 1 !important; filter: none !important; transform: none !important; }
 }
+
+/* Projects-pagina: groepen per product */
+.group-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 28px 20px 0; position: sticky; top: 64px; z-index: 5; }
+.group-nav a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid #e3e2dc; border-radius: 999px; background: rgba(250,249,246,.92); backdrop-filter: blur(6px); color: var(--ink); text-decoration: none; font-size: 15px; transition: background .3s, color .3s; }
+.group-nav a span { font-size: 12px; color: var(--muted); }
+.group-nav a:hover { background: var(--ink); color: #fff; }
+.group-nav a:hover span { color: #ccc; }
+.project-group { scroll-margin-top: 130px; }
+.group-head { max-width: 1240px; margin: 0 auto 28px; padding: 0 20px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; border-bottom: 1px solid #e3e2dc; padding-bottom: 14px; }
+.group-head h2 { font-size: 34px; letter-spacing: -.02em; }
+.group-head p { color: var(--muted); font-size: 16px; }

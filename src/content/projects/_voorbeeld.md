@@ -11,6 +11,7 @@ summary: Eén zin over het project, die bovenaan de projectpagina staat.
 cardSummary: Iets langere zin voor de kaart op de homepage.   # (optioneel)
 cover: /images/projects/mijn-project-cover.jpg
 hoverImage: /images/projects/mijn-project-2.jpg   # (optioneel) verschijnt bij hover
+groups: [OSM]   # FHC, OSM, Dutchlingo of Fedara
 order: 3                          # volgorde op de homepage (1 = bovenaan)
 featured: true                    # false = niet op de homepage, wel op /projects
 role: Product Designer

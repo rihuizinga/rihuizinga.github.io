@@ -5,6 +5,7 @@ summary: Clickable phone prototypes of OSM and FHC, including onboarding, and th
 cardSummary: Clickable base prototypes of OSM and FHC, including onboarding, and a starter kit so colleagues can prototype their own ideas with Claude Code.
 cover: /images/prototypes/prototyping-cover.jpg
 hoverImage: /images/prototypes/osm-home.jpg
+groups: [FHC, OSM]
 order: 0
 featured: true
 role: UX/UI Designer & Prototyper

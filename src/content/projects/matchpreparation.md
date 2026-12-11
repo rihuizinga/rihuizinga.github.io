@@ -5,6 +5,7 @@ summary: A prominent home screen tile that shows managers exactly what to do to 
 cardSummary: A prominent tile on the OSM home screen that leads to a clear to-do list, so managers always know how prepared they are for their next match.
 cover: /images/projects/matchprep-cover.jpg
 hoverImage: /images/projects/matchprep-list.jpg
+groups: [OSM]
 order: 5
 role: Product Designer
 duration: OSM 26/27

@@ -12,6 +12,8 @@ const projects = defineCollection({
     cardSummary: z.string().optional(),
     cover: z.string(),
     hoverImage: z.string().optional(),
+    // Onder welk product het project op de Projects-pagina staat: FHC, OSM, Dutchlingo of Fedara.
+    groups: z.array(z.string()).default([]),
     order: z.number().default(99),
     featured: z.boolean().default(true),
     role: z.string(),

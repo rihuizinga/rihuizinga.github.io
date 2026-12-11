@@ -5,6 +5,7 @@ summary: The company I built with my business partner. I designed the branding, 
 cardSummary: An international studio for architecture, interior design and construction that I built with my business partner. I designed the branding and helped build the website and a client tool with Claude.
 cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
+groups: [Fedara]
 order: 9
 role: Co-founder, Branding, helped build website & tool
 duration: Ongoing

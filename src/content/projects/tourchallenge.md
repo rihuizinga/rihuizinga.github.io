@@ -5,6 +5,7 @@ summary: A new game mode for Football Head Coach. I designed the feature, made t
 cardSummary: Tour the States and challenge all 32 franchises. A new FHC game mode I designed, illustrated, prototyped and user tested.
 cover: /images/prototypes/tourchallenge-cover.jpg
 hoverImage: /images/prototypes/fhc-campaign.jpg
+groups: [FHC]
 order: 1
 featured: true
 role: UX/UI Designer
