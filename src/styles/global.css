@@ -412,14 +412,22 @@ button { font: inherit; color: inherit; }
 .banner .blob { position: absolute; width: 700px; height: 700px; border-radius: 50%; left: 35%; top: -40%; background: radial-gradient(circle, rgba(255, 255, 255, .45), transparent 60%); animation: drift 12s ease-in-out infinite alternate; }
 @keyframes spin { to { transform: translateY(-50%) rotate(360deg) } }
 /* Mockups die met de ring meedraaien en rechtop blijven */
-.banner .orbit { position: absolute; right: -40px; top: 50%; width: 520px; height: 520px; transform: translateY(-50%); animation: spin 40s linear infinite; z-index: 1; pointer-events: none; }
+.banner { --t: 0deg; touch-action: pan-y; }
+.banner .torus { animation: none !important; transform: translateY(-50%) rotate(var(--t)) !important; }
+.banner .orbit { position: absolute; right: -40px; top: 50%; width: 520px; height: 520px; transform: translateY(-50%) rotate(var(--t)); z-index: 1; cursor: grab; user-select: none; -webkit-user-select: none; }
+.banner.dragging .orbit { cursor: grabbing; }
 .orbit__slot { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform: rotate(var(--a)) translateY(-190px) rotate(calc(-1 * var(--a))); }
-.orbit__dev { position: absolute; left: 0; top: 0; width: 132px; height: 62px; margin: -31px 0 0 -66px; padding: 4px; border-radius: 12px; background: #141819; box-shadow: 0 14px 30px rgba(20, 16, 90, .45); animation: unspin 40s linear infinite; }
+.orbit__dev { position: absolute; left: 0; top: 0; width: 132px; height: 62px; margin: -31px 0 0 -66px; padding: 4px; border-radius: 12px; background: #141819; box-shadow: 0 14px 30px rgba(20, 16, 90, .45); transform: rotate(calc(-1 * var(--t))) scale(var(--s, 1)); transition: box-shadow .3s, outline-color .3s; outline: 3px solid transparent; outline-offset: 2px; -webkit-user-drag: none; }
+.orbit__dev.is-active { --s: 1.22; outline-color: #fff; box-shadow: 0 18px 40px rgba(20, 16, 90, .6); z-index: 2; }
+.orbit__dev:hover, .orbit__dev:focus-visible { outline-color: #fff; }
+.banner__title { position: relative; z-index: 2; }
+.banner__title h1 { padding-left: 120px; }
+.orbit-label { display: inline-flex; gap: 6px; margin: 14px 0 0 120px; padding: 8px 16px; border-radius: 999px; background: rgba(255, 255, 255, .85); color: var(--ink); font-size: 15px; font-weight: 600; transition: background .3s; }
+.orbit-label:hover { background: #fff; }
+.orbit-hint { margin: 10px 0 0 122px; font-size: 13px; color: rgba(20, 20, 40, .6); }
 .orbit__dev--tall { width: 52px; height: 108px; margin: -54px 0 0 -26px; }
 .orbit__dev img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 8px; }
-@keyframes unspin { from { transform: rotate(0) } to { transform: rotate(-360deg) } }
-@media (max-width: 760px) { .banner .orbit { width: 340px; height: 340px; right: -150px; } .orbit__slot { transform: rotate(var(--a)) translateY(-118px) rotate(calc(-1 * var(--a))); } .orbit__dev { scale: .62; } }
-@media (prefers-reduced-motion: reduce) { .banner .orbit, .orbit__dev { animation: none; } }
+@media (max-width: 760px) { .banner .orbit { width: 340px; height: 340px; right: -150px; } .orbit__slot { transform: rotate(var(--a)) translateY(-118px) rotate(calc(-1 * var(--a))); } .orbit__dev { scale: .62; } .banner__title h1 { padding-left: 24px; } .orbit-label { margin-left: 24px; font-size: 13px; padding: 6px 12px; } .orbit-hint { margin-left: 26px; font-size: 12px; } }
 @keyframes drift { to { transform: translate(-120px, 40px) } }
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; padding: 100px 0 100px; }
 .p-card { border: 1px solid #dddcd6; padding: 16px 16px 20px; background: var(--bg); display: block; transition: transform .6s var(--ease), box-shadow .6s var(--ease); }
