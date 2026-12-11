@@ -277,6 +277,36 @@ function initHeroParallax() {
   update();
 }
 
+// Telefoon-demo's: "Play it here" laadt het echte prototype in het telefoonframe.
+// Het prototype draait op zijn eigen formaat (data-w × data-h) en wordt passend geschaald.
+function initDevices() {
+  document.querySelectorAll('[data-device][data-live]').forEach((dev) => {
+    const btn = dev.querySelector('.device-play');
+    const screen = dev.querySelector('.screen');
+    const w = +dev.dataset.w || 844, h = +dev.dataset.h || 390;
+    let frame, close, ro;
+    const fit = () => { if (frame) frame.style.transform = `scale(${screen.clientWidth / w})`; };
+    btn?.addEventListener('click', () => {
+      screen.dataset.html = screen.innerHTML;
+      screen.classList.remove('slides');
+      frame = document.createElement('iframe');
+      Object.assign(frame, { src: dev.dataset.live, title: 'Live prototype', allow: 'fullscreen; autoplay' });
+      frame.style.width = w + 'px'; frame.style.height = h + 'px';
+      screen.replaceChildren(frame); fit();
+      ro = new ResizeObserver(fit); ro.observe(screen);
+      close = document.createElement('button');
+      Object.assign(close, { type: 'button', className: 'device-close', textContent: '×', ariaLabel: 'Close prototype' });
+      close.addEventListener('click', () => {
+        ro.disconnect(); frame = null; close.remove();
+        screen.innerHTML = screen.dataset.html;
+        if (screen.querySelectorAll('img').length > 1) screen.classList.add('slides');
+        dev.classList.remove('is-live');
+      });
+      dev.append(close); dev.classList.add('is-live');
+    });
+  });
+}
+
 initReveal();
 initTypewriter();
 initCounters();
@@ -288,3 +318,4 @@ initSteps();
 initScrollText();
 initDust();
 initHeroParallax();
+initDevices();
