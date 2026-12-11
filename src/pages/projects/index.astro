@@ -35,20 +35,13 @@ const slices = groups.map((g) => {
         <a class="orbit-label" href="#" data-orbit-label><span></span> →</a>
         <p class="orbit-hint">Drag the wheel to browse</p>
       </div>
-      <svg class="torus" viewBox="0 0 400 400" aria-hidden="true">
-        <defs>
-          <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9dcff"/><stop offset=".55" stop-color="#8f9bff"/><stop offset="1" stop-color="#4b47ee"/></linearGradient>
-        </defs>
-        <circle cx="200" cy="200" r="130" fill="none" stroke="#4542ea" stroke-width="110" opacity=".55" />
-        <circle cx="200" cy="200" r="130" fill="none" stroke="url(#tg)" stroke-width="110" stroke-dasharray="11 14" />
-        <circle cx="200" cy="200" r="76" fill="none" stroke="#3633dc" stroke-width="2" opacity=".5" />
-      </svg>
+      <div class="wheel">
       <div class="pie" data-pie>
         <svg viewBox="0 0 100 100" role="img" aria-label={slices.map((s) => `${s.name}: ${s.n} projects`).join(', ')}>
-          <circle cx="50" cy="50" r="53" fill="#fbfaf6" />
-          {slices.map((s) => <a href={`#${s.id.toLowerCase()}`} data-group={s.id} aria-label={`${s.name}, ${s.n} projects`}><path d={s.d} fill={s.color}><title>{s.name} · {s.n}</title></path></a>)}
+          <circle cx="50" cy="50" r="52" fill="#fff" />
+          {slices.map((s) => <a href={`#${s.id.toLowerCase()}`} data-group={s.id} aria-label={`${s.name}, ${s.n} ${s.n === 1 ? 'project' : 'projects'}`}><path d={s.d} fill={s.color}><title>{s.name} · {s.n}</title></path></a>)}
         </svg>
-        <div class="pie__c"><b data-pie-name>{slices[0]?.name}</b><span data-pie-n>{slices[0]?.n} projects</span></div>
+        <div class="pie__c"><b data-pie-name>{slices[0]?.name}</b><span data-pie-n>{slices[0]?.n} {slices[0]?.n === 1 ? 'project' : 'projects'}</span></div>
       </div>
       <div class="orbit" data-orbit>
         {wheel.map((w, i) => (
@@ -56,6 +49,7 @@ const slices = groups.map((g) => {
             <a class={`orbit__dev${w.id === 'dutchlingo' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={w.a} data-title={w.title} data-group={w.group} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.id}.jpg`} alt="" loading="lazy" draggable="false" /></a>
           </div>
         ))}
+      </div>
       </div>
     </div>
   </section>
