@@ -27,18 +27,19 @@ We added a prominent Match Preparation tile to the OSM home screen. A status bar
 
 ## The Match Preparation list
 
-Each item names the problem and the action in one short line, with an icon that matches the screen it opens:
+The list opens with the next match: both teams, their strength, a countdown to kick-off and your preparation status. Below it, every step is one short line with what to do and why it matters, and a thumbs up once it's done:
 
-- **Line-up incomplete:** pick your 11 starters.
-- **Vacant training:** put your coaches to work.
-- **Tactician requested:** decide on your side's tactics.
-- **Specialists needed:** appoint your specialists.
-- **Friendly available:** play a friendly to improve your players.
-- **Secure your account:** make sure you can always get back in.
+- **Analyse your opponent:** use crucial insights from your Analyst.
+- **Complete 4 training sessions:** higher quality players perform better.
+- **Play 1 friendly** and **position your players:** players perform better on their specific position.
+- **Fill your bench** and **pick your starting 11:** teams without 11 players are weakened.
+- **Assign your specialists:** the right specialists boost your team.
+- **Plan Secret Training** and **go on a Training Camp:** hide your tactics and truly boost your team.
+- **Line up fit players:** player quality drops as they get less fit.
 
 </div>
 
-![The Match Preparation list](/images/projects/matchprep-list.jpg)
+![The Match Preparation list with the next match and a thumbs up per step](/images/projects/matchprep-list.jpg)
 
 As managers work through the list, the status on the home screen climbs from Critical up to Great. Daily Login was later added to the same list, so it became the one place to check before every match.
 
