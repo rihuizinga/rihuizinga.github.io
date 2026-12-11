@@ -47,4 +47,4 @@ I helped build an interactive house presentation for our clients with Claude, wi
 
 ## What I learned
 
-Clients understand a design much better when they can walk through it themselves, and it cuts down on back-and-forth questions.
+Some parts of the tool weren't intuitive at first. With my UX/UI background I could spot those issues quickly and propose user-friendly fixes, where someone without that background was more willing to accept the flaws.

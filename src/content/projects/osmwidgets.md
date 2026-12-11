@@ -89,6 +89,8 @@ I built high-fidelity designs in Figma that the developers could reference in re
 1. **Focus enables speed.** A dedicated, distraction-free team can brainstorm, design, build, test and present a working prototype in just three days.
 2. **AI accelerates development.** Developers could use screenshots of the designs to quickly translate concepts into working widgets, although AI credit limits became a constraint during intensive use.
 3. **Figma enables scalable collaboration.** Real-time access to evolving designs and reusable components made parallel collaboration possible and demonstrated that a cross-platform Figma design system for OSM was both feasible and valuable.
+4. **Less is more on a small tile.** A widget has very little space, and adding more information quickly makes it look busy. Each widget needs one clear message.
+5. **Don't reinvent the wheel.** When another company already has a proven idea, like Duolingo's widgets, you can build on it and make it your own, for example with your own mascot, and get the same emotional impact.
 
 ## Next Steps
 
