@@ -10,12 +10,19 @@ const groups = [
   { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
   { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
 ].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
+// Het draaiende wiel bovenaan: afbeelding in /images/orbit + het project waar hij naartoe linkt.
+const wheel = [['o1', 'prototyping'], ['o2', 'osmprototype'], ['o3', 'dutchlingo'], ['o4', 'teamtraining'], ['o5', 'tourchallenge'], ['o6', 'matchpreparation'], ['o7', 'dailylogin'], ['o8', 'missions']]
+  .map(([img, id]) => ({ img, id, title: projects.find((p) => p.id === id)?.data.shortTitle ?? projects.find((p) => p.id === id)?.data.title ?? id }));
 ---
 <Base title="Case Studies & Projects" description="Explore selected product design projects, detailed case studies, and UX processes focused on solving real problems with meaningful outcomes.">
   <section class="frame">
     <div class="banner">
       <div class="blob" aria-hidden="true"></div>
-      <h1 data-reveal="letters">Projects</h1>
+      <div class="banner__title">
+        <h1 data-reveal="letters">Projects</h1>
+        <a class="orbit-label" href="#" data-orbit-label><span></span> →</a>
+        <p class="orbit-hint">Drag the wheel to browse</p>
+      </div>
       <svg class="torus" viewBox="0 0 400 400" aria-hidden="true">
         <defs>
           <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9dcff"/><stop offset=".55" stop-color="#8f9bff"/><stop offset="1" stop-color="#4b47ee"/></linearGradient>
@@ -24,10 +31,10 @@ const groups = [
         <circle cx="200" cy="200" r="130" fill="none" stroke="url(#tg)" stroke-width="110" stroke-dasharray="11 14" />
         <circle cx="200" cy="200" r="76" fill="none" stroke="#3633dc" stroke-width="2" opacity=".5" />
       </svg>
-      <div class="orbit" aria-hidden="true">
-        {[1, 2, 3, 4, 5, 6, 7, 8].map((n, i) => (
-          <div class="orbit__slot" style={`--a:${i * 45}deg`}>
-            <div class={`orbit__dev${n === 3 ? ' orbit__dev--tall' : ''}`}><img src={`/images/orbit/o${n}.jpg`} alt="" loading="lazy" /></div>
+      <div class="orbit" data-orbit>
+        {wheel.map((w, i) => (
+          <div class="orbit__slot" style={`--a:${i * 360 / wheel.length}deg`}>
+            <a class={`orbit__dev${w.img === 'o3' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={i * 360 / wheel.length} data-title={w.title} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.img}.jpg`} alt="" loading="lazy" draggable="false" /></a>
           </div>
         ))}
       </div>
