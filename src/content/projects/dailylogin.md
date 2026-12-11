@@ -62,10 +62,6 @@ I built a **high-fidelity interactive prototype in Figma** and tested it through
 
 Once the concept was more mature, we ran **usability tests with real users through UserTesting**, focusing on whether they could understand the different reward mechanics, navigate the experience and identify anything confusing or difficult to use. Based on the outcomes, we concluded that the feature was user-friendly enough to start the A/B test.
 
-<div class="embed" data-embed="https://embed.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7990-52718&viewport=-6183%2C-1700%2C0.18&scaling=contain&content-scaling=fixed&starting-point-node-id=7990%3A52718&page-id=3313%3A2994&embed-host=share" data-title="Daily Login prototype in Figma">
-<a class="embed-poster" href="https://www.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7990-52718&starting-point-node-id=7990%3A52718&page-id=3313%3A2994&scaling=contain&content-scaling=fixed" target="_blank" rel="noopener"><img src="/images/projects/dailylogin-screen-1.png" alt="The Daily Login prototype" loading="lazy"><span>Play the prototype in Figma ↗</span></a>
-</div>
-
 ![Daily Login reward track in OSM](/images/projects/dailylogin-screen-2.png)
 
 ## Play it yourself
@@ -83,6 +79,14 @@ Once the concept was more mature, we ran **usability tests with real users throu
 </div>
 <div class="proto-links"><a class="btn" href="https://gamebasicsbv.github.io/osm-prototype/?shot=daily&amp;run=document.documentElement.classList.remove(%27shot%27)" target="_blank" rel="noopener">Open prototype <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-dailylogin.svg" alt="QR code to the Daily Login prototype"><figcaption>Scan to open on your phone</figcaption></figure></div>
 </div>
+</div>
+
+### The original Figma prototype
+
+This is the Figma prototype we used back then to test flows like this with players and hand them over to developers. Today we use Claude Code instead, which builds these flows much quicker. The playable version above was made that way.
+
+<div class="embed" data-embed="https://embed.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7990-52718&viewport=-6183%2C-1700%2C0.18&scaling=contain&content-scaling=fixed&starting-point-node-id=7990%3A52718&page-id=3313%3A2994&embed-host=share" data-title="Daily Login prototype in Figma">
+<a class="embed-poster" href="https://www.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7990-52718&starting-point-node-id=7990%3A52718&page-id=3313%3A2994&scaling=contain&content-scaling=fixed" target="_blank" rel="noopener"><img src="/images/projects/dailylogin-screen-1.png" alt="The Daily Login prototype" loading="lazy"><span>Play the prototype in Figma ↗</span></a>
 </div>
 
 ## Impact
