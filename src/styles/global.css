@@ -682,25 +682,41 @@ button { font: inherit; color: inherit; }
 @media (max-width: 760px) { .prose table { font-size: 13.5px; } .prose th, .prose td { padding: 9px 6px; } }
 .prose td:last-child strong { color: inherit; }
 
-/* Fedara-logo: draait 90° en laat de verborgen D, R en F oplichten */
-.fedara-logo { margin: 36px 0; padding: 28px; background: #f7f5f0; border: 1px solid var(--line); }
-.fedara-logo svg { display: block; width: 100%; height: auto; max-height: 460px; }
+/* Fedara-logo: draait 90° en laat de verborgen D, R en F oplichten; klik op een naam om hem direct te zien */
+.fedara-logo { margin: 36px 0; padding: 28px; background: #f7f5f0; border: 1px solid var(--line); display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: center; }
+.fedara-logo svg { display: block; width: 100%; height: auto; max-height: 420px; }
 .fedara-logo line { stroke-width: 7; stroke-linecap: square; fill: none; }
 .fl-turn { transform-box: view-box; transform-origin: 232px 136px; animation: fl-turn 16s var(--ease) infinite; }
 .fl-base line { stroke: #1d1d1f; animation: fl-base 16s ease infinite; }
 .fl-stem { stroke: #1d1d1f !important; stroke-width: 3 !important; stroke-dasharray: 10 10; opacity: 0; animation: fl-stem 16s ease infinite; }
 .fl-letter { opacity: 0; }
 .fl-letter.fl-d line { stroke: #b07d4f; } .fl-letter.fl-r line { stroke: #e0620c; } .fl-letter.fl-f line { stroke: #3a6ea5; }
-.fl-letter.fl-d, .fl-label.fl-d { animation: fl-d 16s ease infinite; }
-.fl-letter.fl-r, .fl-label.fl-r { animation: fl-r 16s ease infinite; }
-.fl-letter.fl-f, .fl-label.fl-f { animation: fl-f 16s ease infinite; }
-.fl-label { opacity: 0; font-family: var(--serif); font-size: 72px; }
-.fl-label tspan { font-family: var(--sans, inherit); font-size: 26px; fill: var(--muted); }
-.fl-label.fl-d { fill: #b07d4f; } .fl-label.fl-r { fill: #e0620c; } .fl-label.fl-f { fill: #3a6ea5; }
+.fl-letter.fl-d { animation: fl-d 16s ease infinite; }
+.fl-letter.fl-r { animation: fl-r 16s ease infinite; }
+.fl-letter.fl-f { animation: fl-f 16s ease infinite; }
 @keyframes fl-turn { 0%, 10% { transform: rotate(0) } 17%, 86% { transform: rotate(90deg) } 93%, 100% { transform: rotate(0) } }
 @keyframes fl-base { 0%, 20% { opacity: 1 } 24%, 78% { opacity: .15 } 82%, 100% { opacity: 1 } }
 @keyframes fl-stem { 0%, 18% { opacity: 0 } 22%, 82% { opacity: .45 } 86%, 100% { opacity: 0 } }
 @keyframes fl-d { 0%, 22% { opacity: 0 } 25%, 37% { opacity: 1 } 40%, 100% { opacity: 0 } }
 @keyframes fl-r { 0%, 40% { opacity: 0 } 43%, 55% { opacity: 1 } 58%, 100% { opacity: 0 } }
 @keyframes fl-f { 0%, 58% { opacity: 0 } 61%, 73% { opacity: 1 } 76%, 100% { opacity: 0 } }
-@media (prefers-reduced-motion: reduce) { .fl-turn, .fl-base line, .fl-stem, .fl-letter, .fl-label { animation: none; } }
+/* Handmatig: een naam aangeklikt */
+.fedara-logo.is-manual .fl-turn, .fedara-logo.is-manual .fl-base line, .fedara-logo.is-manual .fl-stem, .fedara-logo.is-manual .fl-letter { animation: none; }
+.fedara-logo.is-manual .fl-turn { transform: rotate(90deg); transition: transform .8s var(--ease); }
+.fedara-logo.is-manual .fl-base line { opacity: .15; }
+.fedara-logo.is-manual .fl-stem { opacity: .45; }
+.fedara-logo.is-manual .fl-letter { transition: opacity .4s; }
+.fedara-logo[data-show='d'] .fl-letter.fl-d, .fedara-logo[data-show='r'] .fl-letter.fl-r, .fedara-logo[data-show='f'] .fl-letter.fl-f { opacity: 1; }
+.fl-names { display: grid; gap: 10px; justify-items: start; }
+.fl-hint { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
+.fl-names button { display: inline-flex; align-items: baseline; gap: 12px; padding: 8px 18px 8px 14px; border: 1px solid transparent; border-radius: 999px; background: none; font: inherit; font-size: 18px; color: var(--ink-2); cursor: pointer; transition: background .3s, border-color .3s, color .3s; }
+.fl-names button b { font-family: var(--serif); font-size: 34px; font-weight: 400; line-height: 1; min-width: 26px; }
+.fl-names [data-l='d'] b { color: #b07d4f; } .fl-names [data-l='r'] b { color: #e0620c; } .fl-names [data-l='f'] b { color: #3a6ea5; }
+.fl-names button:hover, .fl-names button.is-on { background: #fff; border-color: var(--line); color: var(--ink); }
+.fl-names .fl-play { margin-top: 6px; font-size: 14px; padding: 8px 16px; border-color: var(--line); }
+.fedara-logo:not(.is-manual) .fl-play { display: none; }
+.fl-hint-tap { display: none; }
+@media (hover: none) { .fl-hint-hover { display: none; } .fl-hint-tap { display: inline; } }
+@media (hover: hover) { .fl-names .fl-play { display: none; } }
+@media (max-width: 760px) { .fedara-logo { grid-template-columns: 1fr; padding: 18px; } .fl-names { grid-template-columns: 1fr 1fr 1fr; justify-items: stretch; } .fl-hint, .fl-names .fl-play { grid-column: 1 / -1; } .fl-names button { flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { .fl-turn, .fl-base line, .fl-stem, .fl-letter { animation: none; } }

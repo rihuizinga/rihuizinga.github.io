@@ -320,6 +320,35 @@ initDust();
 initHeroParallax();
 initDevices();
 initEmbeds();
+initFedaraLogo();
+
+// Fedara-logo: klik op een naam om de letter direct te tonen; "Play" start de loop opnieuw.
+function initFedaraLogo() {
+  const box = document.querySelector('[data-fedara-logo]');
+  if (!box) return;
+  const btns = [...box.querySelectorAll('[data-l]')];
+  const mark = (l) => btns.forEach((b) => b.classList.toggle('is-on', b.dataset.l === l));
+  const show = (l) => { box.classList.add('is-manual'); box.dataset.show = l; mark(l); };
+  const resume = () => { box.classList.remove('is-manual'); delete box.dataset.show; };
+  // Muis: hoveren toont de letter, weggaan hervat de loop. Touch: tikken toont de letter.
+  btns.forEach((b) => {
+    b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(b.dataset.l); });
+    b.addEventListener('focus', () => show(b.dataset.l));
+    b.addEventListener('click', () => show(b.dataset.l));
+  });
+  box.querySelector('.fl-names').addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') resume(); });
+  box.querySelector('[data-play]').addEventListener('click', () => {
+    resume();
+    box.getAnimations({ subtree: true }).forEach((a) => (a.currentTime = 0));
+  });
+  // Tijdens de loop: de naam van de letter die oplicht ook markeren.
+  setInterval(() => {
+    if (box.classList.contains('is-manual')) return;
+    const a = box.querySelector('.fl-turn').getAnimations()[0];
+    const t = a ? (a.currentTime % 16000) / 16000 : 0;
+    mark(t > 0.23 && t < 0.39 ? 'd' : t > 0.41 && t < 0.57 ? 'r' : t > 0.59 && t < 0.75 ? 'f' : null);
+  }, 150);
+}
 /* Figma-embeds: op desktop het echte prototype in de pagina. Op touchscreens blijft
    een plaatje met een knop staan die het prototype schermvullend in Figma opent,
    want een kleine Figma-iframe op een telefoon scrolt mee en speelt slecht. */
