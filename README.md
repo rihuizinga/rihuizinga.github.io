@@ -35,12 +35,10 @@ npm run dev
 
 Open daarna http://localhost:4321.
 
-## Op Netlify zetten
+## Online zetten (GitHub Pages)
 
-`netlify.toml` regelt de instellingen al:
+De site staat op https://rihuizinga.github.io en wordt gehost met GitHub Pages.
 
-- het build-commando is `npm run build`,
-- de map die online komt is `dist`,
-- de oude Framer-adressen (`/projects/munchrun---food-delivery-app-redesign` en `/projects/flowpay-fintech`) worden doorgestuurd naar de nieuwe pagina's.
+Zodra je een wijziging naar GitHub pusht (bijvoorbeeld met GitHub Desktop), bouwt GitHub de site automatisch opnieuw en zet hem online. Dat gebeurt met `.github/workflows/deploy.yml`; na een paar minuten zie je het resultaat. Hoe het gaat zie je onder het tabblad **Actions** van de repository.
 
-Koppel je deze map via GitHub aan Netlify, dan wordt de site bij elke wijziging automatisch opnieuw gebouwd.
+De oude Framer-adressen (`/projects/munchrun---food-delivery-app-redesign` en `/projects/flowpay-fintech`) sturen door naar de nieuwe pagina's. Dat staat in `astro.config.mjs`.
