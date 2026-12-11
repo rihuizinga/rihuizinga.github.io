@@ -12,7 +12,18 @@ const groups = [
 ].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
 // Het draaiende wiel bovenaan: afbeelding in /images/orbit + het project waar hij naartoe linkt.
 const wheel = [['o1', 'prototyping'], ['o2', 'osmprototype'], ['o3', 'dutchlingo'], ['o4', 'teamtraining'], ['o5', 'tourchallenge'], ['o6', 'matchpreparation'], ['o7', 'dailylogin'], ['o8', 'missions']]
-  .map(([img, id]) => ({ img, id, title: projects.find((p) => p.id === id)?.data.shortTitle ?? projects.find((p) => p.id === id)?.data.title ?? id }));
+  .map(([img, id]) => { const p = projects.find((x) => x.id === id); return { img, id, title: p?.data.shortTitle ?? p?.data.title ?? id, group: p?.data.groups?.[0] ?? '' }; });
+// Taartdiagram in het midden van het wiel: één punt per product, grootte = aantal projecten.
+const pieColors: Record<string, string> = { FHC: '#f07a1a', OSM: '#2b5fe0', Dutchlingo: '#19a55a', Fedara: '#c2925f' };
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+let start = -90;
+const slices = groups.map((g) => {
+  const sweep = (g.items.length / total) * 360, a0 = start, a1 = start + sweep; start = a1;
+  const pt = (a: number, r: number) => [50 + r * Math.cos((a * Math.PI) / 180), 50 + r * Math.sin((a * Math.PI) / 180)].map((n) => n.toFixed(2)).join(' ');
+  const big = sweep > 180 ? 1 : 0, gap = 1.2;
+  const d = `M ${pt(a0 + gap, 48)} A 48 48 0 ${big} 1 ${pt(a1 - gap, 48)} L ${pt(a1 - gap * 1.8, 27)} A 27 27 0 ${big} 0 ${pt(a0 + gap * 1.8, 27)} Z`;
+  return { id: g.id, name: g.name, n: g.items.length, d, color: pieColors[g.id] ?? '#888' };
+});
 ---
 <Base title="Case Studies & Projects" description="Explore selected product design projects, detailed case studies, and UX processes focused on solving real problems with meaningful outcomes.">
   <section class="frame">
@@ -31,10 +42,17 @@ const wheel = [['o1', 'prototyping'], ['o2', 'osmprototype'], ['o3', 'dutchlingo
         <circle cx="200" cy="200" r="130" fill="none" stroke="url(#tg)" stroke-width="110" stroke-dasharray="11 14" />
         <circle cx="200" cy="200" r="76" fill="none" stroke="#3633dc" stroke-width="2" opacity=".5" />
       </svg>
+      <div class="pie" data-pie>
+        <svg viewBox="0 0 100 100" role="img" aria-label={slices.map((s) => `${s.name}: ${s.n} projects`).join(', ')}>
+          <circle cx="50" cy="50" r="53" fill="#fbfaf6" />
+          {slices.map((s) => <a href={`#${s.id.toLowerCase()}`} data-group={s.id} aria-label={`${s.name}, ${s.n} projects`}><path d={s.d} fill={s.color}><title>{s.name} · {s.n}</title></path></a>)}
+        </svg>
+        <div class="pie__c"><b data-pie-name>{slices[0]?.name}</b><span data-pie-n>{slices[0]?.n} projects</span></div>
+      </div>
       <div class="orbit" data-orbit>
         {wheel.map((w, i) => (
           <div class="orbit__slot" style={`--a:${i * 360 / wheel.length}deg`}>
-            <a class={`orbit__dev${w.img === 'o3' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={i * 360 / wheel.length} data-title={w.title} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.img}.jpg`} alt="" loading="lazy" draggable="false" /></a>
+            <a class={`orbit__dev${w.img === 'o3' ? ' orbit__dev--tall' : ''}`} href={`/projects/${w.id}`} data-a={i * 360 / wheel.length} data-title={w.title} data-group={w.group} aria-label={w.title} draggable="false"><img src={`/images/orbit/${w.img}.jpg`} alt="" loading="lazy" draggable="false" /></a>
           </div>
         ))}
       </div>
