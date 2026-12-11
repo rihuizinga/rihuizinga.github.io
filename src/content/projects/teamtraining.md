@@ -15,6 +15,10 @@ team: OSM product team
 tags: [Redesign, iOS · Android · Web]
 ribbons: [Boost Your Team, Redesign]
 ribbonColor: orange
+impact:
+  - { value: "+22%", label: "Boss Coins spent on training per DAU, Web" }
+  - { value: "+12%", label: "Boss Coins spent on training per DAU, iOS" }
+  - { value: "+7%", label: "Boss Coins spent on training per DAU, Android" }
 ---
 
 ## Project Overview
@@ -43,3 +47,23 @@ This also works the other way around: if your opponent activated a camp, you see
 ![The home screen with an active Training Camp](/images/projects/teamtraining-home.jpg)
 
 The feature was built on iOS, Android and Web.
+
+## Impact
+
+We compared the Boss Coins (BC) that managers spent on Team Training per daily active user, before and after the release.
+
+<!-- impact -->
+
+Spending went up on every platform. The biggest jump was on **Secret Training**: **+43% on Web, +34% on iOS and +23% on Android**. Putting it as Step 1 next to Training Camp made a boost that was easy to overlook part of the routine.
+
+| BC spent per DAU | Before | After | Change |
+|---|---|---|---|
+| Web, Training Camp | 3.15 | 3.73 | +18% |
+| Web, Secret Training | 0.51 | 0.73 | +43% |
+| **Web, total** | **3.90** | **4.77** | **+22%** |
+| iOS, Training Camp | 1.42 | 1.53 | +8% |
+| iOS, Secret Training | 0.25 | 0.34 | +34% |
+| **iOS, total** | **1.78** | **1.98** | **+12%** |
+| Android, Training Camp | 1.12 | 1.17 | +4% |
+| Android, Secret Training | 0.28 | 0.34 | +23% |
+| **Android, total** | **1.55** | **1.67** | **+7%** |
