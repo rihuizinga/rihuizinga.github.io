@@ -321,26 +321,14 @@ initHeroParallax();
 initDevices();
 initEmbeds();
 
-/* Figma-embeds: op touchscreens vangt de iframe het scrollen af. Daarom eerst een
-   laag erover; pas na een tik kun je met het prototype spelen. */
+/* Figma-embeds: op desktop het echte prototype in de pagina. Op touchscreens blijft
+   een plaatje met een knop staan die het prototype schermvullend in Figma opent,
+   want een kleine Figma-iframe op een telefoon scrolt mee en speelt slecht. */
 function initEmbeds() {
-  if (!matchMedia('(pointer: coarse)').matches) return;
-  document.querySelectorAll('.embed').forEach((box) => {
-    const frame = box.querySelector('iframe');
-    if (!frame || box.querySelector('.embed-guard')) return;
-    const guard = document.createElement('button');
-    guard.type = 'button';
-    guard.className = 'embed-guard';
-    guard.innerHTML = '<span>Tap to play the prototype</span>';
-    guard.addEventListener('click', () => {
-      guard.remove();
-      const done = document.createElement('button');
-      done.type = 'button';
-      done.className = 'embed-done';
-      done.textContent = 'Done';
-      done.addEventListener('click', () => { done.remove(); box.appendChild(guard); });
-      box.appendChild(done);
-    });
-    box.appendChild(guard);
+  if (matchMedia('(pointer: coarse)').matches || innerWidth < 760) return;
+  document.querySelectorAll('.embed[data-embed]').forEach((box) => {
+    const f = document.createElement('iframe');
+    f.src = box.dataset.embed; f.title = box.dataset.title || ''; f.loading = 'lazy'; f.allowFullscreen = true;
+    box.replaceChildren(f);
   });
 }
