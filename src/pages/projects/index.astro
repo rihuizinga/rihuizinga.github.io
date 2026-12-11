@@ -24,6 +24,13 @@ const groups = [
         <circle cx="200" cy="200" r="130" fill="none" stroke="url(#tg)" stroke-width="110" stroke-dasharray="11 14" />
         <circle cx="200" cy="200" r="76" fill="none" stroke="#3633dc" stroke-width="2" opacity=".5" />
       </svg>
+      <div class="orbit" aria-hidden="true">
+        {[1, 2, 3, 4, 5, 6, 7, 8].map((n, i) => (
+          <div class="orbit__slot" style={`--a:${i * 45}deg`}>
+            <div class={`orbit__dev${n === 3 ? ' orbit__dev--tall' : ''}`}><img src={`/images/orbit/o${n}.jpg`} alt="" loading="lazy" /></div>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
   <nav class="frame group-nav" aria-label="Products">
