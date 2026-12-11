@@ -86,4 +86,5 @@ I designed the Fedara Arquitectos branding, helped build the website with Claude
 
 ## What I learned
 
-Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.
+1. **Hidden is better than obvious.** It's good that you don't really notice the letters in the logo. People come and go and partners change, so the logo has to work for everyone, even if the company is sold one day.
+2. **Anyone can build with the right guidance.** Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.
