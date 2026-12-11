@@ -58,4 +58,4 @@ I designed the Fedara Arquitectos branding, helped build the website with Claude
 
 ## What I learned
 
-With Claude, a designer can build and launch a real website without a developer. The design decisions still matter most.
+Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.

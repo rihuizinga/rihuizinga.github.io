@@ -61,3 +61,6 @@ I also built a dashboard to follow the data online, such as feedback, drop-off a
 1. **Habits beat motivation.** Asking learners for a daily time and a small promise makes coming back part of their day.
 2. **Measure from day one.** With feedback, drop-off and retention in one dashboard, I can see the effect of every change.
 3. **A friendly character helps.** Tula makes speaking practice, the scariest part of learning a language, feel safe.
+4. **I can build and publish my own web apps.** I used everything I know from the games industry, like motivation features, gamification and games, and my international friends really like using it.
+5. **It's easy to go too deep.** All the classes, exams, images, games and other features made it a big project. Being able to put every idea into it was addictive, but now I'm planning to cut some features to make it less overwhelming.
+6. **Find the balance for beginners.** Feedback showed the classes are still quite difficult for beginners. Unlike Duolingo, I want to teach real grammar rules, so I need to find a good balance between explaining and keeping it easy.

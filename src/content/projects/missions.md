@@ -45,4 +45,6 @@ I was part of the design team, with a colleague leading the design. I ran the su
 
 ## What I learned
 
-Players responded best to small, achievable goals, and having a choice made missions feel less like homework.
+1. **The format was too difficult.** The game designer's format of seven days with three missions per day, and the missions tied to it, turned out to be too hard. Many players got stuck and couldn't finish before the deadline.
+2. **One size doesn't fit all.** We needed to segment players and give different missions to different groups, based on how engaged they are.
+3. **Make the feature itself rewarding.** In surveys, players always say the rewards aren't big enough, but the game's economy limits how big they can be. So the feature itself needs to be more fun and rewarding, not just the reward at the end.

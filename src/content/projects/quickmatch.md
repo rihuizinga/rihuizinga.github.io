@@ -45,4 +45,6 @@ I was part of the design team, with a colleague leading the design. I ran the su
 
 ## What I learned
 
-Feedback works best right after the match. Short, concrete tips get read; long explanations get skipped.
+1. **Reuse makes building fast.** Quick Match was easy to build because the game already had all the functionality we needed, and the design was straightforward.
+2. **My first project with Claude.** After CRM set up the World Cup teams and pools, I used Claude to upload the assets for all teams to our database. This normally took hours of manual work and corrections; now it took minutes. It was a game-changer, and the moment I fell in love with working with Claude.
+3. **Consistent file names matter.** Claude could only find the right assets and link them to the right teams because every file name followed the same pattern.

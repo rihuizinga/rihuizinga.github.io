@@ -80,4 +80,5 @@ Spending went up on every platform. The biggest jump was on **Secret Training**:
 
 ## What I learned
 
-If players can't see what a boost does, it doesn't feel worth it. Making it visible and giving it a clear place in the flow raised spending on every platform, most of all on Secret Training.
+1. **Clear steps and visible impact pay off.** Combining the two features into a step-by-step page and showing the effect of a boost clearly helped increase the Boss Coins spent.
+2. **A few dedicated players can beat a broad audience.** Fewer players used a Training Camp, but more players used all of them, up to six per league. That caused the big increase in Boss Coins spent. Sometimes a few dedicated users are worth more than everyone using a feature a little.

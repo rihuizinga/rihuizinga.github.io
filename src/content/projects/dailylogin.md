@@ -95,7 +95,8 @@ Once the concept was more mature, we ran **usability tests with real users throu
 2. **Impact isn’t always immediate.** The initial impact was smaller than we hoped, but Daily Login created a **flexible, future-proof system**. Reward tracks can be updated, segmented and A/B tested without redesigning the feature, giving us a foundation to continuously experiment and improve its impact.
 3. **Look beyond headline metrics.** Initial retention results were less impactful than hoped, but deeper analysis revealed a more meaningful long-term behavioural shift: **highly engaged users increased by 8%**, suggesting occasional players were becoming more consistent.
 4. **More Shop traffic ≠ more revenue.** Daily Login increased **Shop visits by 20%**, but this didn't translate into higher IAP. Moving an intermediate funnel metric doesn't necessarily move the business outcome behind it.
-5. **Craft can make a difference.** Hand-drawing the flame animation frame by frame and vectorizing it in Illustrator allowed me to create a unique, polished animation that made maintaining a streak feel more rewarding.
+5. **Craft can make a difference.** The fire I animated myself was a success. I tried different fire styles until I found one that worked well in the game, drew it frame by frame and brought it into Illustrator before exporting, which gave me more control over the colour and glow so it matched the game's look.
+6. **Ambitious UI has a cost.** The arrow-shaped tiles and the animations with colours, scaling and moving tiles were complex for developers to build. They led to many bugs and extra design checks, so next time I'd weigh each effect against the build effort earlier.
 
 ## Next Steps
 
