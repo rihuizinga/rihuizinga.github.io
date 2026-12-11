@@ -44,6 +44,20 @@ The website is organised around what visitors come for:
 
 ![Obra: from plan to finished building](/images/projects/fedara-obra.jpg)
 
-## 360° tours before building
+## An interactive house presentation
 
-Clients can walk through their house in a 360° virtual tour before anything is built. For one client we made an interactive presentation of their house, with panoramas of every room, the materials and the technical drawings in one place.
+For one of our clients, Casa Entreclaros in Cuernavaca, we made an interactive presentation of their house with Claude. Instead of a stack of PDFs, everything about the house is in one place, and the client can explore it before anything is built.
+
+![A 360° tour through the living area](/images/projects/tour-360.jpg)
+
+- **360° tours:** walk through every room, floor by floor, and look around by dragging.
+- **Renders:** 91 images of 20 spaces, grouped by area.
+- **Materials:** every finish with its size and where it is used, and a link to the rooms where you can see it.
+- **Electrical materials and accessories:** appliances, fittings and fixtures, with their specs.
+- **Plans:** the technical drawings and details, per area.
+
+![Renders of every space, grouped by floor](/images/projects/tour-renders.jpg)
+
+![Materials with sizes and where they are used](/images/projects/tour-materials.jpg)
+
+The presentation is private, so it is shown here with screenshots only.
