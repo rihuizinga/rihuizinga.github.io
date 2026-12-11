@@ -17,7 +17,7 @@ ribbonColor: orange
 impact:
   - { value: "40+", label: "Clickable OSM screens, rebuilt in ~9½ hours" }
   - { value: "3", label: "User test rounds for FHC Tour Challenge" }
-  - { value: "1", label: "Starter kit, now used by colleagues" }
+  - { value: "In dev", label: "Tour Challenge, built from the prototype’s code" }
 ---
 
 ## Why prototypes
@@ -46,6 +46,7 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 <h3>OSM 26/27</h3>
 <p>I rebuilt the current game as a clickable phone prototype, so designers can build new ideas on top of the real screens instead of starting from an empty canvas.</p>
 <p>It is built from screenshots of the live game as reference, and more than 960 real asset files from the design drive. Designers can ask for their own copy, with its own link, to try an idea without getting in each other's way. Good ideas move back into the base.</p>
+<p>Colleagues now use it to work out new onboarding ideas and test them with users.</p>
 <ul class="proto-facts"><li><strong>~9½ h</strong>of work over two days</li><li><strong>40+</strong>clickable screens</li><li><strong>20+</strong>live updates</li></ul>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
@@ -63,7 +64,8 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 <h3>FHC Tour Challenge</h3>
 <p>Tour Challenge is a new game mode for FHC. Based on the game design specs from my colleague, I designed the whole feature myself, made the images for the comics and built the prototype.</p>
 <p>The comic images had to be approved by the NFLPA. To make those review rounds easy, I also built a small review site that shows each comic before and after, next to the feedback and the player photos.</p>
-<ul class="proto-facts"><li><strong>3</strong>test rounds</li><li><strong>6</strong>testers on iOS and Android</li><li><strong>0</strong>open issues after round 3</li></ul>
+<p>Tour Challenge is now being built by the developers. Because the prototype is real HTML, they can take over all the animations and assets directly. Colleagues also use the FHC prototype to work out new social ideas, such as playing with friends and clans.</p>
+<ul class="proto-facts"><li><strong>3</strong>test rounds</li><li><strong>6</strong>testers on iOS and Android</li><li><strong>In dev</strong>now being built</li></ul>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device landscape" data-device data-live="https://gamebasicsbv.github.io/FHCTourChallengePrototype/" data-w="844" data-h="390">
@@ -100,7 +102,7 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 
 <!-- impact -->
 
-I wrote down this way of working in a guide and a starter kit: a folder that Claude Code reads, so anyone in the studio can start from an idea, a spec or an existing base prototype. Several colleagues at Miniclip now prototype this way, and the first features built like this are on their way to development.
+I wrote down this way of working in a guide and a starter kit: a folder that Claude Code reads, so anyone in the studio can start from an idea, a spec or an existing base prototype. Several colleagues at Miniclip now prototype this way: they build onboarding ideas on the OSM base and social features like playing with friends and clans on the FHC base. Tour Challenge is the first feature built like this that is now in development, and the developers reuse the prototype's animations and assets.
 
 ## Lessons Learned
 
