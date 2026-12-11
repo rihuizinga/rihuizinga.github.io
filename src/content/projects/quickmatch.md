@@ -10,7 +10,7 @@ order: 8
 featured: false
 role: Product Designer
 duration: OSM 26/27
-tools: Figma, Claude Code
+tools: Photoshop, Figma, UserTesting
 team: OSM product team
 tags: [New Mode, iOS · Android]
 ribbons: [More Ways to Play, Feature Design]
