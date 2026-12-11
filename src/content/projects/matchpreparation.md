@@ -58,4 +58,6 @@ I was part of the design team, with a colleague leading the design. I ran the su
 
 ## What I learned
 
-Testing early showed what managers skipped before a match. That made it clear which tasks belonged on the list and how to phrase them. When Daily Login was added later, the list held up without a redesign.
+1. **Easy to find, easy to act on.** New players found Match Preparation quickly.
+2. **Progress is motivating.** The progress bar and its colours made players want to fill it up. It's almost a game in itself.
+3. **A list that helps other features.** The features on the list also saw more engagement and more Boss Coins spent. That was good for our KPIs and for how players discover and use features, so it seemed to have a good overall effect on the game.
