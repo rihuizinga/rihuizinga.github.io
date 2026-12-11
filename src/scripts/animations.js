@@ -319,3 +319,28 @@ initScrollText();
 initDust();
 initHeroParallax();
 initDevices();
+initEmbeds();
+
+/* Figma-embeds: op touchscreens vangt de iframe het scrollen af. Daarom eerst een
+   laag erover; pas na een tik kun je met het prototype spelen. */
+function initEmbeds() {
+  if (!matchMedia('(pointer: coarse)').matches) return;
+  document.querySelectorAll('.embed').forEach((box) => {
+    const frame = box.querySelector('iframe');
+    if (!frame || box.querySelector('.embed-guard')) return;
+    const guard = document.createElement('button');
+    guard.type = 'button';
+    guard.className = 'embed-guard';
+    guard.innerHTML = '<span>Tap to play the prototype</span>';
+    guard.addEventListener('click', () => {
+      guard.remove();
+      const done = document.createElement('button');
+      done.type = 'button';
+      done.className = 'embed-done';
+      done.textContent = 'Done';
+      done.addEventListener('click', () => { done.remove(); box.appendChild(guard); });
+      box.appendChild(done);
+    });
+    box.appendChild(guard);
+  });
+}
