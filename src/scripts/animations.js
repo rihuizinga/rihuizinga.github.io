@@ -345,8 +345,8 @@ function initFedaraLogo() {
   setInterval(() => {
     if (box.classList.contains('is-manual')) return;
     const a = box.querySelector('.fl-turn').getAnimations()[0];
-    const t = a ? (a.currentTime % 16000) / 16000 : 0;
-    mark(t > 0.23 && t < 0.39 ? 'd' : t > 0.41 && t < 0.57 ? 'r' : t > 0.59 && t < 0.75 ? 'f' : null);
+    const t = a ? (a.currentTime % 20000) / 20000 : 0;
+    mark(t > 0.14 && t < 0.28 ? 'd' : t > 0.30 && t < 0.44 ? 'r' : t > 0.46 && t < 0.60 ? 'f' : null);
   }, 150);
 }
 /* Figma-embeds: op desktop het echte prototype in de pagina. Op touchscreens blijft
