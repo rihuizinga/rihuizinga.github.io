@@ -59,16 +59,16 @@ The logo is a row of houses drawn with simple lines. Hidden in those lines are t
 
 The website is organised around what visitors come for:
 
-- **Proyectos:** finished houses, renovations and interiors.
-- **Desarrollos:** residential developments the studio designs, develops and builds, with lots for sale.
-- **Obra:** construction in progress and finished work, so clients can follow their project from anywhere.
-- **Contacto:** start a project directly via WhatsApp, email or phone.
+- **Projects:** finished houses, renovations and interiors.
+- **Developments:** residential developments the studio designs, develops and builds, with lots for sale.
+- **Construction:** construction in progress and finished work, so clients can follow their project from anywhere.
+- **Contact:** start a project directly via WhatsApp, email or phone.
 
-![Proyectos: an overview of the studio's houses](/images/projects/fedara-proyectos.jpg)
+![Projects: an overview of the studio's houses](/images/projects/fedara-proyectos.jpg)
 
-![Desarrollos: lots for sale](/images/projects/fedara-desarrollos.jpg)
+![Developments: lots for sale](/images/projects/fedara-desarrollos.jpg)
 
-![Obra: from plan to finished building](/images/projects/fedara-obra.jpg)
+![Construction: from plan to finished building](/images/projects/fedara-obra.jpg)
 
 We also built an interactive house presentation for our clients: see [Client House Presentation](/projects/fedaratool).
 
