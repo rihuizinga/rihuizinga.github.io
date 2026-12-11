@@ -214,7 +214,8 @@ function initScrollText() {
     const update = () => {
       const r = el.getBoundingClientRect();
       const vh = window.innerHeight;
-      const p = Math.min(1, Math.max(0, (vh * 0.95 - r.top) / (r.height + vh * 0.35)));
+      // Klaar zodra de hele alinea in beeld is (onderkant op 90% van het scherm).
+      const p = Math.min(1, Math.max(0, (vh * 0.95 - r.top) / (r.height + vh * 0.05)));
       const lit = Math.round(p * chars.length);
       chars.forEach((c, i) => c.classList.toggle('lit', i < lit));
     };
