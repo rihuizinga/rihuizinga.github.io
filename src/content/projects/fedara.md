@@ -20,8 +20,6 @@ ribbonColor: pink
 
 **Fedara Arquitectos is a studio for architecture, interior design and construction, focused on Mexico: about 90% of its projects are there. It also works in the rest of the Americas, Europe and Australia.**
 
-Because most clients are in Mexico, the website and the client tool are in Spanish.
-
 Together with my business partner I built the company. I designed the branding, and with the help of Claude I helped build the portfolio website, which we put online with Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
 
 ![The Fedara Arquitectos homepage](/images/projects/fedara-home.jpg)

@@ -20,7 +20,7 @@ ribbonColor: pink
 
 **For our clients at [Fedara Arquitectos](/projects/fedara) we built an interactive presentation of their house, with the help of Claude.**
 
-The first one was for Casa Entreclaros in Cuernavaca, Mexico. Like the website, the tool is in Spanish, because about 90% of Fedara's projects are in Mexico. Instead of a stack of PDFs, everything about the house is in one place, and the client can explore it before anything is built.
+The first one was for Casa Entreclaros in Cuernavaca, Mexico. Instead of a stack of PDFs, everything about the house is in one place, and the client can explore it before anything is built.
 
 ![A 360° tour through the living area](/images/projects/tour-360.jpg)
 
