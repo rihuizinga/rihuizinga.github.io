@@ -41,9 +41,9 @@ const toolIcons = [
   ['miro.png', 'Miro'], ['jira.webp', 'Jira'],
 ];
 const toolCards = [
-  { img: 'figma.png', t: 'Figma & UserTesting', d: 'UI/UX design, prototypes, component libraries and design systems, tested with real players on UserTesting.' },
-  { img: 'illustrator.png', t: 'Photoshop', d: 'Game art, assets and editing, with scripts that automate repetitive production work.' },
-  { img: 'claude.png', t: 'Claude Code & ChatGPT', d: 'Playable prototypes, tools and automations with Claude Code; images and ideas with ChatGPT.' },
+  { img: ['figma.png'], t: 'Figma & UserTesting', d: 'UI/UX design, prototypes, component libraries and design systems, tested with real players on UserTesting.' },
+  { img: ['illustrator.png'], t: 'Photoshop', d: 'Game art, assets and editing, with scripts that automate repetitive production work.' },
+  { img: ['claude.png', 'chatgpt.png'], t: 'Claude Code & ChatGPT', d: 'Playable prototypes, tools and automations with Claude Code; images and ideas with ChatGPT.' },
 ];
 const langs = [['Dutch - native', 100], ['English - advanced', 90], ['Spanish - good', 63], ['French - basic', 30]];
 const steps = ['Research', 'Design', 'Ship', 'Measure', 'Iterate'];
@@ -129,7 +129,7 @@ const steps = ['Research', 'Design', 'Ship', 'Measure', 'Iterate'];
       <div class="tools__grid">
         {toolCards.map((c, i) => (
           <div class="tool-card" data-reveal="up" style={`--d:${i * 120}ms`}>
-            <img src={`/images/tools/${c.img}`} alt="" loading="lazy" />
+            <div class="tool-card__icons">{c.img.map((f) => <img src={`/images/tools/${f}`} alt="" loading="lazy" />)}</div>
             <h3>{c.t}</h3>
             <p>{c.d}</p>
           </div>

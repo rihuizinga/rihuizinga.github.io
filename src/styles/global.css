@@ -303,6 +303,7 @@ button { font: inherit; color: inherit; }
 .tool-card { background: var(--dark-2); border: 1px solid #2c2c2c; padding: 24px; min-height: 284px; transition: transform .5s var(--ease), border-color .4s; }
 .tool-card:hover { transform: translateY(-6px); border-color: #444; }
 .tool-card img { width: 64px; height: 64px; border-radius: 12px; }
+.tool-card__icons { display: flex; gap: 12px; }
 .tool-card h3 { font-size: 21px; margin-top: 20px; color: #eee; letter-spacing: -.01em; }
 .tool-card p { color: #8c8c8c; font-size: 14.5px; margin-top: 8px; line-height: 1.45; }
 
