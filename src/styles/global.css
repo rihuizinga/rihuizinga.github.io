@@ -216,7 +216,7 @@ button { font: inherit; color: inherit; }
   display: flex; align-items: center; gap: 22px; padding: 14px 26px; border-right: 1px solid var(--line);
   font-family: var(--serif); font-size: 30px; letter-spacing: -.02em; white-space: nowrap; color: #2a2c2c;
 }
-.skills-band .item::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #e1342c; }
+.skills-band .item::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #18c23a; box-shadow: 0 0 0 3px rgba(24, 194, 58, .18); }
 
 /* ---------- How I work ---------- */
 .how { padding: 90px 0 130px; overflow: hidden; }
