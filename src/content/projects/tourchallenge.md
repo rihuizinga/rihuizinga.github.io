@@ -81,3 +81,6 @@ Tour Challenge is now being built by the developers. Because the prototype is re
 2. **Point at the exact control.** A to-do only helps if players can see where to act. The “!” on the control solved it.
 3. **Make reviews easy for others.** The before-and-after review site saved a lot of back-and-forth with the NFLPA.
 4. **A prototype can be the handover.** Developers reuse the animations and assets from the prototype's code.
+5. **New skills along the way.** I learned to use tokens more efficiently, to build and publish pages with GitHub, and to create kits and plugins, and then onboard colleagues to do the same.
+6. **Same kit, very different results.** Every colleague takes a different approach. Our game designer's first feature was far too complex, with lots of buttons and settings that would never be playable on a phone screen. Our producer built a play-with-friends league feature that was much easier to understand, but AI had filled in many gaps, so states, texts and consistency were messy. A designer is still needed to filter that out.
+7. **A visual makes the discussion easier.** Having something to click through helps everyone talk about the same thing. It even helped the game designer see that his specs were too complex for a casual mobile game.
