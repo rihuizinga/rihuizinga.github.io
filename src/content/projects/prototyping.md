@@ -93,3 +93,6 @@ Several colleagues now prototype this way: they build social features on the FHC
 3. **Always test on a real phone.** Some issues, like overlapping tiles, only showed on a device.
 4. **Build a base first.** Rebuilding the game's main screens once means every new idea starts in context, instead of from zero.
 5. **Build in layers.** First the flow and structure, then states and edge cases, then the visual design. Changes are cheapest at the bottom.
+6. **New skills along the way.** I learned to use tokens more efficiently, to build and publish pages with GitHub, and to create kits and plugins, and then onboard colleagues to do the same.
+7. **Same kit, very different results.** Every colleague takes a different approach. Our game designer's first feature was far too complex, with lots of buttons and settings that would never be playable on a phone screen. Our producer built a play-with-friends league feature that was much easier to understand, but AI had filled in many gaps, so states, texts and consistency were messy. A designer is still needed to filter that out.
+8. **A visual makes the discussion easier.** Having something to click through helps everyone talk about the same thing. It even helped the game designer see that his specs were too complex for a casual mobile game.
