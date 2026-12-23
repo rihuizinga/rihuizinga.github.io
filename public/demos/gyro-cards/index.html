@@ -34,11 +34,14 @@ body:not(.gy) .tilt,.card.back .tilt{transition:transform .35s cubic-bezier(.2,1
 .ui{display:flex;align-items:center;gap:18px;justify-content:center;flex-wrap:wrap;padding:0 16px}
 .side2{display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:260px}
 .hint{text-align:left;padding:0;margin:0}
-.nav{display:flex;align-items:center;gap:10px}
-.nav button{width:38px;height:38px;padding:0;font-size:20px;line-height:1;background:#ffffff14;color:#e6f6ff;border:1px solid #ffffff2a}
+.stage{position:relative;width:100%;display:flex;align-items:center;justify-content:center}
+.arr{position:absolute;top:50%;z-index:5;width:44px;height:44px;margin-top:-22px;padding:0;font-size:24px;line-height:1;background:#0b1d36cc;color:#e6f6ff;border:1px solid #5ff0ff55;box-shadow:0 0 14px #5ff0ff33;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#prev{left:max(8px,calc(50% - min(48vw,400px)))}#next{right:max(8px,calc(50% - min(48vw,400px)))}
+.dots{margin-top:-4px}
+@media (max-width:560px){#prev{left:max(6px,calc(50% - 31vw - 54px))}#next{right:max(6px,calc(50% - 31vw - 54px))}}
 .dots{display:flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:#ffffff33}.dots i.on{background:#5ff0ff;box-shadow:0 0 8px #5ff0ff}
 .read{font:600 12px/1.3 system-ui;color:#9fd8ea;opacity:.85;font-variant-numeric:tabular-nums;min-height:1.3em}
-.globe{width:132px;height:132px;perspective:520px;position:relative;flex:none}
+.globe{width:132px;height:132px;perspective:520px;position:relative;flex:none;pointer-events:none}
 .globe::after{content:'';position:absolute;left:18%;right:18%;bottom:-10px;height:14px;border-radius:50%;background:radial-gradient(#5ff0ff33,transparent 70%)}
 .core{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,#5ff0ff30,transparent 45%),radial-gradient(circle,transparent 62%,#5ff0ff1c 70.5%,transparent 71%)}
 .gw{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-22deg)}
@@ -80,14 +83,14 @@ body:not(.gy) .tilt,.card.back .tilt{transition:transform .35s cubic-bezier(.2,1
 </style>
 </head>
 <body>
-<div class="row" id="row"></div>
+<div class="stage"><button id="prev" class="arr" type="button" aria-label="Previous card">‹</button><div class="row" id="row"></div><button id="next" class="arr" type="button" aria-label="Next card">›</button></div>
+<span class="dots" id="dots"></span>
 <div class="ui">
  <div class="globe" aria-hidden="true"><div class="core"></div><div class="gw"><i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i><i class="ring r4"></i><i class="ring r5"></i><i class="ax"></i>
   <div class="ph" id="ph"><i class="bk"></i><i class="sl"></i><i class="sr"></i><i class="stp"></i><i class="sbt"></i><i class="f"></i></div></div></div>
  <div class="side2">
   <p class="hint" id="hint"></p>
   <div class="read" id="read"></div>
-  <div class="nav"><button id="prev" type="button" aria-label="Previous card">‹</button><span class="dots" id="dots"></span><button id="next" type="button" aria-label="Next card">›</button></div>
   <button id="later" type="button" hidden>Turn on phone tilt</button>
  </div>
 </div>
