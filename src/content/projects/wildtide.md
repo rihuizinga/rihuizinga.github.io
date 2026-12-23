@@ -60,14 +60,6 @@ You can also [open the cards full screen](/demos/gyro-cards/), which works best 
 I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
 ## What I learned
 
-1. **Two days is enough for a playable game.** With Claude Code I went from an idea to a game I could play with friends on my phone.
-2. **Layered art brings cards to life.** Splitting each card into a background, a character and a name is what makes the tilt feel 3D. One flat picture can't do this.
-3. **Give every layer its own color.** When the character, background and name of a card all had the same color, they blended together. Contrasting colors make each part stand out.
-4. **Custom UI assets give a game its personality.** Buttons, packs and icons made as real artwork make the game feel so much more alive than UI drawn in code by Claude.
-5. **Plan your art in batches.** I wrote the image prompts in batches of 16, the most I can upload at once, with fixed file names. That way every batch dropped straight into the game.
-6. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
-7. **Test every language.** Spanish words are longer, so buttons that fit in English were cut off in Spanish.
-8. **Real phones behave differently.** Playing with a friend worked on my laptop, but failed on mobile data. I only found that out by testing on real phones, and added a backup connection.
-9. **Phones ask for permission.** iPhones only share the motion sensor after you tap a button, so the cards need a clear button for that.
-10. **Small frustrations add up.** After a match, players got lost when they went to upgrade their cards. A button back to the game made playing several rounds with a friend much nicer.
-11. **Balance the economy.** At first, coins came in so fast that packs felt worthless. Higher prices and lower rewards make every new card feel earned.
+1. **ChatGPT draws, Claude directs.** I used ChatGPT as my art department and Claude as my builder and art director. Claude knew from the code which pictures were still missing, so it wrote the prompts for me: exact file names, sizes and backgrounds, in batches of 16 (the most I could upload at once). I pasted them into ChatGPT, dropped the zip back to Claude, and the new art was in the game minutes later. No renaming, no cropping, no guessing.
+2. **Depth is decided in the prompt, not in the code.** The 3D tilt only works because every card was generated as three separate pictures: a background, a character on a see-through background, and a name logo, each in its own contrasting color. The code just moves them at different speeds. A single flat picture, or layers in the same color, can't be fixed later with code.
+3. **When building is fast, my job becomes playtester and director.** Claude could build a feature in minutes and its own tests passed. But only playing on my own iPhone showed what really felt wrong: a result screen with too many choices, friend games that broke on mobile data, and getting lost after a match. The hard part was no longer building things, but noticing what feels off and saying it clearly.
