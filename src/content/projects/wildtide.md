@@ -1,11 +1,11 @@
 ---
-title: Marea Salvaje
-shortTitle: Marea Salvaje
-summary: A two-day experiment. I recreated my favorite game, Marvel Snap, with my own tilting 3D cards and art generated in ChatGPT.
-cardSummary: My own take on Marvel Snap, built in about two days, with cards that tilt as you move your phone and art generated in ChatGPT.
-cover: /images/prototypes/marea-cover.jpg
+title: Wild Tide
+shortTitle: Wild Tide
+summary: A two-day experiment. I recreated my favorite game, Marvel Snap, as a water-themed card game with my own tilting 3D cards and art generated in ChatGPT.
+cardSummary: My own water-themed take on Marvel Snap, built in about two days, with sea creatures, merfolk and monsters of the deep as cards.
+cover: /images/prototypes/wildtide-cover.jpg
 hoverImage: /images/prototypes/marea-board.jpg
-groups: [Marea Salvaje]
+groups: [Wild Tide]
 order: 2.2
 featured: true
 role: Designer & Builder
@@ -13,7 +13,7 @@ duration: About 2 days
 tools: Claude Code, ChatGPT, GitHub Pages
 team: Solo
 tags: [Card Game, 2 Days]
-ribbons: [Built in 2 Days, Art by ChatGPT]
+ribbons: [Built in 2 Days, Water Theme]
 ribbonColor: blue
 ---
 
@@ -22,6 +22,8 @@ ribbonColor: blue
 **Marvel Snap is my favorite game. I reached Infinite rank, and I always thought the art was so cool.**
 
 As an experiment, I wanted to see if I could make my own version: cards that tilt in 3D when you move your phone, with art I generated in ChatGPT. It took me about two days to build.
+
+**The theme is water.** Every card is a creature of the sea: fish, shells, jellyfish, sea mammals, sea birds, merfolk and monsters from the abyss. The places you fight over are reefs, wrecks, coves and wishing wells, and even the card packs are called Tide, Deep and Legend.
 
 <div class="proto">
 <div class="proto-text" data-reveal="up">
@@ -34,13 +36,13 @@ As an experiment, I wanted to see if I could make my own version: cards that til
 <div class="device portrait" data-device>
 <div class="screen slides"><img src="/images/prototypes/marea-board.jpg" alt="A match: three places, cards on both sides" loading="lazy"><img src="/images/prototypes/marea-home.jpg" alt="The home screen with a fan of cards" loading="lazy"><img src="/images/prototypes/marea-coll.jpg" alt="My cards: the deck and the collection" loading="lazy"><img src="/images/prototypes/marea-shop.jpg" alt="The shop with card packs" loading="lazy"></div>
 </div>
-<div class="proto-links"><a class="btn" href="https://rihuizinga.github.io/marea-salvaje/" target="_blank" rel="noopener">Play Marea Salvaje <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-marea.svg" alt="QR code to Marea Salvaje"><figcaption>Scan to open on your phone</figcaption></figure></div>
+<div class="proto-links"><a class="btn" href="https://rihuizinga.github.io/marea-salvaje/" target="_blank" rel="noopener">Play Wild Tide <span>↗</span></a><figure class="qr"><img src="/images/prototypes/qr-marea.svg" alt="QR code to Wild Tide"><figcaption>Scan to open on your phone</figcaption></figure></div>
 </div>
 </div>
 
 ## How I built it
 
-I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
+I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages. You can also try the [tilting cards on their own](/projects/gyrocards/).
 
 ## What I learned
 

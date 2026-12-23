@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gyro cards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 50% 30%,#1d4f7a 0%,#0b1d36 50%,#050a16 100%);color:#e6f6ff;font:600 14px/1.4 system-ui,-apple-system,sans-serif;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;-webkit-user-select:none;user-select:none}
+.row{display:flex;gap:min(4vw,28px);align-items:center;justify-content:center;width:100%;padding:0 12px}
+.card{container-type:inline-size;--rx:0deg;--ry:0deg;--px:0;--py:0;width:min(30vw,220px);aspect-ratio:4/5;perspective:900px;flex:none;cursor:grab;touch-action:none}
+.card:not(.on){display:none}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .12s ease-out}
+.fr{position:absolute;inset:0;border-radius:6%;overflow:hidden;background:linear-gradient(160deg,#e9eef8,#8a93ab 30%,#3a4058 55%,#9aa3bb 80%,#4a5068);padding:3.2%;box-shadow:0 18px 40px #000c}
+.fr .bgw{position:relative;width:100%;height:100%;border-radius:4.5%;overflow:hidden}
+.fr .bg{position:absolute;width:118%;height:118%;left:calc(-9% - var(--px)*7%);top:calc(-9% + var(--py)*7%);object-fit:cover}
+.fr .bgw::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#000b)}
+.ch{position:absolute;inset:3.2%;transform:translateZ(46px);pointer-events:none;clip-path:inset(-40% -30% 0 -30% round 4%)}
+.ch img{position:absolute;left:calc(50% + var(--px)*-3%);bottom:0;height:calc(92% * var(--k,1));transform:translateX(-50%);filter:drop-shadow(0 8px 12px #000c)}
+.ch.wide img{height:auto;width:112%;bottom:10%}
+.nm{position:absolute;left:6%;right:6%;bottom:3%;height:26%;transform:translateZ(70px);pointer-events:none}
+.nm img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 6px #000)}
+.bd{position:absolute;top:-6%;width:32%;aspect-ratio:1;display:grid;place-items:center;transform:translateZ(80px);font:400 22cqw/1 'Bebas Neue',Impact,'Arial Narrow',sans-serif;color:#fff;-webkit-text-stroke:1.4cqw #02060f;paint-order:stroke fill;padding-top:4%}
+.bd.c{left:-7%;background:url(art/ui-energy.webp) center/contain no-repeat}.bd.p{right:-7%;background:url(art/ui-power.webp) center/contain no-repeat}
+.shine{position:absolute;inset:0;border-radius:6%;pointer-events:none;transform:translateZ(1px);mix-blend-mode:screen;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 30%,#ffffff40 calc(48% + var(--px)*20%),transparent 66%)}
+.hint{opacity:.8;text-align:center;padding:0 16px}
+button{font:700 14px system-ui;color:#03222c;background:#5ff0ff;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
+button[hidden]{display:none}
+@media (max-width:560px){.card{width:min(62vw,260px)}.card.side{display:none}}
+@media (prefers-reduced-motion:reduce){.tilt{transition:none}}
+</style>
+</head>
+<body>
+<div class="row" id="row"></div>
+<p class="hint" id="hint">Move your mouse over the cards, or tilt your phone.</p>
+<button id="motion" type="button" hidden>Turn on tilt with your phone</button>
+<script>
+const CARDS=[
+ {id:'siren',c:4,p:5,w:447,h:620,k:1.15},
+ {id:'kraken',c:6,p:3,w:457,h:620,k:1.15},
+ {id:'leviathan',c:6,p:14,w:478,h:620,k:1.12},
+ {id:'moonjelly',c:3,p:3,w:395,h:620},
+ {id:'shark',c:4,p:4,w:620,h:583,k:1.2}];
+const row=document.getElementById('row');
+// on desktop three cards, on a phone one at a time (swipe or tap to change)
+let mid=1;
+row.innerHTML=CARDS.map((x,i)=>`<div class="card" data-i="${i}"><div class="tilt">
+ <div class="fr"><div class="bgw"><img class="bg" src="art/${x.id}-bg.webp" alt=""></div></div>
+ <div class="ch ${x.w>x.h?'wide':''}"><img src="art/${x.id}-ch.webp" style="--k:${x.k||1}" alt=""></div>
+ <div class="nm"><img src="art/${x.id}-nm.webp" alt=""></div>
+ <b class="bd c">${x.c}</b><b class="bd p">${x.p}</b><i class="shine"></i></div></div>`).join('');
+const cards=[...row.children];
+function layout(){cards.forEach((c,i)=>{const d=(i-mid+CARDS.length)%CARDS.length;c.classList.toggle('on',d===0||d===1||d===CARDS.length-1);c.classList.toggle('side',d!==0);c.style.order=d===CARDS.length-1?0:d===0?1:2})}
+layout();
+const set=(c,x,y)=>{c.style.setProperty('--ry',(x*18).toFixed(2)+'deg');c.style.setProperty('--rx',(-y*18).toFixed(2)+'deg');c.style.setProperty('--px',x.toFixed(3));c.style.setProperty('--py',(-y).toFixed(3))};
+// mouse / finger: tilt the card under the pointer
+let lastInput=0,gyro=false;
+cards.forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(gyro)return;const r=c.getBoundingClientRect();set(c,(e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1);lastInput=Date.now()});
+ c.addEventListener('pointerleave',()=>{if(!gyro)set(c,0,0)});
+ c.addEventListener('click',()=>{const i=+c.dataset.i;if(i!==mid){mid=i;layout()}});
+});
+let sx=null;row.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+row.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40){mid=(mid+(dx<0?1:-1)+CARDS.length)%CARDS.length;layout()}});
+// phone: the gyroscope tilts every card, like holding a real card in your hand
+let base=null;
+function onOri(e){if(e.beta==null||e.gamma==null)return;gyro=true;if(base===null)base=e.beta;base+=(e.beta-base)*.01;
+ const cl=v=>Math.max(-1,Math.min(1,v));const x=cl(e.gamma/25),y=cl((e.beta-base)/25);cards.forEach(c=>set(c,x,y));lastInput=Date.now()}
+const btn=document.getElementById('motion');
+const touch=matchMedia('(pointer:coarse)').matches;document.getElementById('hint').textContent=touch?'Tilt your phone to move the cards. Swipe for the next card.':'Move your mouse over the cards.';
+if(touch&&window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){btn.hidden=false;
+ btn.onclick=()=>DeviceOrientationEvent.requestPermission().then(s=>{if(s==='granted'){addEventListener('deviceorientation',onOri);btn.hidden=true}}).catch(()=>{})}
+else addEventListener('deviceorientation',onOri);
+// when nobody touches it, the cards sway slowly so it is clear they are 3D
+const t0=performance.now();
+(function idle(t){if(!gyro&&Date.now()-lastInput>2500){const a=(t-t0)/1000;cards.forEach((c,i)=>set(c,Math.sin(a*.9+i)*.55,Math.cos(a*.7+i*1.3)*.35))}requestAnimationFrame(idle)})(t0);
+</script>
+</body>
+</html>
