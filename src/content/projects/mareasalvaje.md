@@ -46,5 +46,11 @@ I wrote the game with Claude Code and generated all the card art in ChatGPT: a c
 
 1. **Two days is enough for a playable game.** With Claude Code I went from an idea to a game I could play with friends on my phone.
 2. **Layered art brings cards to life.** Splitting each card into a background, a character and a name is what makes the tilt feel 3D.
-3. **Custom UI assets give a game its personality.** Buttons, packs and icons made as real artwork make the game feel so much more alive than UI drawn in code by Claude.
-4. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
+3. **Give every layer its own color.** When the character, background and name of a card all had the same color, they blended together. Contrasting colors make each part stand out.
+4. **Custom UI assets give a game its personality.** Buttons, packs and icons made as real artwork make the game feel so much more alive than UI drawn in code by Claude.
+5. **Plan your art in batches.** I wrote the image prompts in batches of 16, the most I can upload at once, with fixed file names. That way every batch dropped straight into the game.
+6. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
+7. **Test every language.** Spanish words are longer, so buttons that fit in English were cut off in Spanish.
+8. **Real phones behave differently.** Playing with a friend worked on my laptop, but failed on mobile data. I only found that out by testing on real phones, and added a backup connection.
+9. **Small frustrations add up.** After a match, players got lost when they went to upgrade their cards. A button back to the game made playing several rounds with a friend much nicer.
+10. **Balance the economy.** At first, coins came in so fast that packs felt worthless. Higher prices and lower rewards make every new card feel earned.
