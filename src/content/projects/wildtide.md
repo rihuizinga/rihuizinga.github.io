@@ -12,7 +12,7 @@ role: Designer & Builder
 duration: About 2 days
 tools: Claude Code, ChatGPT, GitHub Pages
 team: Solo
-tags: [Card Game, 2 Days]
+tags: [Card Game, Gyro Cards, 2 Days]
 ribbons: [Built in 2 Days, Water Theme]
 ribbonColor: blue
 ---
@@ -40,19 +40,34 @@ As an experiment, I wanted to see if I could make my own version: cards that til
 </div>
 </div>
 
+## The gyro cards
+
+**This is the reason I started Wild Tide: I wanted my own cards that feel like you hold them in your hand.**
+
+On a computer, move your mouse over a card. On a phone, tilt your phone and swipe to see the next card. On an iPhone, tap the button first to allow the motion sensor.
+
+<iframe src="/demos/gyro-cards/" title="Gyro cards demo" loading="lazy" allow="accelerometer; gyroscope" style="width:100%;height:560px;border:0;border-radius:16px;background:#0b1d36;display:block;margin:24px 0"></iframe>
+
+You can also [open the cards full screen](/demos/gyro-cards/), which works best on a phone.
+
+- **Three layers per card.** The background sits at the back and is a bit bigger than the card, so it can slide the other way when you tilt. The character sits in front of it, and the name and numbers float on top.
+- **Mouse or gyroscope.** On a computer the tilt follows your mouse. On a phone it reads the gyroscope, so the cards move like a real card in your hand.
+- **Moving light.** A soft shine slides across the card with the tilt, which makes it feel like a shiny, printed card.
+- **Gently moving when you do nothing,** so it is clear right away that the cards are 3D.
+
 ## How I built it
 
-I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages. You can also try the [tilting cards on their own](/projects/gyrocards/).
-
+I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
 ## What I learned
 
 1. **Two days is enough for a playable game.** With Claude Code I went from an idea to a game I could play with friends on my phone.
-2. **Layered art brings cards to life.** Splitting each card into a background, a character and a name is what makes the tilt feel 3D.
+2. **Layered art brings cards to life.** Splitting each card into a background, a character and a name is what makes the tilt feel 3D. One flat picture can't do this.
 3. **Give every layer its own color.** When the character, background and name of a card all had the same color, they blended together. Contrasting colors make each part stand out.
 4. **Custom UI assets give a game its personality.** Buttons, packs and icons made as real artwork make the game feel so much more alive than UI drawn in code by Claude.
 5. **Plan your art in batches.** I wrote the image prompts in batches of 16, the most I can upload at once, with fixed file names. That way every batch dropped straight into the game.
 6. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
 7. **Test every language.** Spanish words are longer, so buttons that fit in English were cut off in Spanish.
 8. **Real phones behave differently.** Playing with a friend worked on my laptop, but failed on mobile data. I only found that out by testing on real phones, and added a backup connection.
-9. **Small frustrations add up.** After a match, players got lost when they went to upgrade their cards. A button back to the game made playing several rounds with a friend much nicer.
-10. **Balance the economy.** At first, coins came in so fast that packs felt worthless. Higher prices and lower rewards make every new card feel earned.
+9. **Phones ask for permission.** iPhones only share the motion sensor after you tap a button, so the cards need a clear button for that.
+10. **Small frustrations add up.** After a match, players got lost when they went to upgrade their cards. A button back to the game made playing several rounds with a friend much nicer.
+11. **Balance the economy.** At first, coins came in so fast that packs felt worthless. Higher prices and lower rewards make every new card feel earned.

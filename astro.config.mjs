@@ -8,5 +8,8 @@ export default defineConfig({
   redirects: {
     '/projects/munchrun---food-delivery-app-redesign': '/projects/dailylogin',
     '/projects/flowpay-fintech': '/projects/osmwidgets',
+    // Samengevoegd of hernoemd
+    '/projects/gyrocards': '/projects/wildtide',
+    '/projects/mareasalvaje': '/projects/wildtide',
   },
 });
