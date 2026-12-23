@@ -46,4 +46,5 @@ I wrote the game with Claude Code and generated all the card art in ChatGPT: a c
 
 1. **Two days is enough for a playable game.** With Claude Code I went from an idea to a game I could play with friends on my phone.
 2. **Layered art brings cards to life.** Splitting each card into a background, a character and a name is what makes the tilt feel 3D.
-3. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
+3. **Custom UI assets give a game its personality.** Buttons, packs and icons made as real artwork make the game feel so much more alive than UI drawn in code by Claude.
+4. **Clear numbers matter.** On a small phone, the energy and power on the cards have to be big and high-contrast, or the game is hard to read.
