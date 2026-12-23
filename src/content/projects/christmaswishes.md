@@ -1,25 +1,25 @@
 ---
 title: 3D Christmas Wishes
 shortTitle: 3D Christmas Wishes
-summary: A little experiment I made on my holidays, after a day of skiing. A Christmas card you play instead of read.
-cardSummary: A holiday experiment, made after skiing. A Christmas card that takes you up the ski lift, down the slopes and ends with a letter.
+summary: Built in 1 night on my holidays, after a day of skiing. A Christmas card you play instead of read.
+cardSummary: A holiday experiment, built in 1 night after skiing. A Christmas card that takes you up the ski lift, down the slopes and ends with a letter.
 cover: /images/prototypes/christmas-cover.jpg
 hoverImage: /images/prototypes/christmas-letter.jpg
 groups: [Side projects]
 order: 11
 featured: true
 role: Just me, having fun
-duration: Christmas holidays 2026
+duration: 1 night, Christmas holidays 2026
 tools: Claude Code, Three.js, GitHub Pages
 team: Solo
-tags: [Just for fun, 3D]
-ribbons: [Made for fun, Merry Christmas]
+tags: [Built in 1 night, Just for fun, 3D]
+ribbons: [Built in 1 night, Merry Christmas]
 ribbonColor: pink
 ---
 
-## Just for fun
+## Built in 1 night, just for fun
 
-**I was on a skiing holiday and wanted to send my friends something nicer than a standard Christmas message. So after skiing I started playing around with Claude Code, and this came out.**
+**I was on a skiing holiday and wanted to send my friends something nicer than a standard Christmas message. So after skiing I started playing around with Claude Code, and one night later this was the result.**
 
 <div class="proto">
 <div class="proto-text" data-reveal="up">
