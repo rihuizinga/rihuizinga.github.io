@@ -9,7 +9,6 @@ const groups = [
   { id: 'FHC', name: 'FHC', text: 'Football Head Coach at Miniclip, the game I work on now.' },
   { id: 'OSM', name: 'OSM', text: 'Online Soccer Manager at Miniclip, my first four years as a designer.' },
   { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
-  { id: 'Marea', name: 'Marea Salvaje', text: 'My own card game, built in about two days.' },
   { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
   { id: 'Side projects', name: 'Side projects', text: 'Small things I make for fun.' },
 ].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
