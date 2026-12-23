@@ -205,7 +205,9 @@ const touch=matchMedia('(pointer:coarse)').matches;
 document.getElementById('hint').textContent=touch?'Spin around with your phone to turn the cards, tilt it up or down to tilt them. Or drag a card with your finger.':'Move your mouse over the cards, or drag one. On a phone, spin around or tilt it up and down.';
 // iPhone only shares the motion sensors after a tap, so ask nicely first, in the same style as iOS
 if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&typeof E.requestPermission==='function')||/[?&]perm/.test(location.search)){
- setTimeout(()=>perm.classList.add('on'),600);
+ // if motion is already allowed (for example in the other demo on this page), don't ask again
+ let seen=false;addEventListener('deviceorientation',e=>{if(e.beta!=null)seen=true});
+ setTimeout(()=>{if(!seen)perm.classList.add('on')},900);
  document.getElementById('pyes').onclick=()=>{perm.classList.remove('on');gyAsk().then(r=>{later.hidden=r.includes('granted');gyReset()})};
  document.getElementById('pno').onclick=()=>{perm.classList.remove('on');later.hidden=false};
  later.onclick=()=>perm.classList.add('on')}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wild Tide: all cards and the UI kit</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+*{box-sizing:border-box}
+html,body{margin:0}
+html{background:#050a16}
+body{background:radial-gradient(ellipse 140% 900px at 50% 0%,#1d4f7a 0%,#0b1d36 45%,#050a16 100%) no-repeat #050a16;color:#e6f6ff;font:500 14px/1.4 system-ui,-apple-system,sans-serif;-webkit-user-select:none;user-select:none;min-height:100vh}
+#wrap{--rx:0deg;--ry:0deg;--px:0;--py:0}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:#07152acc;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+.tabs{display:flex;gap:6px;background:#ffffff10;padding:4px;border-radius:999px}
+.tabs button{font:700 13px system-ui;border:0;border-radius:999px;padding:8px 14px;background:none;color:#cfe9ff;cursor:pointer}
+.tabs button.on{background:#5ff0ff;color:#03222c}
+.sort{display:flex;gap:4px;align-items:center;font-size:12px;color:#9fd8ea}
+.sort button{font:600 12px system-ui;border:1px solid #ffffff2a;border-radius:999px;padding:5px 10px;background:none;color:#cfe9ff;cursor:pointer}
+.sort button.on{border-color:#5ff0ff;color:#5ff0ff}
+#later{font:700 12px system-ui;border:1px solid #5ff0ff66;border-radius:999px;padding:6px 12px;background:none;color:#5ff0ff;cursor:pointer}
+[hidden]{display:none!important}
+main{padding:18px 14px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(28vw,150px),1fr));gap:26px 14px;padding-top:10px}
+.cw{display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
+.cw small{font:600 11px/1.2 system-ui;color:#9fd8ea;text-align:center;max-width:100%}
+/* a card: three art layers at different depths */
+.card{container-type:inline-size;width:100%;aspect-ratio:4/5;perspective:700px}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry))}
+.fr{position:absolute;inset:0;border-radius:6%;overflow:hidden;background:linear-gradient(160deg,#e9eef8,#8a93ab 30%,#3a4058 55%,#9aa3bb 80%,#4a5068);padding:3.2%;box-shadow:0 10cqw 20cqw #000b}
+.fr .bgw{position:relative;width:100%;height:100%;border-radius:4.5%;overflow:hidden;background:#0b1d36}
+.fr .bg{position:absolute;width:118%;height:118%;left:calc(-9% - var(--px)*7%);top:calc(-9% + var(--py)*7%);object-fit:cover}
+.fr .bgw::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#000b)}
+.ch{position:absolute;inset:3.2%;transform:translateZ(21cqw);pointer-events:none;clip-path:inset(-40% -30% 0 -30% round 4%)}
+.ch img{position:absolute;left:calc(50% + var(--px)*-3%);bottom:0;height:calc(92% * var(--k,1));transform:translateX(-50%);filter:drop-shadow(0 3cqw 5cqw #000c)}
+.ch.wide img{height:auto;width:112%;bottom:10%}
+.nm{position:absolute;left:6%;right:6%;bottom:3%;height:26%;transform:translateZ(32cqw);pointer-events:none}
+.nm img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2cqw 3cqw #000)}
+.bd{position:absolute;top:-6%;width:32%;aspect-ratio:1;display:grid;place-items:center;transform:translateZ(36cqw);font:400 22cqw/1 'Bebas Neue',Impact,'Arial Narrow',sans-serif;color:#fff;-webkit-text-stroke:1.4cqw #02060f;paint-order:stroke fill;padding-top:4%}
+.bd.c{left:-7%;background:url(BASE/ui/ui-energy.webp) center/contain no-repeat}.bd.p{right:-7%;background:url(BASE/ui/ui-power.webp) center/contain no-repeat}
+.shine{position:absolute;inset:0;border-radius:6%;pointer-events:none;transform:translateZ(1px);mix-blend-mode:screen;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 30%,#ffffff40 calc(48% + var(--px)*20%),transparent 66%)}
+/* UI kit */
+.sec{margin:6px 0 30px}
+.sec h2{font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;margin:0 0 4px;color:#fff}
+.sec p{margin:0 0 14px;color:#9fd8ea;font-size:13px}
+.kit{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
+.it{display:flex;flex-direction:column;align-items:center;gap:6px;background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px}
+.it img{display:block;max-width:100%;height:auto}
+.it small{font:600 10px/1.2 ui-monospace,Menlo,monospace;color:#7fb8cc}
+.pk{perspective:700px;width:min(26vw,130px)}
+.pk .tilt{aspect-ratio:308/431}
+.pk img{width:100%;height:100%;filter:drop-shadow(0 10px 14px #000a)}
+.pk .tilt::after{content:'';position:absolute;inset:0;border-radius:6%;mix-blend-mode:screen;pointer-events:none;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 35%,#ffffff35 calc(50% + var(--px)*20%),transparent 65%)}
+/* zoom */
+#zoom{position:fixed;inset:0;z-index:40;display:grid;place-items:center;align-content:center;gap:18px;padding:20px;background:#02060fd9;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .25s}
+#zoom.on{opacity:1;pointer-events:auto}
+#zoom .card{width:min(66vw,300px);touch-action:none;cursor:grab}
+#zoom .zt{max-width:320px;text-align:center}
+#zoom .zt b{display:block;font:400 30px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.03em;color:#fff;margin-bottom:6px}
+#zoom .zt span{color:#cfe9ff}
+#zoom .zx{font:600 12px system-ui;color:#9fd8ea;opacity:.8}
+#zoom .card.back .tilt{transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+/* permission popup, in the style of iOS */
+#perm{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#02060fb8;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s}
+#perm.on{opacity:1;pointer-events:auto}
+.al{width:min(290px,84vw);border-radius:18px;overflow:hidden;background:#f2f2f7ee;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:#000;text-align:center;font:400 13px/1.35 -apple-system,system-ui,sans-serif;box-shadow:0 20px 60px #000a;transform:scale(1.1);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}
+#perm.on .al{transform:none}
+.al .pv{height:150px;display:flex;align-items:center;justify-content:center;gap:10px;background:radial-gradient(ellipse at 50% 40%,#1d4f7a,#0b1d36 70%);perspective:500px;overflow:hidden}
+.mini{width:64px;aspect-ratio:4/5;position:relative;transform-style:preserve-3d;animation:minitilt 3.2s ease-in-out infinite}
+.mini:nth-child(2){width:80px;animation-delay:-.4s}.mini:nth-child(3){animation-delay:-.8s}
+.mini img{position:absolute;display:block}
+.mini .b{inset:0;width:100%;height:100%;object-fit:cover;border-radius:6px;border:3px solid #cfd6e6;box-shadow:0 10px 20px #000a}
+.mini .c{left:50%;bottom:3px;height:96%;transform:translateX(-50%) translateZ(24px);filter:drop-shadow(0 4px 6px #000a)}
+@keyframes minitilt{0%,100%{transform:rotateY(-24deg) rotateX(8deg)}50%{transform:rotateY(24deg) rotateX(-6deg)}}
+.al h3{margin:16px 16px 4px;font:600 17px/1.3 -apple-system,system-ui,sans-serif}
+.al p{margin:0 16px 16px;color:#3c3c43}
+.al .bt{display:flex;border-top:.5px solid #3c3c4350}
+.al .bt button{flex:1;background:none;border:0;padding:12px 0;font:400 17px -apple-system,system-ui,sans-serif;color:#007aff;cursor:pointer}
+.al .bt button+button{border-left:.5px solid #3c3c4350;font-weight:600}
+@media (max-width:560px){header{flex-wrap:wrap}.sort{order:3;width:100%}}
+@media (prefers-reduced-motion:reduce){.mini{animation:none}}
+</style>
+</head>
+<body>
+<div id="wrap">
+<header>
+ <div class="tabs" role="tablist"><button class="on" data-tab="cards" type="button">Cards</button><button data-tab="kit" type="button">UI kit</button></div>
+ <button id="later" type="button" hidden>Turn on phone tilt</button>
+ <div class="sort" id="sort">Sort <button class="on" data-s="c" type="button">Energy</button><button data-s="p" type="button">Power</button><button data-s="n" type="button">Name</button></div>
+</header>
+<main>
+ <section id="cards"><div class="grid" id="grid"></div></section>
+ <section id="kit" hidden></section>
+</main>
+<div id="zoom" role="dialog" aria-modal="true"><div class="card" id="zc"></div><div class="zt" id="zt"></div><div class="zx">Drag the card to turn it · tap outside to close</div></div>
+</div>
+<div id="perm" role="dialog" aria-modal="true" aria-labelledby="pt"><div class="al">
+ <div class="pv" id="pv"></div>
+ <h3 id="pt">Let the cards come alive?</h3>
+ <p>Allow motion &amp; orientation, then spin around or tilt your phone up and down and watch every card move with you. Your iPhone asks once more: tap Allow there too.</p>
+ <div class="bt"><button id="pno" type="button">Not now</button><button id="pyes" type="button">Allow</button></div>
+</div></div>
+<script>
+const BASE=(new URLSearchParams(location.search).get('base')||'/marea-salvaje/art').replace(/\/$/,'');
+document.querySelectorAll('style').forEach(s=>s.textContent=s.textContent.replaceAll('BASE/',BASE+'/'));
+const CARDS=[{"id":"wisp","n":"Spark wisp","c":1,"p":1,"t":"When played: you get +1 energy next turn.","w":494,"h":620,"k":1},{"id":"mole","n":"Burrow mole","c":1,"p":1,"t":"When played: you get an extra card.","w":496,"h":620,"k":1},{"id":"moth","n":"Lantern moth","c":1,"p":1,"t":"When played: gets the power of the strongest enemy card here (up to 6).","w":496,"h":620,"k":1},{"id":"crab","n":"Shell crab","c":1,"p":2,"t":"Nothing can lower its power.","w":496,"h":620,"k":1},{"id":"sprout","n":"Glow sprout","c":1,"p":1,"t":"At the end of each turn, it gets +1 power.","w":495,"h":620,"k":1},{"id":"fox","n":"Ember fox","c":2,"p":2,"t":"When played: destroys the weakest enemy card here if it has 2 power or less.","w":567,"h":620,"k":1},{"id":"knight","n":"Moss knight","c":2,"p":2,"t":"Always: your other cards here have +1 power.","w":499,"h":620,"k":1},{"id":"frog","n":"Pond frog","c":2,"p":2,"t":"When played: adds a 2-power tadpole to another place.","w":495,"h":620,"k":1},{"id":"owl","n":"Night owl","c":2,"p":2,"t":"When played: all hidden places are revealed now. +1 power for each one.","w":496,"h":620,"k":1},{"id":"bee","n":"Honey bee","c":2,"p":1,"t":"When played: steals 1 power from each enemy card here.","w":500,"h":620,"k":1.3},{"id":"witch","n":"Bramble witch","c":3,"p":3,"t":"When played: this place turns into a random place.","w":496,"h":620,"k":1},{"id":"heron","n":"Storm heron","c":3,"p":3,"t":"When played: +3 power if it is your only card here.","w":479,"h":620,"k":1},{"id":"tortoise","n":"Iron tortoise","c":3,"p":3,"t":"Always: +1 power for each other card here, yours and the enemy’s.","w":470,"h":620,"k":1},{"id":"golem","n":"Coral golem","c":3,"p":3,"t":"When played: destroys the weakest other card here, yours or the enemy’s.","w":488,"h":620,"k":1.23},{"id":"eagle","n":"Gale eagle","c":3,"p":3,"t":"When played: +3 power if you are losing here.","w":446,"h":620,"k":1.25},{"id":"bell","n":"Hollow bell","c":4,"p":4,"t":"End of turn: enemy cards here get −1 power.","w":447,"h":620,"k":1},{"id":"ox","n":"Glacier ox","c":4,"p":4,"t":"When played: enemy cards here that cost 3 or less get −2 power.","w":523,"h":620,"k":1.19},{"id":"lion","n":"Thunder lion","c":4,"p":3,"t":"When played: +2 power for each of your other cards here.","w":418,"h":620,"k":1.3},{"id":"troll","n":"Stone troll","c":4,"p":7,"t":"When played: your other cards here get −1 power.","w":461,"h":620,"k":1.26},{"id":"drake","n":"Cinder drake","c":5,"p":6,"t":"When played: enemy cards here get −1 power. Any that drop to 0 or less are destroyed.","w":464,"h":620,"k":1.15},{"id":"oak","n":"Ancient oak","c":5,"p":4,"t":"End of turn: your other cards here get +1 power.","w":492,"h":620,"k":1.25},{"id":"phoenix","n":"Phoenix","c":5,"p":6,"t":"When played: your weakest other card gets +4 power.","w":467,"h":620,"k":1.23},{"id":"seer","n":"Star seer","c":6,"p":7,"t":"When played: all your other cards get +1 power.","w":460,"h":620,"k":1.18},{"id":"whale","n":"Sky whale","c":6,"p":12,"t":"When played: all other cards here, on both sides, get −2 power.","w":515,"h":620,"k":1.08},{"id":"hopper","n":"Tide hopper","c":1,"p":2,"t":"When played: the cheapest card in your hand gets +3 power.","w":563,"h":620,"k":1.25},{"id":"eel","n":"Whirlpool eel","c":3,"p":3,"t":"When played: the newest enemy card here gets −3 power.","w":512,"h":620,"k":1.2},{"id":"guardian","n":"Reef guardian","c":2,"p":2,"t":"When played: the most expensive card in your hand gets +3 power.","w":515,"h":620,"k":1.15},{"id":"shark","n":"Hunter shark","c":4,"p":4,"t":"When played: destroys the weakest enemy card here.","w":620,"h":583,"k":1.2},{"id":"fog","n":"Fog spirit","c":3,"p":3,"t":"Always: “When played” abilities don’t happen here.","w":460,"h":620,"k":1.22},{"id":"echo","n":"Echo shell","c":3,"p":6,"t":"End of turn: −1 power (it gets tired).","w":439,"h":620,"k":1.2},{"id":"nest","n":"Mother turtle","c":3,"p":6,"t":"When played: every card still in your deck gets +1 power.","w":530,"h":620,"k":1.15},{"id":"leech","n":"Sea leech","c":2,"p":2,"t":"When played: every card in the enemy’s deck gets −1 power.","w":432,"h":620,"k":1.12},{"id":"diver","n":"Pearl diver","c":3,"p":3,"t":"When played: 2 random cards in your hand get +2 power.","w":444,"h":620,"k":1.2},{"id":"gull","n":"Gull thief","c":3,"p":3,"t":"When played: 2 random cards in the enemy’s hand get −2 power.","w":503,"h":620,"k":1.2},{"id":"caller","n":"Tide caller","c":4,"p":3,"t":"When played: the next card you play has double power.","w":444,"h":620,"k":1.12},{"id":"squid","n":"Ink squid","c":4,"p":4,"t":"When played: halves the power of the strongest enemy card here.","w":605,"h":620,"k":1.12},{"id":"parrot","n":"Mimic parrot","c":1,"p":2,"t":"When played: if the enemy played a card here this turn, you get a copy of it.","w":563,"h":620,"k":1.15},{"id":"otter","n":"Pickpocket otter","c":2,"p":2,"t":"When played: the enemy throws away a random card from their hand.","w":577,"h":620,"k":1.15},{"id":"siren","n":"Silencing siren","c":4,"p":5,"t":"When played: the top 2 cards of your deck get +3 power.","w":447,"h":620,"k":1.15},{"id":"drum","n":"Coral drummer","c":4,"p":8,"t":"When played: your other cards here get −1 power.","w":491,"h":620,"k":1.15},{"id":"lurker","n":"Reef lurker","c":2,"p":2,"t":"When played: +3 power if the enemy played a card here this turn.","w":475,"h":620,"k":1.15},{"id":"angler","n":"Angler fish","c":4,"p":4,"t":"When played: +2 power for each card the enemy played here this turn.","w":620,"h":597,"k":1.2},{"id":"clam","n":"Snap clam","c":1,"p":1,"t":"When played: if the enemy played a card here this turn, it gets +2 and that card gets −2.","w":516,"h":620,"k":1.15},{"id":"ray","n":"Drift ray","c":2,"p":3,"t":"End of turn: +2 power if the enemy played a card here this turn.","w":620,"h":583,"k":1.15},{"id":"leviathan","n":"Abyss leviathan","c":6,"p":14,"t":"No ability. Simply enormous.","w":478,"h":620,"k":1.12},{"id":"starfish","n":"Lucky starfish","c":4,"p":4,"t":"Always: the “Always” abilities of your cards here count double.","w":438,"h":620,"k":1.15},{"id":"piper","n":"Reef piper","c":3,"p":3,"t":"When played: all cards in your hand get +1 power.","w":427,"h":620,"k":1.15},{"id":"anemone","n":"Twin anemone","c":3,"p":2,"t":"When played: if your next card is played here, its power is doubled.","w":530,"h":620,"k":1.12},{"id":"kraken","n":"Mirror kraken","c":6,"p":3,"t":"When played: doubles the power of your other cards here.","w":457,"h":620,"k":1.15},{"id":"abyss","n":"Abyss maw","c":3,"p":2,"t":"When played: destroys your other cards here. +3 power for each one.","w":507,"h":620,"k":1.2},{"id":"bonecrab","n":"Bone crab","c":2,"p":1,"t":"The first time it is destroyed, it comes back at another place with +2 power.","w":521,"h":620,"k":1},{"id":"wreckgull","n":"Wreck gull","c":1,"p":2,"t":"When played: steals the top card of the enemy’s deck into your hand.","w":480,"h":620,"k":1},{"id":"mirrorjelly","n":"Mirror jelly","c":3,"p":2,"t":"When played: copies your strongest other card here and puts the copy at another place.","w":355,"h":620,"k":1},{"id":"riptide","n":"Riptide","c":4,"p":5,"t":"When played: cards in your hand that cost 4 or more get +2 power.","w":500,"h":620,"k":1},{"id":"captain","n":"Minnow captain","c":2,"p":1,"t":"Always: +1 power for each enemy card here.","w":499,"h":620,"k":1},{"id":"moonjelly","n":"Moon jelly","c":3,"p":3,"t":"When played: repeats the “When played” ability of another of your cards here.","w":395,"h":620,"k":1},{"id":"hermit","n":"Map hermit","c":3,"p":3,"t":"Always: your cards here can’t be destroyed.","w":486,"h":620,"k":1},{"id":"seal","n":"Scout seal","c":2,"p":5,"t":"No ability. Big and strong.","w":620,"h":509,"k":1.15},{"id":"keeper","n":"Lighthouse keeper","c":2,"p":2,"t":"When played: you draw a card, and it gets +1 power.","w":491,"h":620,"k":1},{"id":"bottle","n":"Message bottle","c":1,"p":1,"t":"When played: adds a random 1-cost card to your hand.","w":366,"h":620,"k":1},{"id":"undertow","n":"Undertow","c":3,"p":3,"t":"When played: returns one of your other cards here to your hand with +3 power.","w":494,"h":620,"k":1},{"id":"pearl","n":"Pearl hunter","c":2,"p":3,"t":"End of turn: a random card in your hand gets +1 power.","w":479,"h":620,"k":1},{"id":"petrel","n":"Storm petrel","c":3,"p":3,"t":"When played: pulls the weakest enemy card from another place to here.","w":494,"h":620,"k":1},{"id":"twincrab","n":"Twin crabs","c":2,"p":2,"t":"When played: adds a copy of this card to your hand.","w":513,"h":620,"k":1},{"id":"whalesong","n":"Old whale song","c":5,"p":8,"t":"When played: the enemy can’t play cards here next turn.","w":494,"h":620,"k":1},{"id":"ghostship","n":"Ghost ship","c":6,"p":0,"t":"Always: +3 power for each card destroyed this game.","w":554,"h":620,"k":1},{"id":"bat","n":"Vampire bat","c":1,"p":1,"t":"Always: +2 power whenever a card here is destroyed.","w":511,"h":620,"k":1},{"id":"hound","n":"Grave hound","c":2,"p":2,"t":"When destroyed: destroys the weakest enemy card here.","w":550,"h":620,"k":1},{"id":"raven","n":"Night raven","c":3,"p":3,"t":"When played: your last destroyed card comes back to your hand.","w":476,"h":620,"k":1},{"id":"countess","n":"Blood countess","c":4,"p":4,"t":"When played: destroys your weakest other card here and takes its power.","w":470,"h":620,"k":1},{"id":"merchant","n":"Desert merchant","c":2,"p":2,"t":"When played: a random card in your hand costs 1 less.","w":475,"h":620,"k":1},{"id":"sphinx","n":"Sun sphinx","c":4,"p":4,"t":"End of turn: +1 power for each energy you didn’t use.","w":512,"h":620,"k":1},{"id":"colossus","n":"Sun colossus","c":6,"p":10,"t":"Costs 1 less for each place you are winning.","w":483,"h":620,"k":1},{"id":"lsprite","n":"Lightning sprite","c":0,"p":1,"t":"When played: +1 power for each other card you played this turn.","w":500,"h":620,"k":1},{"id":"rod","n":"Lightning rod","c":2,"p":3,"t":"When played: the next card you play this turn gets +2 power.","w":435,"h":620,"k":1},{"id":"stormcaller","n":"Storm caller","c":3,"p":2,"t":"When played: +2 power for each other card you played this turn.","w":502,"h":620,"k":1},{"id":"thunderbird","n":"Thunderbird","c":5,"p":6,"t":"When played: +3 power if you used all your energy this turn.","w":511,"h":620,"k":1},{"id":"wsprite","n":"Wind sprite","c":1,"p":2,"t":"When played: moves another of your cards here to another place.","w":506,"h":620,"k":1},{"id":"glider","n":"Cloud glider","c":2,"p":3,"t":"Once per game, after it is revealed, you can drag it to another place.","w":532,"h":620,"k":1},{"id":"hawk","n":"Gust hawk","c":3,"p":3,"t":"End of turn: if you are losing here, it jumps to another place (once).","w":610,"h":620,"k":1},{"id":"monkey","n":"Cyclone monkey","c":3,"p":3,"t":"When played: pushes the strongest enemy card here to another place.","w":532,"h":620,"k":1},{"id":"djinn","n":"Tornado djinn","c":5,"p":5,"t":"When played: two random enemy cards at different places swap places.","w":422,"h":620,"k":1},{"id":"toad","n":"Spore toad","c":2,"p":1,"t":"When destroyed: adds two 1-power spores here.","w":582,"h":620,"k":1},{"id":"ivy","n":"Ivy sprite","c":3,"p":2,"t":"When played: fills your empty spots here with 1-power vines.","w":499,"h":620,"k":1},{"id":"elder","n":"Mushroom elder","c":4,"p":3,"t":"End of turn: your 1-power cards here get +1 power.","w":416,"h":620,"k":1},{"id":"hare","n":"Snow hare","c":1,"p":2,"t":"When played: the next enemy card played here gets −2 power.","w":440,"h":620,"k":1},{"id":"gguard","n":"Glacier guard","c":3,"p":3,"t":"Always: your other cards here can’t lose power.","w":516,"h":620,"k":1},{"id":"wolf","n":"Frost wolf","c":3,"p":3,"t":"When played: the strongest enemy card here is frozen and can’t gain power.","w":620,"h":559,"k":1},{"id":"apprentice","n":"Apprentice witch","c":1,"p":2,"t":"When played: the next hidden place turns into a random place.","w":465,"h":620,"k":1},{"id":"hex","n":"Hex witch","c":2,"p":2,"t":"When played: this place loses its effect.","w":351,"h":620,"k":1},{"id":"mirrorwitch","n":"Mirror witch","c":3,"p":3,"t":"When played: another place becomes a copy of this place.","w":384,"h":620,"k":1},{"id":"portal","n":"Portal mage","c":4,"p":4,"t":"When played: this place and another place swap their effects.","w":471,"h":620,"k":1},{"id":"sage","n":"Silence sage","c":4,"p":5,"t":"When played: “Always” abilities here stop working.","w":489,"h":620,"k":1},{"id":"coven","n":"Coven mother","c":5,"p":6,"t":"Always: +2 power for each place that changed this game.","w":422,"h":620,"k":1},{"id":"stargazer","n":"Stargazer","c":2,"p":2,"t":"When played: shows you the next card in your deck, and it gets +2 power.","w":364,"h":620,"k":1},{"id":"teller","n":"Fortune teller","c":2,"p":2,"t":"When played: takes the strongest of the top 3 cards of your deck into your hand.","w":328,"h":620,"k":1},{"id":"eye","n":"All-seeing eye","c":5,"p":5,"t":"When played: shows you the enemy’s hand. +1 power for each card in it.","w":503,"h":620,"k":1},{"id":"squire","n":"Squire","c":1,"p":2,"t":"When played: throws away the cheapest card in your hand, then you draw 2 cards.","w":482,"h":620,"k":1},{"id":"cursed","n":"Cursed blade","c":2,"p":4,"t":"When it is thrown away: it goes into play at a random place instead.","w":376,"h":620,"k":1},{"id":"rogue","n":"Shadow rogue","c":2,"p":2,"t":"When played: the enemy throws away the most expensive card in their hand.","w":543,"h":620,"k":1},{"id":"dancer","n":"Blade dancer","c":3,"p":2,"t":"Always: +2 power for each card you threw away this game.","w":463,"h":620,"k":1},{"id":"saint","n":"Sword saint","c":6,"p":8,"t":"Costs 1 less for each card you threw away this game.","w":497,"h":620,"k":1},{"id":"spore","n":"Spore","c":0,"p":1,"t":"Made by Spore toad.","w":522,"h":620,"k":1},{"id":"vine","n":"Vine","c":0,"p":1,"t":"Made by Ivy sprite.","w":354,"h":620,"k":1},{"id":"tad","n":"Tadpole","c":0,"p":2,"t":"Made by Pond frog.","w":620,"h":513,"k":1}];
+const $=s=>document.querySelector(s),wrap=$('#wrap'),grid=$('#grid');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cardH=(x,lazy)=>`<div class="tilt"><div class="fr"><div class="bgw"><img class="bg" src="${BASE}/${x.id}-bg.webp" alt="" ${lazy?'loading="lazy"':''} decoding="async"></div></div>
+ <div class="ch ${x.w>x.h?'wide':''}"><img src="${BASE}/${x.id}-ch.webp" style="--k:${x.k}" alt="" ${lazy?'loading="lazy"':''} decoding="async"></div>
+ <div class="nm"><img src="${BASE}/${x.id}-nm.webp" alt="${esc(x.n)}" ${lazy?'loading="lazy"':''} decoding="async"></div>
+ <b class="bd c">${x.c}</b><b class="bd p">${x.p}</b><i class="shine"></i></div>`;
+let sortBy='c';
+function drawGrid(){
+ const L=[...CARDS].sort((a,b)=>sortBy==='n'?a.n.localeCompare(b.n):(a[sortBy]-b[sortBy])||a.n.localeCompare(b.n));
+ grid.innerHTML=L.map(x=>`<div class="cw" data-id="${x.id}"><div class="card">${cardH(x,true)}</div><small>${esc(x.n)}</small></div>`).join('');
+}
+drawGrid();
+$('#sort').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;$('#sort').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));drawGrid()});
+// tabs
+$('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;
+ $('.tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+ $('#cards').hidden=b.dataset.tab!=='cards';$('#kit').hidden=b.dataset.tab!=='kit';$('#sort').hidden=b.dataset.tab!=='cards';
+ if(b.dataset.tab==='kit'&&!$('#kit').innerHTML)drawKit();scrollTo(0,0)});
+// the UI kit: every custom asset in the game, grouped
+const KIT=[
+ ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
+ ['Pack names','Logo-style titles that sit on the shop tiles.',['name-tide','name-deep','name-legend','name-mystery','name-boost','name-theme','name-mega'],170],
+ ['Buttons and tabs','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger','ui-tab-on','ui-tab-off'],200],
+ ['Energy, power and results','The badges on every card, the turn counter and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-turn','ui-snap','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
+ ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-coins','icon-cube','icon-deck','icon-card-gift','icon-boost','icon-filter','icon-sort','icon-swap','icon-lock','icon-avatar','icon-cardback'],64],
+ ['Card families','One badge per family, each in its own color so they never blend together.',['th-fish','th-shell','th-jelly','th-mammal','th-bird','th-mer','th-abyss','th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
+ ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-ring','ui-avatar-hex','ui-avatar-hex-gold'],90],
+ ['Effects','Small bursts that play when a card does its thing.',['fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
+ ['Board','The background behind every match.',['board-bg'],180]];
+function drawKit(){
+ $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit">${ids.map(id=>sz==='pack'
+  ?`<div class="it"><div class="pk"><div class="tilt"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy"></div></div><small>${id}</small></div>`
+  :`<div class="it"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy" style="width:${sz}px"><small>${id}</small></div>`).join('')}</div></div>`).join('');
+}
+// tap a card: see it big, with what it does
+const zoom=$('#zoom'),zc=$('#zc');
+grid.addEventListener('click',e=>{const w=e.target.closest('.cw');if(!w)return;const x=CARDS.find(c=>c.id===w.dataset.id);
+ zc.innerHTML=cardH(x,false);$('#zt').innerHTML=`<b>${esc(x.n)}</b><span>${esc(x.t||'No ability: just power.')}</span>`;zoom.classList.add('on')});
+zoom.addEventListener('click',e=>{if(!e.target.closest('#zc'))zoom.classList.remove('on')});
+// drag the big card with a finger or mouse; it springs back when you let go
+let drag=null;
+const setv=(el,rx,ry)=>{el.style.setProperty('--rx',rx.toFixed(2)+'deg');el.style.setProperty('--ry',ry.toFixed(2)+'deg');el.style.setProperty('--px',(ry/40).toFixed(3));el.style.setProperty('--py',(rx/40).toFixed(3))};
+const clearv=el=>['--rx','--ry','--px','--py'].forEach(v=>el.style.removeProperty(v));
+zc.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,id:e.pointerId};try{zc.setPointerCapture(e.pointerId)}catch(_){}zc.classList.remove('back')});
+zc.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const cl=v=>32*Math.tanh(v/32);setv(zc,cl(-(e.clientY-drag.y)*.3),cl((e.clientX-drag.x)*.3))});
+const end=()=>{if(!drag)return;drag=null;zc.classList.add('back');clearv(zc);setTimeout(()=>zc.classList.remove('back'),400)};
+zc.addEventListener('pointerup',end);zc.addEventListener('pointercancel',end);
+// mouse on a computer: the position of the mouse tilts every card at once
+let gyro=false,lastInput=0;
+addEventListener('pointermove',e=>{if(gyro||e.pointerType!=='mouse'||drag)return;lastInput=Date.now();setv(wrap,-(e.clientY/innerHeight*2-1)*14,(e.clientX/innerWidth*2-1)*20)});
+const GYMAX=40,GYGAIN=1.25;
+/* Two movements, each on its own axis of the card:
+   - spinning the phone around the vertical axis (a pirouette) turns the card left/right,
+     and it stays turned; a full circle brings it back to straight
+   - tilting the phone up or down tilts the card up/down, 1:1
+   Rolling the phone sideways does nothing.
+   Both come from the phone's full orientation (the same data as the little phone in the
+   globe). The spin is the compass direction the phone points to: the back of the screen
+   when held upright, the top edge when held flat. Tilt is the real angle from gravity; the
+   angle you hold the phone at slowly becomes the new "straight". */
+const Gy={b:null,h0:null,g:[0,0],o:[0,0],t:[0,0],c:[0,0],last:0,run:false,frame:0,yaw:0,pitch:0};
+function gyKick(){if(!Gy.run){Gy.run=true;Gy.frame=0;requestAnimationFrame(gyLoop)}}
+function gyAng(){const so=screen.orientation;return((so&&so.angle!=null)?so.angle:(window.orientation||0))*Math.PI/180}
+const gyWrap=v=>((v+540)%360)-180;
+function onOri(e){
+  if(e.beta==null||e.gamma==null)return;
+  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R,al=(e.alpha||0)*R,a=gyAng();
+  // tilt up/down: from gravity
+  const x=-Math.cos(b)*Math.sin(g),y=Math.sin(b),z=Math.cos(b)*Math.cos(g);
+  const sy=-x*Math.sin(a)+y*Math.cos(a);
+  const pitch=Math.atan2(sy,z)/R;
+  const now=performance.now(),dt=Gy.last?Math.min(.25,(now-Gy.last)/1000):0;Gy.last=now;
+  if(Gy.b==null)Gy.b=pitch;
+  const dp=gyWrap(pitch-Gy.b);
+  Gy.b=gyWrap(Gy.b+dp*(1-Math.exp(-dt/(Math.abs(dp)>45?1:25))));
+  Gy.pitch=gyWrap(pitch-Gy.b);Gy.g[0]=-Gy.pitch*GYGAIN;
+  // spin: compass direction of the phone's top edge plus the back of its screen
+  if(e.alpha!=null){
+    const ca=Math.cos(al),sa=Math.sin(al),cb=Math.cos(b),sb=Math.sin(b),cg=Math.cos(g),sg=Math.sin(g);
+    const hx=-.3*cb*sa-(sg*ca+cg*sb*sa),hy=.3*cb*ca-(sg*sa-cg*sb*ca);
+    if(hx*hx+hy*hy>.003){
+      const head=Math.atan2(hx,hy)/R;
+      if(Gy.h0==null)Gy.h0=head;
+      const spin=gyWrap(head-Gy.h0);
+      Gy.yaw=-spin;Gy.o[1]=-spin*GYGAIN;
+    }
+  }
+  if(typeof gyPose==='function')gyPose(e);
+  gyKick();
+}
+function onMot(){}
+function gyLoop(t){
+  const dt=Gy.frame?Math.min(.05,(t-Gy.frame)/1000):.016;Gy.frame=t;
+  const soft=v=>GYMAX*Math.tanh(v/GYMAX);
+  Gy.t=[soft(Gy.g[0]+Gy.o[0]),soft(Gy.g[1]+Gy.o[1])];
+  const k=1-Math.exp(-dt/.07);
+  Gy.c[0]+=(Gy.t[0]-Gy.c[0])*k;Gy.c[1]+=(Gy.t[1]-Gy.c[1])*k;
+  gyApply(Gy.c[0],Gy.c[1]);
+  if(Math.abs(Gy.t[0]-Gy.c[0])+Math.abs(Gy.t[1]-Gy.c[1])>.03)requestAnimationFrame(gyLoop);else Gy.run=false;
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){Gy.b=null;Gy.last=0}});
+addEventListener('orientationchange',()=>{Gy.b=null});
+// forget "straight": the next reading becomes the new straight (used when the person taps Allow)
+function gyReset(){Gy.b=null;Gy.h0=null;Gy.g=[0,0];Gy.o=[0,0];Gy.yaw=0;Gy.pitch=0;gyKick()}
+function gyAsk(){const p=[];
+  for(const E of [window.DeviceOrientationEvent,window.DeviceMotionEvent])if(E&&typeof E.requestPermission==='function')p.push(E.requestPermission().catch(()=>'denied'));
+  return Promise.all(p)}
+addEventListener('deviceorientation',onOri);addEventListener('devicemotion',onMot);
+
+function gyApply(rx,ry){gyro=true;setv(wrap,rx,ry)}
+function gyPose(){}
+// iPhone only shares the motion sensors after a tap: ask nicely first, in the style of iOS
+const perm=$('#perm'),later=$('#later');
+const pick=['riptide','eel','drum'].map(id=>CARDS.find(c=>c.id===id)).filter(Boolean);
+$('#pv').innerHTML=pick.map(x=>`<div class="mini"><img class="b" src="${BASE}/${x.id}-bg.webp" alt=""><img class="c" src="${BASE}/${x.id}-ch.webp" alt=""></div>`).join('');
+const touch=matchMedia('(pointer:coarse)').matches;
+if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&typeof E.requestPermission==='function')||/[?&]perm/.test(location.search)){
+ // if motion is already allowed (for example in the other demo on this page), don't ask again
+ let seen=false;addEventListener('deviceorientation',e=>{if(e.beta!=null)seen=true});
+ setTimeout(()=>{if(!seen)perm.classList.add('on')},900);
+ $('#pyes').onclick=()=>{perm.classList.remove('on');gyAsk().then(r=>{later.hidden=r.includes('granted');gyReset()})};
+ $('#pno').onclick=()=>{perm.classList.remove('on');later.hidden=false};
+ later.onclick=()=>perm.classList.add('on')}
+// when nothing moves them, all cards sway slowly so it is clear they are 3D
+const t0=performance.now();
+(function idle(t){if(!gyro&&Date.now()-lastInput>2500){const a=(t-t0)/1000;setv(wrap,Math.cos(a*.7)*6,Math.sin(a*.9)*12)}requestAnimationFrame(idle)})(t0);
+</script>
+</body>
+</html>

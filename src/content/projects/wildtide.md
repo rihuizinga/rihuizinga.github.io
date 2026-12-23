@@ -56,6 +56,14 @@ You can also [open the cards full screen](/demos/gyro-cards/), which works best 
 - **Moving light.** A soft shine slides across the card with the tilt, which makes it feel like a shiny, printed card.
 - **Gently moving when you do nothing,** so it is clear right away that the cards are 3D.
 
+## All the cards and the UI kit
+
+Every one of the 105 cards, and the 95 custom UI assets I made for the game: card packs, buttons, icons, family badges, effects and frames. The cards and packs move with your phone too. Tap a card to see it big and read what it does.
+
+<iframe src="/demos/all-cards/" title="All Wild Tide cards and the UI kit" loading="lazy" allow="accelerometer; gyroscope" style="width:100%;height:720px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
+
+You can also [open the overview full screen](/demos/all-cards/).
+
 ## How I built it
 
 I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
