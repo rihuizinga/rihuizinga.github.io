@@ -135,7 +135,7 @@ cards.forEach(c=>{
  c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
  c.addEventListener('pointerleave',e=>{if(!gyro&&!drag&&e.pointerType==='mouse')set(c,0,0)});
 });
-const GYMAX=40,GYGAIN=2.5;
+const GYMAX=40,GYGAIN=1.25;
 /* Two movements, each on its own axis of the card:
    - spinning the phone around the vertical axis (a pirouette) turns the card left/right,
      and it stays turned; a full circle brings it back to straight
@@ -187,6 +187,8 @@ function gyLoop(t){
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){Gy.b=null;Gy.last=0}});
 addEventListener('orientationchange',()=>{Gy.b=null});
+// forget "straight": the next reading becomes the new straight (used when the person taps Allow)
+function gyReset(){Gy.b=null;Gy.h0=null;Gy.g=[0,0];Gy.o=[0,0];Gy.yaw=0;Gy.pitch=0;gyKick()}
 function gyAsk(){const p=[];
   for(const E of [window.DeviceOrientationEvent,window.DeviceMotionEvent])if(E&&typeof E.requestPermission==='function')p.push(E.requestPermission().catch(()=>'denied'));
   return Promise.all(p)}
@@ -204,7 +206,7 @@ document.getElementById('hint').textContent=touch?'Spin around with your phone t
 // iPhone only shares the motion sensors after a tap, so ask nicely first, in the same style as iOS
 if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&typeof E.requestPermission==='function')||/[?&]perm/.test(location.search)){
  setTimeout(()=>perm.classList.add('on'),600);
- document.getElementById('pyes').onclick=()=>{perm.classList.remove('on');gyAsk().then(r=>{later.hidden=r.includes('granted')})};
+ document.getElementById('pyes').onclick=()=>{perm.classList.remove('on');gyAsk().then(r=>{later.hidden=r.includes('granted');gyReset()})};
  document.getElementById('pno').onclick=()=>{perm.classList.remove('on');later.hidden=false};
  later.onclick=()=>perm.classList.add('on')}
 // when nobody touches it, the cards sway slowly so it is clear they are 3D; without a
