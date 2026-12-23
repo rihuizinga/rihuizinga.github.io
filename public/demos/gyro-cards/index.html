@@ -97,7 +97,7 @@ body:not(.gy) .tilt,.card.back .tilt{transition:transform .35s cubic-bezier(.2,1
 <div id="perm" role="dialog" aria-modal="true" aria-labelledby="pt"><div class="al">
  <div class="pv"><div class="mini"><img class="b" src="art/riptide-bg.webp" alt=""><img class="c" src="art/riptide-ch.webp" alt=""><img class="n" src="art/riptide-nm.webp" alt=""></div><span class="hand" aria-hidden="true">📱</span></div>
  <h3 id="pt">Let the cards come alive?</h3>
- <p>Allow motion &amp; orientation, then spin around with your phone and watch the cards turn with you. Your iPhone asks once more: tap Allow there too.</p>
+ <p>Allow motion &amp; orientation, then spin around or tilt your phone up and down and watch the cards move with you. Your iPhone asks once more: tap Allow there too.</p>
  <div class="bt"><button id="pno" type="button">Not now</button><button id="pyes" type="button">Allow</button></div>
 </div></div>
 <script>
@@ -136,18 +136,30 @@ cards.forEach(c=>{
  c.addEventListener('pointerleave',e=>{if(!gyro&&!drag&&e.pointerType==='mouse')set(c,0,0)});
 });
 const GYMAX=35,GYGAIN=1;
-/* The card only follows a pirouette: spinning the phone around the vertical axis
-   (turning left or right). Tilting forward, back or sideways does not move it.
-   The rotation sensor measures how fast the phone spins; we keep only the part around
-   "up" (found from gravity), add it up into an angle, and let it ease back slowly. */
-const Gy={u:null,g:[0,0],o:[0,0],t:[0,0],c:[0,0],mlast:0,run:false,frame:0,yaw:0};
+/* Two movements, each on its own axis of the card:
+   - spinning the phone around the vertical axis (a pirouette) turns the card left/right
+   - tilting the phone up or down tilts the card up/down, 1:1
+   Rolling the phone sideways does nothing.
+   Spin: the rotation sensor, keeping only the part around "up" (found from gravity),
+   added up into an angle that eases back slowly. Tilt: the real angle from gravity;
+   the angle you hold the phone at slowly becomes the new "straight". */
+const Gy={u:null,b:null,g:[0,0],o:[0,0],t:[0,0],c:[0,0],last:0,mlast:0,run:false,frame:0,yaw:0,pitch:0};
 function gyKick(){if(!Gy.run){Gy.run=true;Gy.frame=0;requestAnimationFrame(gyLoop)}}
+function gyAng(){const so=screen.orientation;return((so&&so.angle!=null)?so.angle:(window.orientation||0))*Math.PI/180}
 function onOri(e){
   if(e.beta==null||e.gamma==null)return;
-  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R;
-  // which way is "up" for the phone, in the phone's own directions
-  Gy.u=[-Math.cos(b)*Math.sin(g),Math.sin(b),Math.cos(b)*Math.cos(g)];
+  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R,a=gyAng();
+  const x=-Math.cos(b)*Math.sin(g),y=Math.sin(b),z=Math.cos(b)*Math.cos(g);
+  Gy.u=[x,y,z];
+  const sy=-x*Math.sin(a)+y*Math.cos(a);
+  const pitch=Math.atan2(sy,z)/R,wrap=v=>((v+540)%360)-180;
+  const now=performance.now(),dt=Gy.last?Math.min(.25,(now-Gy.last)/1000):0;Gy.last=now;
+  if(Gy.b==null)Gy.b=pitch;
+  const dp=wrap(pitch-Gy.b);
+  Gy.b=wrap(Gy.b+dp*(1-Math.exp(-dt/(Math.abs(dp)>45?1:25))));
+  Gy.pitch=wrap(pitch-Gy.b);Gy.g[0]=-Gy.pitch*GYGAIN;
   if(typeof gyPose==='function')gyPose(e);
+  gyKick();
 }
 function onMot(e){
   const r=e.rotationRate;if(!r||r.alpha==null||r.beta==null||r.gamma==null)return;
@@ -168,7 +180,7 @@ function gyLoop(t){
   gyApply(Gy.c[0],Gy.c[1]);
   if(Math.abs(Gy.t[0]-Gy.c[0])+Math.abs(Gy.t[1]-Gy.c[1])+Math.abs(Gy.o[0])+Math.abs(Gy.o[1])>.03)requestAnimationFrame(gyLoop);else Gy.run=false;
 }
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){Gy.b=null;Gy.last=0;Gy.mlast=0;Gy.o=[0,0]}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){Gy.b=null;Gy.last=0;Gy.mlast=0;Gy.o=[0,0];Gy.g=[0,0]}});
 addEventListener('orientationchange',()=>{Gy.b=null;Gy.o=[0,0]});
 function gyAsk(){const p=[];
   for(const E of [window.DeviceOrientationEvent,window.DeviceMotionEvent])if(E&&typeof E.requestPermission==='function')p.push(E.requestPermission().catch(()=>'denied'));
@@ -180,10 +192,10 @@ function gyApply(rx,ry){gyro=true;gyT=[rx,ry];document.body.classList.add('gy');
 const ph=document.getElementById('ph'),read=document.getElementById('read');let pose=null,a0=null,pf=0;
 function gyPose(e){if(a0===null&&e.alpha!=null)a0=e.alpha;pose=[e.alpha!=null?e.alpha-a0:0,e.beta,e.gamma];if(!pf)pf=requestAnimationFrame(drawPose)}
 function drawPose(){pf=0;if(!pose)return;const [a,b,g]=pose;ph.style.setProperty('--pa',(-a).toFixed(1)+'deg');ph.style.setProperty('--pb',(-b).toFixed(1)+'deg');ph.style.setProperty('--pg',g.toFixed(1)+'deg');
- if(gyro)read.textContent=`Spin ${Math.round(Gy.yaw)}°`}
+ if(gyro)read.textContent=`Spin ${Math.round(Gy.yaw)}° · Tilt ${Math.round(Gy.pitch)}°`}
 const perm=document.getElementById('perm'),later=document.getElementById('later');
 const touch=matchMedia('(pointer:coarse)').matches;
-document.getElementById('hint').textContent=touch?'Hold your phone and spin around, like a pirouette. Or drag a card with your finger.':'Move your mouse over the cards, or drag one. On a phone, the cards turn when you spin around.';
+document.getElementById('hint').textContent=touch?'Spin around with your phone to turn the cards, tilt it up or down to tilt them. Or drag a card with your finger.':'Move your mouse over the cards, or drag one. On a phone, spin around or tilt it up and down.';
 // iPhone only shares the motion sensors after a tap, so ask nicely first, in the same style as iOS
 if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&typeof E.requestPermission==='function')||/[?&]perm/.test(location.search)){
  setTimeout(()=>perm.classList.add('on'),600);
