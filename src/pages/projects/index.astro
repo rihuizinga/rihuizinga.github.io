@@ -10,7 +10,8 @@ const groups = [
   { id: 'OSM', name: 'OSM', text: 'Online Soccer Manager at Miniclip, my first four years as a designer.' },
   { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
   { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
-  { id: 'Side projects', name: 'Side projects', text: 'Small things I make for fun.' },
+  { id: 'Marea Salvaje', name: 'Marea Salvaje', text: 'My own take on my favorite card game, Marvel Snap.' },
+  { id: '3D Christmas Wishes', name: '3D Christmas Wishes', text: 'A Christmas card you play, built in 1 night.' },
 ].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
 ---
 <Base title="Case Studies & Projects" description="Explore selected product design projects, detailed case studies, and UX processes focused on solving real problems with meaningful outcomes.">

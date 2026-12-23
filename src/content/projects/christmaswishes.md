@@ -5,7 +5,7 @@ summary: Built in 1 night on my holidays, after a day of skiing. A Christmas car
 cardSummary: A holiday experiment, built in 1 night after skiing. A Christmas card that takes you up the ski lift, down the slopes and ends with a letter.
 cover: /images/prototypes/christmas-cover.jpg
 hoverImage: /images/prototypes/christmas-lift.jpg
-groups: [Side projects]
+groups: [3D Christmas Wishes]
 order: 11
 featured: true
 role: Just me, having fun

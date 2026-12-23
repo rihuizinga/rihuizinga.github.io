@@ -5,14 +5,14 @@ summary: A two-day experiment. I recreated my favorite game, Marvel Snap, with m
 cardSummary: My own take on Marvel Snap, built in about two days, with cards that tilt as you move your phone and art generated in ChatGPT.
 cover: /images/prototypes/marea-cover.jpg
 hoverImage: /images/prototypes/marea-board.jpg
-groups: [Side projects]
+groups: [Marea Salvaje]
 order: 2.2
 featured: true
 role: Designer & Builder
 duration: About 2 days
 tools: Claude Code, ChatGPT, GitHub Pages
 team: Solo
-tags: [Side Project, 2 Days]
+tags: [Card Game, 2 Days]
 ribbons: [Built in 2 Days, Art by ChatGPT]
 ribbonColor: blue
 ---
