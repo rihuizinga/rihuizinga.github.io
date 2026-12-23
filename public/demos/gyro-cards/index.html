@@ -12,7 +12,7 @@ body{background:radial-gradient(ellipse at 50% 30%,#1d4f7a 0%,#0b1d36 50%,#050a1
 .row{display:flex;gap:min(4vw,28px);align-items:center;justify-content:center;width:100%;padding:0 12px}
 .card{container-type:inline-size;--rx:0deg;--ry:0deg;--px:0;--py:0;width:min(30vw,220px);aspect-ratio:4/5;perspective:900px;flex:none;cursor:grab;touch-action:none}
 .card:not(.on){display:none}
-.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .12s ease-out}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry))}
 .fr{position:absolute;inset:0;border-radius:6%;overflow:hidden;background:linear-gradient(160deg,#e9eef8,#8a93ab 30%,#3a4058 55%,#9aa3bb 80%,#4a5068);padding:3.2%;box-shadow:0 18px 40px #000c}
 .fr .bgw{position:relative;width:100%;height:100%;border-radius:4.5%;overflow:hidden}
 .fr .bg{position:absolute;width:118%;height:118%;left:calc(-9% - var(--px)*7%);top:calc(-9% + var(--py)*7%);object-fit:cover}
@@ -29,7 +29,8 @@ body{background:radial-gradient(ellipse at 50% 30%,#1d4f7a 0%,#0b1d36 50%,#050a1
 button{font:700 14px system-ui;color:#03222c;background:#5ff0ff;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 button[hidden]{display:none}
 @media (max-width:560px){.card{width:min(62vw,260px)}.card.side{display:none}}
-@media (prefers-reduced-motion:reduce){.tilt{transition:none}}
+body:not(.gy) .tilt{transition:transform .12s ease-out}
+@media (prefers-reduced-motion:reduce){.tilt{transition:none!important}}
 </style>
 </head>
 <body>
@@ -65,9 +66,35 @@ cards.forEach(c=>{
 let sx=null;row.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
 row.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40){mid=(mid+(dx<0?1:-1)+CARDS.length)%CARDS.length;layout()}});
 // phone: the gyroscope tilts every card, like holding a real card in your hand
-let base=null;
-function onOri(e){if(e.beta==null||e.gamma==null)return;gyro=true;if(base===null)base=e.beta;base+=(e.beta-base)*.01;
- const cl=v=>Math.max(-1,Math.min(1,v));const x=cl(e.gamma/25),y=cl((e.beta-base)/25);cards.forEach(c=>set(c,x,y));lastInput=Date.now()}
+const GYMAX=18;
+/* Tilt from the phone's gravity direction instead of raw angles: no jumps when the
+   phone is held upright, works in landscape, whatever angle you hold it at becomes "flat"
+   (slowly), and the movement is smoothed every frame so it never jitters or snaps. */
+const Gy={b:null,t:[0,0],c:[0,0],last:0,run:false,frame:0};
+function onOri(e){
+  if(e.beta==null||e.gamma==null)return;
+  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R;
+  const x=-Math.cos(b)*Math.sin(g),y=Math.sin(b);
+  const so=screen.orientation;const a=((so&&so.angle!=null)?so.angle:(window.orientation||0))*R;
+  const sx=x*Math.cos(a)+y*Math.sin(a),sy=-x*Math.sin(a)+y*Math.cos(a);
+  const now=performance.now(),dt=Gy.last?Math.min(.25,(now-Gy.last)/1000):0;Gy.last=now;
+  if(!Gy.b)Gy.b=[sx,sy];
+  const dx=sx-Gy.b[0],dy=sy-Gy.b[1];
+  const k=1-Math.exp(-dt/(Math.hypot(dx,dy)>.55?.5:5));Gy.b[0]+=dx*k;Gy.b[1]+=dy*k;
+  const soft=v=>GYMAX*Math.tanh(v*48/GYMAX);
+  Gy.t=[soft(-(sy-Gy.b[1])),soft(-(sx-Gy.b[0]))];
+  if(!Gy.run){Gy.run=true;Gy.frame=0;requestAnimationFrame(gyLoop)}
+}
+function gyLoop(t){
+  const dt=Gy.frame?Math.min(.05,(t-Gy.frame)/1000):.016;Gy.frame=t;
+  const k=1-Math.exp(-dt/.09);
+  Gy.c[0]+=(Gy.t[0]-Gy.c[0])*k;Gy.c[1]+=(Gy.t[1]-Gy.c[1])*k;
+  gyApply(Gy.c[0],Gy.c[1]);
+  if(Math.abs(Gy.t[0]-Gy.c[0])+Math.abs(Gy.t[1]-Gy.c[1])>.03)requestAnimationFrame(gyLoop);else Gy.run=false;
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){Gy.b=null;Gy.last=0}});
+addEventListener('orientationchange',()=>{Gy.b=null});
+function gyApply(rx,ry){gyro=true;document.body.classList.add('gy');lastInput=Date.now();cards.forEach(c=>set(c,ry/18,-rx/18))}
 const btn=document.getElementById('motion');
 const touch=matchMedia('(pointer:coarse)').matches;document.getElementById('hint').textContent=touch?'Tilt your phone to move the cards. Swipe for the next card.':'Move your mouse over the cards.';
 if(touch&&window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){btn.hidden=false;
