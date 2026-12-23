@@ -97,7 +97,7 @@ body:not(.gy) .tilt,.card.back .tilt{transition:transform .35s cubic-bezier(.2,1
 <div id="perm" role="dialog" aria-modal="true" aria-labelledby="pt"><div class="al">
  <div class="pv"><div class="mini"><img class="b" src="art/riptide-bg.webp" alt=""><img class="c" src="art/riptide-ch.webp" alt=""><img class="n" src="art/riptide-nm.webp" alt=""></div><span class="hand" aria-hidden="true">📱</span></div>
  <h3 id="pt">Let the cards come alive?</h3>
- <p>Allow motion &amp; orientation and the cards tilt with your phone, like holding a real card in your hand. Your iPhone asks once more: tap Allow there too.</p>
+ <p>Allow motion &amp; orientation, then spin around with your phone and watch the cards turn with you. Your iPhone asks once more: tap Allow there too.</p>
  <div class="bt"><button id="pno" type="button">Not now</button><button id="pyes" type="button">Allow</button></div>
 </div></div>
 <script>
@@ -136,44 +136,27 @@ cards.forEach(c=>{
  c.addEventListener('pointerleave',e=>{if(!gyro&&!drag&&e.pointerType==='mouse')set(c,0,0)});
 });
 const GYMAX=35,GYGAIN=1;
-/* Card tilt from two phone sensors, like holding a real card:
-   1. gravity (which way is down): tilting forward/back and sideways. Smooth through
-      every angle, also when the phone is held upright. The angle you hold the phone at
-      slowly becomes the new "flat".
-   2. the rotation sensor: quick turns of the wrist, including turning left/right while
-      holding the phone upright, which gravity alone can't see. These kick the card and
-      then ease back.
-   Everything is smoothed every frame, so it never jitters or snaps. */
-const Gy={b:null,g:[0,0],o:[0,0],t:[0,0],c:[0,0],up:0,last:0,mlast:0,run:false,frame:0};
-function gyAng(){const so=screen.orientation;return((so&&so.angle!=null)?so.angle:(window.orientation||0))*Math.PI/180}
+/* The card only follows a pirouette: spinning the phone around the vertical axis
+   (turning left or right). Tilting forward, back or sideways does not move it.
+   The rotation sensor measures how fast the phone spins; we keep only the part around
+   "up" (found from gravity), add it up into an angle, and let it ease back slowly. */
+const Gy={u:null,g:[0,0],o:[0,0],t:[0,0],c:[0,0],mlast:0,run:false,frame:0,yaw:0};
 function gyKick(){if(!Gy.run){Gy.run=true;Gy.frame=0;requestAnimationFrame(gyLoop)}}
 function onOri(e){
   if(e.beta==null||e.gamma==null)return;
-  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R,a=gyAng();
-  // which way is "down" for the phone, in screen directions
-  const x=-Math.cos(b)*Math.sin(g),y=Math.sin(b),z=Math.cos(b)*Math.cos(g);
-  const sx=x*Math.cos(a)+y*Math.sin(a),sy=-x*Math.sin(a)+y*Math.cos(a);
-  // real angles in degrees, so the card turns exactly as much as the phone, at any angle
-  const pitch=Math.atan2(sy,z)/R,roll=Math.asin(Math.max(-1,Math.min(1,sx)))/R;
-  Gy.up=Math.min(1,Math.abs(sy));
-  const now=performance.now(),dt=Gy.last?Math.min(.25,(now-Gy.last)/1000):0;Gy.last=now;
-  if(!Gy.b)Gy.b=[pitch,roll];
-  const wrap=v=>((v+540)%360)-180;
-  const dp=wrap(pitch-Gy.b[0]),dr=roll-Gy.b[1];
-  // how you hold the phone slowly becomes the new "straight"; a big change of grip catches up faster
-  const k=1-Math.exp(-dt/(Math.hypot(dp,dr)>45?1:25));Gy.b[0]=wrap(Gy.b[0]+dp*k);Gy.b[1]+=dr*k;
-  Gy.g=[-wrap(pitch-Gy.b[0])*GYGAIN,-(roll-Gy.b[1])*GYGAIN];
+  const R=Math.PI/180,b=e.beta*R,g=e.gamma*R;
+  // which way is "up" for the phone, in the phone's own directions
+  Gy.u=[-Math.cos(b)*Math.sin(g),Math.sin(b),Math.cos(b)*Math.cos(g)];
   if(typeof gyPose==='function')gyPose(e);
-  gyKick();
 }
 function onMot(e){
-  const r=e.rotationRate;if(!r||r.beta==null||r.gamma==null)return;
+  const r=e.rotationRate;if(!r||r.alpha==null||r.beta==null||r.gamma==null)return;
   const now=performance.now(),dt=Gy.mlast?Math.min(.1,(now-Gy.mlast)/1000):0;Gy.mlast=now;
-  const a=gyAng(),rb=r.beta*Math.cos(a)+r.gamma*Math.sin(a),rg=-r.beta*Math.sin(a)+r.gamma*Math.cos(a);
-  // gravity already covers turning the phone forward/back; the rotation sensor adds the
-  // left/right turn, which matters most when the phone is held upright
-  Gy.o[1]+=rg*dt*GYGAIN*Gy.up;
-  const d=Math.exp(-dt/2.5);Gy.o[0]*=d;Gy.o[1]*=d;
+  const u=Gy.u||[0,.8,.6];
+  // spin around "up" in degrees per second (positive = turning left)
+  const yaw=r.beta*u[0]+r.gamma*u[1]+r.alpha*u[2];
+  Gy.o[1]-=yaw*dt*GYGAIN;Gy.yaw+=yaw*dt;
+  const d=Math.exp(-dt/3);Gy.o[1]*=d;Gy.o[0]=0;
   gyKick();
 }
 function gyLoop(t){
@@ -197,10 +180,10 @@ function gyApply(rx,ry){gyro=true;gyT=[rx,ry];document.body.classList.add('gy');
 const ph=document.getElementById('ph'),read=document.getElementById('read');let pose=null,a0=null,pf=0;
 function gyPose(e){if(a0===null&&e.alpha!=null)a0=e.alpha;pose=[e.alpha!=null?e.alpha-a0:0,e.beta,e.gamma];if(!pf)pf=requestAnimationFrame(drawPose)}
 function drawPose(){pf=0;if(!pose)return;const [a,b,g]=pose;ph.style.setProperty('--pa',(-a).toFixed(1)+'deg');ph.style.setProperty('--pb',(-b).toFixed(1)+'deg');ph.style.setProperty('--pg',g.toFixed(1)+'deg');
- if(gyro)read.textContent=`Forward ${Math.round(b)}° · Sideways ${Math.round(g)}°`}
+ if(gyro)read.textContent=`Spin ${Math.round(Gy.yaw)}°`}
 const perm=document.getElementById('perm'),later=document.getElementById('later');
 const touch=matchMedia('(pointer:coarse)').matches;
-document.getElementById('hint').textContent=touch?'Tilt or turn your phone, or drag a card with your finger.':'Move your mouse over the cards, or drag one. On a phone, the cards follow how you hold it.';
+document.getElementById('hint').textContent=touch?'Hold your phone and spin around, like a pirouette. Or drag a card with your finger.':'Move your mouse over the cards, or drag one. On a phone, the cards turn when you spin around.';
 // iPhone only shares the motion sensors after a tap, so ask nicely first, in the same style as iOS
 if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&typeof E.requestPermission==='function')||/[?&]perm/.test(location.search)){
  setTimeout(()=>perm.classList.add('on'),600);

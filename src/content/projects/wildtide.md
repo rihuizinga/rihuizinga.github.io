@@ -44,14 +44,14 @@ As an experiment, I wanted to see if I could make my own version: cards that til
 
 **This is the reason I started Wild Tide: I wanted my own cards that feel like you hold them in your hand.**
 
-On a computer, move your mouse over a card or drag it. On a phone, tilt or turn your phone, or drag a card with your finger. The little globe shows how you are holding your phone. On an iPhone, tap the button first to allow the motion sensors.
+On a computer, move your mouse over a card or drag it. On a phone, hold it in front of you and spin around, or drag a card with your finger. The little globe shows how you are holding your phone. On an iPhone, tap the button first to allow the motion sensors.
 
 <iframe src="/demos/gyro-cards/" title="Gyro cards demo" loading="lazy" allow="accelerometer; gyroscope" style="width:100%;height:640px;border:0;border-radius:16px;background:#0b1d36;display:block;margin:24px 0"></iframe>
 
 You can also [open the cards full screen](/demos/gyro-cards/), which works best on a phone.
 
 - **Three layers per card.** The background sits at the back and is a bit bigger than the card, so it can slide the other way when you tilt. The character sits in front of it, and the name and numbers float on top.
-- **Two phone sensors.** Gravity tells which way the phone is tilted, and the rotation sensor catches quick turns of the wrist, even when the phone is held upright. Together they make the cards move like a real card in your hand.
+- **Spin to turn the cards.** Only spinning around, like a pirouette, turns the cards. The rotation sensor measures the spin, and gravity tells which way is up, so tilting the phone forward or sideways leaves the cards still.
 - **Finger and mouse too.** You can always grab a card and turn it by hand. It springs back when you let go.
 - **Moving light.** A soft shine slides across the card with the tilt, which makes it feel like a shiny, printed card.
 - **Gently moving when you do nothing,** so it is clear right away that the cards are 3D.
