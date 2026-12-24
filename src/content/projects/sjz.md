@@ -36,7 +36,9 @@ I design the posters for the first team's games, which the club shares on Instag
 - **Sponsors have their own strip** at the bottom, so their logos stay readable.
 - **There is room for extras,** such as the youth team of the week or a bouncy castle.
 
-The template has two formats, one for Instagram stories and one for posts. I use Photoshop and ChatGPT to make the posters.
+I used ChatGPT mainly for ideas and for the background. It also solved a practical problem: the new season's shirts weren't in yet, so I used it to put the new shirt design on the players until they arrived.
+
+The template has two formats, one for Instagram stories and one for posts.
 
 <div class="posters posters--pair">
 <img src="/images/projects/sjz-poster-dwo.jpg" alt="The story format of the SJZ against DWO poster" loading="lazy">
