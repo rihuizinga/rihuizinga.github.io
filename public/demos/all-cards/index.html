@@ -9,6 +9,55 @@
 *{box-sizing:border-box}
 html,body{margin:0}
 html{background:#050a16}
+/* upgrade levels, as in the game: plain, then frame break, 3D depth, animated, shine and gold */
+.card:not(.fb) .ch{clip-path:inset(0 round 4%)}
+.card:not(.d3) .ch{transform:translateZ(2cqw)}
+.card:not(.d3) .nm{transform:translateZ(3cqw)}
+.card:not(.d3) .bd{transform:translateZ(4cqw)}
+.fb .ch{clip-path:inset(-60% -40% 0 -40% round 4%)}
+.fb .ch img{height:calc(104% * var(--k,1))}
+.fb .ch.wide img{width:132%;bottom:14%}
+.card:not(.sh) .shine{display:none}
+.sh .shine{overflow:hidden}
+.sh .shine::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,transparent 38%,#ffffffa0 48%,#c8f8ff80 52%,transparent 62%) 0 0/250% 100% no-repeat;animation:shn 3s ease-in-out infinite}
+@keyframes shn{0%,30%{background-position:150% 0}100%{background-position:-60% 0}}
+.an .ch img{animation:brth 3.2s ease-in-out infinite}
+@keyframes brth{50%{transform:translateX(-50%) translateY(-1.5%) scale(1.035)}}
+.gd .fr{background:linear-gradient(155deg,#fff6c8 0%,#e0a820 30%,#6a4400 52%,#ffd34a 75%,#fff6c8 100%);box-shadow:0 0 0 .7cqw #05060c,0 0 12cqw #ffc23399,0 10cqw 20cqw #000b}
+.sp{display:none}
+.gd .sp{display:block;position:absolute;width:9cqw;height:9cqw;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tw 1.8s ease-in-out infinite;transform:translateZ(34cqw);pointer-events:none;filter:drop-shadow(0 0 2cqw #fff)}
+.sp.s1{left:10%;top:30%}.sp.s2{right:12%;top:52%;animation-delay:.6s}.sp.s3{left:42%;top:4%;animation-delay:1.2s}
+@keyframes tw{0%,100%{opacity:0;scale:.4}50%{opacity:1;scale:1}}
+@media (prefers-reduced-motion:reduce){.an .ch img,.sh .shine::after,.gd .sp{animation:none}}
+/* upgrades tab */
+#up{max-width:560px;margin:0 auto;padding:6px 4px 40px}
+.upx{display:flex;flex-direction:column;align-items:center;gap:14px;padding:10px 0 6px}
+.upx .card{width:min(58vw,250px)}
+.upinfo{text-align:center;min-height:62px}
+.upinfo b{display:block;font:400 28px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;color:#fff}
+.upinfo span{display:block;margin-top:4px;color:#cfe9ff;font:500 14px/1.35 system-ui,sans-serif;max-width:320px}
+.lvdots{display:flex;gap:6px;justify-content:center}
+.lvdots i{width:26px;height:6px;border-radius:3px;background:#ffffff26;transition:background .3s}
+.lvdots i.on{background:linear-gradient(90deg,#5ff08a,#2fd36b);box-shadow:0 0 8px #4ee07a}
+.upbtn{position:relative;display:inline-flex;align-items:center;gap:10px;height:60px;min-width:240px;justify-content:center;padding:0 44px;border:0;cursor:pointer;font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.07em;color:#fff;text-shadow:0 2px 2px #022b0c;background:url(BASE/ui/ui-btn-upgrade.webp) center/100% 100% no-repeat;filter:drop-shadow(0 4px 10px #0009);animation:upp 1s ease-in-out infinite alternate;-webkit-tap-highlight-color:transparent}
+.upbtn img{width:28px;height:28px;object-fit:contain;animation:upar 1.1s ease-in-out infinite}
+.upbtn.max{background-image:url(BASE/ui/ui-btn-primary.webp);color:#2a1800;text-shadow:0 1px 0 #fff6;animation:none}
+.upbtn.max img{display:none}
+.upbtn:active{transform:scale(.96)}
+@keyframes upp{to{filter:drop-shadow(0 4px 10px #0009) drop-shadow(0 0 14px #4ee07a99)}}
+@keyframes upar{50%{translate:0 -4px}}
+.uppt{position:fixed;left:0;top:0;width:26px;height:26px;pointer-events:none;z-index:60;background:url(BASE/ui/icon-boost-bubble.webp) center/contain no-repeat}
+.uppt.st{width:12px;height:12px;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.upring{position:fixed;left:0;top:0;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:4px solid #8dffb0;pointer-events:none;z-index:59;box-shadow:0 0 20px #4ee07a}
+#up h3{margin:26px 0 10px;text-align:center;font:400 22px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.06em;color:#9fd8ea}
+.lvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 14px;padding:24px 6px 0}
+.lvw{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.lvw small{font:600 11px/1.2 system-ui;color:#9fd8ea;text-align:center}
+.lvw.on small{color:#8dffb0}
+
+.cw:has(.card){opacity:0;transition:opacity .35s}
+.cw.ok{opacity:1}
+.cw.bad{display:none!important}
 html,body{overflow-x:hidden;max-width:100%}
 #wrap{overflow-x:clip}
 body{background:radial-gradient(ellipse 140% 900px at 50% 0%,#1d4f7a 0%,#0b1d36 45%,#050a16 100%) no-repeat #050a16;color:#e6f6ff;font:500 14px/1.4 system-ui,-apple-system,sans-serif;-webkit-user-select:none;user-select:none;min-height:100vh}
@@ -24,7 +73,7 @@ header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-
 [hidden]{display:none!important}
 main{padding:18px 14px 40px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(26vw,150px),1fr));gap:26px 16px;padding:10px 8px 0}
-.cw{content-visibility:auto;contain-intrinsic-size:auto 230px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
+.cw{display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
 .cw small{font:600 11px/1.2 system-ui;color:#9fd8ea;text-align:center;max-width:100%}
 /* a card: three art layers at different depths */
 .card{container-type:inline-size;width:100%;aspect-ratio:4/5;perspective:700px}
@@ -41,15 +90,20 @@ main{padding:18px 14px 40px}
 .bd{position:absolute;top:-6%;width:32%;aspect-ratio:1;display:grid;place-items:center;transform:translateZ(36cqw);font:400 22cqw/1 'Bebas Neue',Impact,'Arial Narrow',sans-serif;color:#fff;-webkit-text-stroke:1.4cqw #02060f;paint-order:stroke fill;padding-top:4%}
 .bd.c{left:-7%;background:url(BASE/ui/ui-energy.webp) center/contain no-repeat}.bd.p{right:-7%;background:url(BASE/ui/ui-power.webp) center/contain no-repeat}
 .shine{position:absolute;inset:0;border-radius:6%;pointer-events:none;transform:translateZ(1px);mix-blend-mode:screen;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 30%,#ffffff40 calc(48% + var(--px)*20%),transparent 66%)}
-/* UI kit */
+/* UI kit: one grid, equal tiles. Every picture is scaled by its visible artwork (Z), so all icons look the same size */
 .sec{margin:6px 0 30px}
 .sec h2{font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;margin:0 0 4px;color:#fff}
 .sec p{margin:0 0 14px;color:#9fd8ea;font-size:13px}
-.kit{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
-.it{display:flex;flex-direction:column;align-items:center;gap:6px;background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px}
-.it img{display:block;max-width:100%;height:auto}
-.it small{font:600 10px/1.2 ui-monospace,Menlo,monospace;color:#7fb8cc}
-.pk{perspective:700px;width:min(26vw,130px)}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kit.w{grid-template-columns:repeat(2,minmax(0,1fr))}.kit.one{grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.kit{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}.kit.w{grid-template-columns:repeat(3,minmax(0,1fr))}.kit.one{max-width:420px}}
+.it{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px 8px 10px}
+.st{display:block;width:100%;max-width:84px;aspect-ratio:1;position:relative}
+.kit.w .st{max-width:220px;aspect-ratio:3.2}.kit.one .st{max-width:320px;aspect-ratio:2.3}
+.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scale(var(--g,1)) translate(var(--x,0),var(--y,0))}
+.it small{font:600 12px/1.2 system-ui,sans-serif;color:#9fd8ea;text-align:center}
+.it.bd1{grid-column:1/-1;max-width:220px;padding:12px}.it.bd1 img{width:100%;height:auto;border-radius:10px;display:block}
+.pk{perspective:700px;width:100%;max-width:130px}
 .pk .tilt{aspect-ratio:308/431}
 .pk img{width:100%;height:100%;filter:drop-shadow(0 10px 14px #000a)}
 .pk .tilt::after{content:'';position:absolute;inset:0;border-radius:6%;mix-blend-mode:screen;pointer-events:none;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 35%,#ffffff35 calc(50% + var(--px)*20%),transparent 65%)}
@@ -86,12 +140,13 @@ main{padding:18px 14px 40px}
 <body>
 <div id="wrap">
 <header>
- <div class="tabs" role="tablist"><button class="on" data-tab="cards" type="button">Cards</button><button data-tab="kit" type="button">UI kit</button></div>
+ <div class="tabs" role="tablist"><button class="on" data-tab="cards" type="button">Cards</button><button data-tab="up" type="button">Upgrades</button><button data-tab="kit" type="button">UI kit</button></div>
  <button id="later" type="button" hidden>Turn on phone tilt</button>
  <div class="sort" id="sort">Sort <button class="on" data-s="c" type="button">Energy</button><button data-s="p" type="button">Power</button><button data-s="n" type="button">Name</button></div>
 </header>
 <main>
  <section id="cards"><div class="grid" id="grid"></div></section>
+ <section id="up" hidden></section>
  <section id="kit" hidden></section>
 </main>
 <div id="zoom" role="dialog" aria-modal="true"><div class="card" id="zc"></div><div class="zt" id="zt"></div><div class="zx">Drag the card to turn it · tap outside to close</div></div>
@@ -111,39 +166,80 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const cardH=(x,lazy)=>`<div class="tilt"><div class="fr"><div class="bgw"><img class="bg" src="${BASE}/${x.id}-bg.webp" alt="" ${lazy?'loading="lazy"':''} decoding="async"></div></div>
  <div class="ch ${x.w>x.h?'wide':''}"><img src="${BASE}/${x.id}-ch.webp" style="--k:${x.k}" alt="" ${lazy?'loading="lazy"':''} decoding="async"></div>
  <div class="nm"><img src="${BASE}/${x.id}-nm.webp" alt="${esc(x.n)}" ${lazy?'loading="lazy"':''} decoding="async"></div>
- <b class="bd c">${x.c}</b><b class="bd p">${x.p}</b><i class="shine"></i></div>`;
+ <b class="bd c">${x.c}</b><b class="bd p">${x.p}</b><i class="shine"></i><b class="sp s1"></b><b class="sp s2"></b><b class="sp s3"></b></div>`;
+const MAXLV='fb d3 an sh gd';
 let sortBy='c';
 function drawGrid(){
  const L=[...CARDS].sort((a,b)=>sortBy==='n'?a.n.localeCompare(b.n):(a[sortBy]-b[sortBy])||a.n.localeCompare(b.n));
- grid.innerHTML=L.map(x=>`<div class="cw" data-id="${x.id}"><div class="card">${cardH(x,true)}</div><small>${esc(x.n)}</small></div>`).join('');
+ grid.innerHTML=L.map(x=>`<div class="cw" data-id="${x.id}"><div class="card ${MAXLV}">${cardH(x,true)}</div><small>${esc(x.n)}</small></div>`).join('');
 }
 drawGrid();
 $('#sort').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;$('#sort').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));drawGrid()});
 // tabs
 $('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;
  $('.tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
- $('#cards').hidden=b.dataset.tab!=='cards';$('#kit').hidden=b.dataset.tab!=='kit';$('#sort').hidden=b.dataset.tab!=='cards';
+ $('#cards').hidden=b.dataset.tab!=='cards';$('#kit').hidden=b.dataset.tab!=='kit';$('#up').hidden=b.dataset.tab!=='up';if(b.dataset.tab==='up'&&!$('#up').innerHTML)drawUp();$('#sort').hidden=b.dataset.tab!=='cards';
  if(b.dataset.tab==='kit'&&!$('#kit').innerHTML)drawKit();scrollTo(0,0)});
+
+// upgrades: one card through all six levels, with the upgrade button and its animation
+const LV=[['','Level 1 · Base','The art stays inside the frame.'],
+ ['fb','Level 2 · Frame break','The character breaks out of the frame.'],
+ ['fb d3','Level 3 · 3D depth','Character, name and badges float at different depths. Tilt your phone.'],
+ ['fb d3 an','Level 4 · Animated','The character breathes.'],
+ ['fb d3 an sh','Level 5 · Shine','A sweep of light runs across the card.'],
+ ['fb d3 an sh gd','Level 6 · Gold','Gold frame, glow and sparkles. The final look.']];
+let upLv=0;const UPC=CARDS.find(c=>c.id==='eel')||CARDS[0];
+function drawUp(){
+ $('#up').innerHTML=`<div class="upx"><div class="card" id="upc">${cardH(UPC,false)}</div><div class="lvdots" id="lvd">${LV.map(()=>'<i></i>').join('')}</div>
+  <div class="upinfo"><b id="upl"></b><span id="upd"></span></div><button class="upbtn" id="upb" type="button"><span id="upt">Upgrade</span></button></div>
+  <h3>All six levels</h3><div class="lvg">${LV.map((l,i)=>`<button class="lvw" type="button" data-lv="${i}"><div class="card ${l[0]}">${cardH(UPC,true)}</div><small>${l[1].replace('Level ','').replace(' · ','. ')}</small></button>`).join('')}</div>`;
+ setLv(0,false);
+ $('#upb').addEventListener('click',()=>{if(upLv>=LV.length-1){setLv(0,false);return}setLv(upLv+1,true)});
+ $('#up .lvg').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(b){setLv(+b.dataset.lv,+b.dataset.lv>upLv);$('#upc').scrollIntoView({behavior:'smooth',block:'center'})}});
+}
+function setLv(i,anim){upLv=i;const c=$('#upc');c.className='card '+LV[i][0];$('#upl').textContent=LV[i][1];$('#upd').textContent=LV[i][2];
+ $('#lvd').querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k<=i));
+ const mx=i>=LV.length-1;$('#upb').classList.toggle('max',mx);$('#upt').textContent=mx?'Start over':'Upgrade';
+ $('#up .lvg').querySelectorAll('.lvw').forEach((w,k)=>w.classList.toggle('on',k===i));
+ if(anim&&!matchMedia('(prefers-reduced-motion: reduce)').matches)upFx(c)}
+function upFx(c){
+ c.animate([{transform:'scale(1)'},{transform:'scale(.9)',offset:.18},{transform:'scale(1.12)',filter:'brightness(1.9) saturate(1.3)',offset:.5},{transform:'scale(1)',filter:'none'}],{duration:750,easing:'cubic-bezier(.2,1.4,.4,1)'});
+ const r=c.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+ const ring=document.createElement('i');ring.className='upring';document.body.append(ring);
+ ring.animate([{transform:`translate(${cx}px,${cy}px) scale(.3)`,opacity:1},{transform:`translate(${cx}px,${cy}px) scale(${r.width/14})`,opacity:0}],{duration:700,easing:'ease-out'}).onfinish=()=>ring.remove();
+ for(let k=0;k<18;k++){const p=document.createElement('i');p.className='uppt'+(k%3?' st':'');document.body.append(p);
+  const a=Math.random()*Math.PI*2,d=r.width*(.45+Math.random()*.5),x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d*.8-40;
+  p.animate([{transform:`translate(${cx-13}px,${cy-13}px) scale(.3)`,opacity:1},{transform:`translate(${x-13}px,${y-13}px) scale(1)`,opacity:1,offset:.6},{transform:`translate(${x-13}px,${y-60}px) scale(.6)`,opacity:0}],{duration:900+Math.random()*300,easing:'cubic-bezier(.2,.8,.3,1)',delay:k*12}).onfinish=()=>p.remove()}
+}
+if(new URLSearchParams(location.search).get('tab')==='up')document.querySelector('[data-tab="up"]').click();
 // the UI kit: every custom asset in the game, grouped
 const KIT=[
+ ['Logo','The game logo, with the wave crashing through the letters.',['logo-wildtide'],300],
  ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack. The themed packs take turns in the shop, one per day.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
  ['Pack names','Logo-style titles that sit on the shop tiles.',['name-tide','name-deep','name-legend','name-mystery','name-boost','name-theme','name-mega'],170],
- ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger'],200],
- ['Energy, power and results','The badges on every card, the turn counter and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-turn','ui-snap','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
- ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-cube','icon-boost','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback'],64],
+ ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger','ui-btn-upgrade','ui-btn-upgrade-off'],200],
+ ['Small buttons and marks','Add to deck, remove from deck, in your deck, upgrade and close.',['ui-qa-add','ui-qa-remove','ui-check','ui-upgrade','ui-close'],64],
+ ['Energy, power and results','The badges on every card, the High Tide medallion, the pearl you win per match and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-hightide','icon-pearl','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
+ ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-boost-bubble','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
  ['Card families','One badge per family, each in its own color so they never blend together. They label the effects in the card filter.',['th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
+ ['Rank shields','One shield per rank, from Recruit to Legend. Each one gets richer: gems, wings, a crown.',['rank-recruit','rank-bronze','rank-silver','rank-gold','rank-platinum','rank-diamond','rank-master','rank-legend'],80],
+ ['Mission icons','One picture per kind of mission, so you can tell them apart without reading.',['ms-play','ms-win','ms-card','ms-big','ms-cheap','ms-loc','ms-sweep','ms-power','ms-net','ms-one','ms-four','ms-close','ms-low','ms-skull','ms-arrow','ms-gift'],64],
+ ['Ability icons','Shown on the cards and in the card filter: when played, always (the water loop), at game end, destroy, move, energy, draw, boost and weaken.',['ab-play','ab-always','ab-end','ab-destroy','ab-move','ab-energy','ab-hand','ab-boost','ab-weaken'],56],
  ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-hex','ui-avatar-hex-gold'],90],
- ['Effects','Small bursts that play when a card does its thing.',['fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
+ ['Effects','Small bursts that play when a card does its thing.',['fx-hightide','fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
  ['Board','The background behind every match.',['board-bg'],180]];
+const Z={"logo-wildtide":[1.003,-0.0,-0.1],"name-tide":[0.94,-0.0,-0.0],"name-deep":[0.94,-0.0,-0.0],"name-legend":[0.92,0.1,-0.0],"name-mystery":[0.92,-0.0,-0.0],"name-boost":[0.942,-0.1,-0.0],"name-theme":[0.942,0.1,-0.0],"name-mega":[0.936,-0.0,-0.3],"ui-btn-primary":[1.062,0.1,-0.0],"ui-btn-secondary":[1.06,-0.0,-0.0],"ui-btn-endturn":[1.112,0.4,-0.0],"ui-btn-danger":[1.06,-0.0,-0.3],"ui-btn-upgrade":[1.064,-0.0,-0.0],"ui-btn-upgrade-off":[1.064,-0.0,-0.0],"ui-qa-add":[0.85,-0.0,-0.0],"ui-qa-remove":[0.85,-0.0,-0.0],"ui-check":[0.847,0.3,-0.0],"ui-upgrade":[0.869,-0.0,-0.0],"ui-close":[0.847,0.3,-0.0],"ui-energy":[0.961,0.3,0.6],"ui-power":[0.98,-0.0,-0.0],"ui-energy-big":[0.867,1.0,1.6],"ui-hightide":[0.849,-0.0,-0.0],"icon-pearl":[0.866,0.3,-0.0],"ui-loc-win":[0.879,-0.0,-0.0],"ui-loc-tie":[0.93,0.3,-0.0],"ui-loc-lose":[0.921,-0.0,-0.0],"nav-home":[1.036,-0.0,-0.0],"nav-cards":[1.024,-0.0,-0.0],"nav-shop":[1.063,0.4,-0.0],"nav-rewards":[1.046,0.4,0.4],"nav-friends":[1.101,-0.0,-0.0],"icon-coin":[0.949,-0.0,0.4],"icon-boost-bubble":[0.805,-0.3,-0.3],"icon-swap":[0.85,-0.0,0.4],"icon-avatar":[0.801,-0.0,-0.4],"icon-filter":[0.85,-0.0,0.4],"icon-sort":[0.85,-0.0,0.4],"icon-lock":[1.056,0.8,2.0],"icon-cardback":[0.984,-0.0,0.7],"icon-settings":[0.847,-0.0,0.3],"icon-sound-on":[0.885,-0.0,0.3],"icon-sound-off":[0.863,-0.0,-0.0],"icon-vibrate-on":[0.903,-0.0,-0.0],"icon-vibrate-off":[0.896,-0.0,-0.0],"th-sun":[0.76,-0.0,-0.0],"th-blood":[0.76,-0.0,-0.0],"th-bolt":[0.76,-0.0,-0.0],"th-wind":[0.76,-0.0,-0.0],"th-frost":[0.76,-0.0,-0.0],"th-wild":[0.76,-0.0,-0.0],"th-magic":[0.76,-0.0,-0.0],"th-blade":[0.76,-0.0,-0.0],"th-sight":[0.76,-0.0,-0.0],"rank-recruit":[0.889,0.2,-0.0],"rank-bronze":[0.898,0.2,-0.0],"rank-silver":[0.905,-0.0,-0.0],"rank-gold":[0.917,0.2,-0.0],"rank-platinum":[0.928,0.2,-0.0],"rank-diamond":[0.896,-0.0,-0.0],"rank-master":[0.977,-0.0,-0.0],"rank-legend":[0.991,-0.0,0.2],"ms-play":[0.896,-0.0,-0.0],"ms-win":[0.85,-0.0,-0.0],"ms-card":[0.975,-0.0,-0.0],"ms-big":[0.945,0.3,-0.0],"ms-cheap":[0.98,0.3,-0.0],"ms-loc":[0.889,-0.0,-0.0],"ms-sweep":[0.844,-0.0,-0.0],"ms-power":[0.906,0.3,-0.0],"ms-net":[0.937,-0.0,0.3],"ms-one":[0.889,-0.0,-0.0],"ms-four":[0.882,-0.0,-0.0],"ms-close":[0.971,-0.0,0.3],"ms-low":[0.899,0.3,-0.0],"ms-skull":[0.85,-0.0,-0.0],"ms-arrow":[0.91,-0.0,-0.0],"ms-gift":[0.85,-0.0,-0.0],"ab-play":[0.889,-0.0,-0.0],"ab-always":[1.018,-0.0,-0.3],"ab-end":[0.984,-0.0,-0.0],"ab-destroy":[0.879,-0.0,0.3],"ab-move":[1.029,-0.0,0.3],"ab-energy":[0.847,0.3,-0.0],"ab-hand":[0.914,0.3,-0.0],"ab-boost":[0.882,-0.0,-0.0],"ab-weaken":[0.863,-0.0,-0.0],"ui-avatar-hex":[0.838,0.2,-0.0],"ui-avatar-hex-gold":[0.841,0.3,-0.2],"fx-hightide":[1.003,-0.0,0.1],"fx-splash":[1.016,-0.8,-2.6],"fx-bubble":[1.031,0.5,-1.3],"fx-ink":[0.948,-0.3,-0.3],"fx-tear":[0.871,-0.0,0.2],"fx-fire":[0.924,0.3,-2.3],"fx-ice":[1.094,-1.3,-2.3],"fx-snow":[0.857,-0.2,-0.2],"fx-lightning":[1.007,-1.3,-3.1],"fx-wind":[0.912,-0.0,-0.0],"fx-leaf":[0.993,-2.9,-2.6],"fx-spore":[0.871,-0.0,0.2],"fx-feather":[0.873,-0.0,-0.0],"fx-rock":[1.025,-0.0,-2.3],"fx-smoke":[1.073,-1.3,0.8],"fx-spark":[1.106,-0.3,-0.3],"fx-sun":[0.867,-0.0,0.2],"fx-ring":[1.061,-0.0,-0.3],"fx-slash":[1.097,1.8,1.3],"fx-blood":[0.873,-0.0,-0.0],"fx-eye":[0.891,-0.0,0.2],"fx-swap":[0.851,-0.0,0.6],"fx-card":[1.007,-0.2,0.2]};
+const KN={'ui-qa-add':'Add','ui-qa-remove':'Remove','ui-check':'In deck','ui-btn-endturn':'End turn','ui-btn-upgrade-off':'Upgrade, off','ui-hightide':'High Tide','fx-hightide':'High Tide','ui-avatar-hex':'Standard','ui-avatar-hex-gold':'Gold rank','ui-energy-big':'My energy','icon-cardback':'Card back','icon-boost-bubble':'Boost','icon-avatar':'Avatar','logo-wildtide':'Wild Tide','board-bg':'Board','ms-loc':'Place','ms-net':'Online','fx-tear':'Destroy'};
+const kn=id=>KN[id]||(t=>t[0].toUpperCase()+t.slice(1))(id.replace(/^(ui-btn|ui-loc|ui|icon|nav|pack|name|th|rank|ms|ab|fx)-/,'').replace(/-/g,' '));
 function drawKit(){
- $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit">${ids.map(id=>sz==='pack'
-  ?`<div class="it"><div class="pk"><div class="tilt"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy"></div></div><small>${id}</small></div>`
-  :`<div class="it"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy" style="width:${sz}px"><small>${id}</small></div>`).join('')}</div></div>`).join('');
+ $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit ${/^logo/.test(ids[0])?'one':/^(name-|ui-btn)/.test(ids[0])?'w':''}">${ids.map(id=>{const src=`src="${BASE}/ui/${id}.webp" alt="" loading="lazy"`,z=Z[id];
+  return id==='board-bg'?`<div class="it bd1"><img ${src}></div>`:sz==='pack'?`<div class="it"><div class="pk"><div class="tilt"><img ${src}></div></div><small>${kn(id)}</small></div>`
+  :`<div class="it"><span class="st"><img ${src} style="--g:${z[0]};--x:${z[1]}%;--y:${z[2]}%"></span><small>${kn(id)}</small></div>`}).join('')}</div></div>`).join('');
 }
 // tap a card: see it big, with what it does
 const zoom=$('#zoom'),zc=$('#zc');
 grid.addEventListener('click',e=>{const w=e.target.closest('.cw');if(!w)return;const x=CARDS.find(c=>c.id===w.dataset.id);
- zc.innerHTML=cardH(x,false);$('#zt').innerHTML=`<b>${esc(x.n)}</b><span>${esc(x.t||'No ability: just power.')}</span>`;zoom.classList.add('on')});
+ zc.innerHTML=cardH(x,false);zc.className='card '+MAXLV;$('#zt').innerHTML=`<b>${esc(x.n)}</b><span>${esc(x.t||'No ability: just power.')}</span>`;zoom.classList.add('on')});
 zoom.addEventListener('click',e=>{if(!e.target.closest('#zc'))zoom.classList.remove('on')});
 // drag the big card with a finger or mouse; it springs back when you let go
 let drag=null;
@@ -231,6 +327,13 @@ if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&ty
 // when nothing moves them, all cards sway slowly so it is clear they are 3D
 const t0=performance.now();
 (function idle(t){if(!gyro&&Date.now()-lastInput>2500){const a=(t-t0)/1000;setv(wrap,Math.cos(a*.7)*6,Math.sin(a*.9)*12)}requestAnimationFrame(idle)})(t0);
+
+// a card only shows once its three art layers have loaded; a card whose art fails is left out
+function artCheck(cw){if(!cw||cw.classList.contains('ok')||cw.classList.contains('bad'))return;const im=[...cw.querySelectorAll('.card img')];if(!im.length)return;
+  if(im.some(i=>i.complete&&!i.naturalWidth))return cw.classList.add('bad');if(im.every(i=>i.complete&&i.naturalWidth))cw.classList.add('ok')}
+addEventListener('load',e=>{if(e.target.tagName==='IMG')artCheck(e.target.closest('.cw'))},true);
+addEventListener('error',e=>{if(e.target.tagName==='IMG'){const cw=e.target.closest('.cw');if(cw&&cw.querySelector('.card'))cw.classList.add('bad')}},true);
+const artAll=()=>document.querySelectorAll('.cw:not(.ok):not(.bad)').forEach(artCheck);artAll();setInterval(artAll,300);
 </script>
 </body>
 </html>
