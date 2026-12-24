@@ -39,9 +39,9 @@ html{background:#050a16}
 .lvdots{display:flex;gap:6px;justify-content:center}
 .lvdots i{width:26px;height:6px;border-radius:3px;background:#ffffff26;transition:background .3s}
 .lvdots i.on{background:linear-gradient(90deg,#5ff08a,#2fd36b);box-shadow:0 0 8px #4ee07a}
-.upbtn{position:relative;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 34px;border:0;cursor:pointer;font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.07em;color:#03200d;background:linear-gradient(#8dffb0 0%,#2fd36b 45%,#14903f 100%);clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);filter:drop-shadow(0 4px 10px #0009);animation:upp 1s ease-in-out infinite alternate;-webkit-tap-highlight-color:transparent}
+.upbtn{position:relative;display:inline-flex;align-items:center;gap:10px;height:60px;min-width:240px;justify-content:center;padding:0 44px;border:0;cursor:pointer;font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.07em;color:#fff;text-shadow:0 2px 2px #022b0c;background:url(BASE/ui/ui-btn-upgrade.webp) center/100% 100% no-repeat;filter:drop-shadow(0 4px 10px #0009);animation:upp 1s ease-in-out infinite alternate;-webkit-tap-highlight-color:transparent}
 .upbtn img{width:28px;height:28px;object-fit:contain;animation:upar 1.1s ease-in-out infinite}
-.upbtn.max{background:linear-gradient(#ffe07a,#ffc233 45%,#c98a10);color:#2a1800;animation:none}
+.upbtn.max{background-image:url(BASE/ui/ui-btn-primary.webp);color:#2a1800;text-shadow:0 1px 0 #fff6;animation:none}
 .upbtn.max img{display:none}
 .upbtn:active{transform:scale(.96)}
 @keyframes upp{to{filter:drop-shadow(0 4px 10px #0009) drop-shadow(0 0 14px #4ee07a99)}}
@@ -194,7 +194,7 @@ function drawUp(){
 }
 function setLv(i,anim){upLv=i;const c=$('#upc');c.className='card '+LV[i][0];$('#upl').textContent=LV[i][1];$('#upd').textContent=LV[i][2];
  $('#lvd').querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k<=i));
- const mx=i>=LV.length-1;$('#upb').classList.toggle('max',mx);$('#upt').textContent=mx?'Max level · start over':'Upgrade';
+ const mx=i>=LV.length-1;$('#upb').classList.toggle('max',mx);$('#upt').textContent=mx?'Start over':'Upgrade';
  $('#up .lvg').querySelectorAll('.lvw').forEach((w,k)=>w.classList.toggle('on',k===i));
  if(anim&&!matchMedia('(prefers-reduced-motion: reduce)').matches)upFx(c)}
 function upFx(c){
@@ -212,7 +212,7 @@ const KIT=[
  ['Logo','The game logo, with the wave crashing through the letters.',['logo-wildtide'],300],
  ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack. The themed packs take turns in the shop, one per day.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
  ['Pack names','Logo-style titles that sit on the shop tiles.',['name-tide','name-deep','name-legend','name-mystery','name-boost','name-theme','name-mega'],170],
- ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger'],200],
+ ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger','ui-btn-upgrade','ui-btn-upgrade-off'],200],
  ['Small buttons and marks','Add to deck, remove from deck, in your deck, upgrade and close.',['ui-qa-add','ui-qa-remove','ui-check','ui-upgrade','ui-close'],64],
  ['Energy, power and results','The badges on every card, the High Tide medallion, the pearl you win per match and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-hightide','icon-pearl','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
  ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-boost','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
