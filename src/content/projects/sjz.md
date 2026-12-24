@@ -30,7 +30,7 @@ I design the posters for the first team's games, which the club shares on Instag
 <img src="/images/projects/sjz-poster-zest.jpg" alt="Match poster: SJZ against Zestienhoven, 10 October 2026, with the youth team of the week" loading="lazy">
 </div>
 
-- **Everything on it is real:** photos of players from our club and the opponent, and the actual club and sponsor logos.
+- **The players and logos are real:** I use photos of players from our club and the opponent, and the clubs' and sponsors' own logos.
 - **The SJZ player comes first,** larger and in front of the opponent.
 - **The practical details sit in one row:** date, time and place.
 - **Sponsors have their own strip** at the bottom, so their logos stay readable.
