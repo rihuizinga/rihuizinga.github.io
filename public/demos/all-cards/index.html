@@ -126,13 +126,13 @@ $('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');i
  if(b.dataset.tab==='kit'&&!$('#kit').innerHTML)drawKit();scrollTo(0,0)});
 // the UI kit: every custom asset in the game, grouped
 const KIT=[
- ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
+ ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack. The themed packs take turns in the shop, one per day.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
  ['Pack names','Logo-style titles that sit on the shop tiles.',['name-tide','name-deep','name-legend','name-mystery','name-boost','name-theme','name-mega'],170],
- ['Buttons and tabs','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger','ui-tab-on','ui-tab-off'],200],
+ ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger'],200],
  ['Energy, power and results','The badges on every card, the turn counter and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-turn','ui-snap','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
- ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-coins','icon-cube','icon-deck','icon-card-gift','icon-boost','icon-filter','icon-sort','icon-swap','icon-lock','icon-avatar','icon-cardback'],64],
- ['Card families','One badge per family, each in its own color so they never blend together.',['th-fish','th-shell','th-jelly','th-mammal','th-bird','th-mer','th-abyss','th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
- ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-ring','ui-avatar-hex','ui-avatar-hex-gold'],90],
+ ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-cube','icon-boost','icon-filter','icon-sort','icon-lock','icon-cardback'],64],
+ ['Card families','One badge per family, each in its own color so they never blend together. They label the effects in the card filter.',['th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
+ ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-hex','ui-avatar-hex-gold'],90],
  ['Effects','Small bursts that play when a card does its thing.',['fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
  ['Board','The background behind every match.',['board-bg'],180]];
 function drawKit(){

@@ -58,7 +58,7 @@ You can also [open the cards full screen](/demos/gyro-cards/), which works best 
 
 ## All the cards and the UI kit
 
-Every one of the 105 cards, and the 95 custom UI assets I made for the game: card packs, buttons, icons, family badges, effects and frames. The cards and packs move with your phone too. Tap a card to see it big and read what it does.
+Every one of the 105 cards, and the 80 custom UI assets the game uses: card packs, buttons, icons, family badges, effects and frames. The cards and packs move with your phone too. Tap a card to see it big and read what it does.
 
 <iframe src="/demos/all-cards/" title="All Wild Tide cards and the UI kit" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:720px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
 
