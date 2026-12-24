@@ -49,7 +49,9 @@ I also made posters for the activities around the club's 80th anniversary.
 
 ## Sponsor committee
 
-For "Samen Sterk" I designed the logo and branding, letter templates, the sponsor contracts and the images that explain the sponsor packages. I made the documents in Canva, with one look for every step a sponsor goes through:
+For "Samen Sterk" I designed the logo and branding, letter templates, the sponsor contracts and the images that explain the sponsor packages.
+
+I made the documents in Canva on purpose, so the other committee members can edit them without an Adobe licence. I started from a template, mainly for the font, and changed the colours, the layout and the content. Every step a sponsor goes through now has the same look:
 
 <div class="posters posters--docs">
 <img src="/images/projects/sjz-sponsor-packages.jpg" alt="Overview of the five sponsor packages and what each one includes, in Dutch" loading="lazy">
