@@ -28,7 +28,7 @@ const html = (project.rendered?.html ?? '').replace('<!-- impact -->', impactHtm
       </div>
       <dl class="case-meta">
         <div data-reveal="up" style="--d:100ms"><dt>Role</dt><dd>{d.role}</dd></div>
-        <div data-reveal="up" style="--d:200ms"><dt>Duration</dt><dd>{d.duration}</dd></div>
+        {d.duration && <div data-reveal="up" style="--d:200ms"><dt>Duration</dt><dd>{d.duration}</dd></div>}
         <div data-reveal="up" style="--d:300ms"><dt>Tools</dt><dd>{d.tools}</dd></div>
         {d.team && <div data-reveal="up" style="--d:400ms"><dt>Team</dt><dd>{d.team}</dd></div>}
       </dl>

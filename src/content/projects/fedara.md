@@ -8,7 +8,6 @@ hoverImage: /images/projects/fedara-proyectos.jpg
 groups: [Co-op]
 order: 9
 role: Branding, Graphic Design, Social Media
-duration: Ongoing
 tools: Photoshop, Claude, Netlify
 tags: [Branding, Graphic Design, Website]
 ribbons: [Branding, Graphic Design]
@@ -19,7 +18,7 @@ ribbonColor: pink
 
 **Fedara Arquitectos is a studio for architecture, interior design and construction, focused on Mexico: about 90% of its projects are there. It also works in the rest of the Americas, Europe and Australia.**
 
-It is the studio of a friend. I designed the branding and earlier versions of the website, and I help with graphic design. She built most of the current website herself, after I helped her get comfortable with Claude and Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
+It is the studio of a friend. I designed the branding and earlier versions of the website, and I helped with graphic design. She built most of the current website herself, after I helped her get comfortable with Claude and Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
 
 ![The Fedara Arquitectos homepage](/images/projects/fedara-home.jpg)
 
@@ -76,10 +75,10 @@ She also made an interactive house presentation for the studio's clients: see [C
 - **Branding:** the logo and the look of the brand.
 - **Graphic design:** logos for the studio's projects, and brochures.
 - **Renders:** post-production in Photoshop.
-- **Website:** I designed earlier versions. For the current one I give feedback, and I helped my friend get comfortable with Claude and Netlify so she could build it herself.
+- **Website:** I designed earlier versions. For the current one I gave feedback, and I helped my friend get comfortable with Claude and Netlify so she could build it herself.
 - **Social media:** I made videos and managed the social media team.
 - **Recruiting:** I helped with job applications.
-- **Measurements:** I also help with measuring.
+- **Measurements:** I also helped with measuring.
 
 ## Key choices
 

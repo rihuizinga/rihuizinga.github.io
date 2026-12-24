@@ -8,7 +8,6 @@ hoverImage: /images/projects/tour-renders.jpg
 groups: [Co-op]
 order: 10
 role: Coaching in Claude, UX feedback
-duration: Ongoing
 tools: Claude
 tags: [Tool, Coaching]
 ribbons: [Tool, Coaching]
