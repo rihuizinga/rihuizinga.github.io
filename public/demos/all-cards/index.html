@@ -9,6 +9,9 @@
 *{box-sizing:border-box}
 html,body{margin:0}
 html{background:#050a16}
+.cw:has(.card){opacity:0;transition:opacity .35s}
+.cw.ok{opacity:1}
+.cw.bad{display:none!important}
 html,body{overflow-x:hidden;max-width:100%}
 #wrap{overflow-x:clip}
 body{background:radial-gradient(ellipse 140% 900px at 50% 0%,#1d4f7a 0%,#0b1d36 45%,#050a16 100%) no-repeat #050a16;color:#e6f6ff;font:500 14px/1.4 system-ui,-apple-system,sans-serif;-webkit-user-select:none;user-select:none;min-height:100vh}
@@ -24,7 +27,7 @@ header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-
 [hidden]{display:none!important}
 main{padding:18px 14px 40px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(26vw,150px),1fr));gap:26px 16px;padding:10px 8px 0}
-.cw{content-visibility:auto;contain-intrinsic-size:auto 230px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
+.cw{display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
 .cw small{font:600 11px/1.2 system-ui;color:#9fd8ea;text-align:center;max-width:100%}
 /* a card: three art layers at different depths */
 .card{container-type:inline-size;width:100%;aspect-ratio:4/5;perspective:700px}
@@ -236,6 +239,13 @@ if(touch&&[window.DeviceOrientationEvent,window.DeviceMotionEvent].some(E=>E&&ty
 // when nothing moves them, all cards sway slowly so it is clear they are 3D
 const t0=performance.now();
 (function idle(t){if(!gyro&&Date.now()-lastInput>2500){const a=(t-t0)/1000;setv(wrap,Math.cos(a*.7)*6,Math.sin(a*.9)*12)}requestAnimationFrame(idle)})(t0);
+
+// a card only shows once its three art layers have loaded; a card whose art fails is left out
+function artCheck(cw){if(!cw||cw.classList.contains('ok')||cw.classList.contains('bad'))return;const im=[...cw.querySelectorAll('.card img')];if(!im.length)return;
+  if(im.some(i=>i.complete&&!i.naturalWidth))return cw.classList.add('bad');if(im.every(i=>i.complete&&i.naturalWidth))cw.classList.add('ok')}
+addEventListener('load',e=>{if(e.target.tagName==='IMG')artCheck(e.target.closest('.cw'))},true);
+addEventListener('error',e=>{if(e.target.tagName==='IMG'){const cw=e.target.closest('.cw');if(cw&&cw.querySelector('.card'))cw.classList.add('bad')}},true);
+const artAll=()=>document.querySelectorAll('.cw:not(.ok):not(.bad)').forEach(artCheck);artAll();setInterval(artAll,300);
 </script>
 </body>
 </html>
