@@ -42,3 +42,20 @@ De site staat op https://rihuizinga.github.io en wordt gehost met GitHub Pages.
 Zodra je een wijziging naar GitHub pusht (bijvoorbeeld met GitHub Desktop), bouwt GitHub de site automatisch opnieuw en zet hem online. Dat gebeurt met `.github/workflows/deploy.yml`; na een paar minuten zie je het resultaat. Hoe het gaat zie je onder het tabblad **Actions** van de repository.
 
 De oude Framer-adressen (`/projects/munchrun---food-delivery-app-redesign` en `/projects/flowpay-fintech`) sturen door naar de nieuwe pagina's. Dat staat in `astro.config.mjs`.
+
+## Statistieken
+
+Op https://rihuizinga.github.io/analytics zie je hoeveel bezoeken je krijgt, hoe lang mensen kijken, welke pagina's ze openen en of ze je cv bekijken. Alleen jij kunt inloggen. De pagina staat niet in het menu en niet in Google.
+
+De bezoeken worden bewaard in een gratis [Firebase](https://console.firebase.google.com)-project. Eenmalig instellen:
+
+1. **Project:** maak een nieuw project. Google Analytics heb je niet nodig. Blijf op het gratis Spark-abonnement.
+2. **Database:** ga naar *Firestore Database* en klik op *Create database*. Laat de naam op `(default)` staan, kies een Europese locatie en start in *production mode*.
+3. **Regels:** open het tabblad *Rules*, vervang alles door de inhoud van `firestore.rules`, vul bij `JOUW_EMAIL` je Google-adres in en klik op *Publish*. Zet je adres niet in de repo, die is openbaar.
+4. **Inloggen:** ga naar *Authentication*, zet bij *Sign-in method* Google aan en voeg bij *Settings > Authorized domains* `rihuizinga.github.io` toe.
+5. **Koppelen:** voeg bij *Project settings > General > Your apps* een web-app toe en zet `apiKey`, `authDomain` en `projectId` in `src/data/analytics.ts`. Deze waarden mogen openbaar zijn.
+6. Push naar `main`, open `/analytics` en log in. Je eigen bezoeken in die browser tellen vanaf dan niet meer mee. Log ook één keer in op je telefoon.
+
+Tip: stuur je een sollicitatie? Zet `?ref=bedrijfsnaam` achter de link, dan zie je of er via die link gekeken is.
+
+Er worden geen namen, IP-adressen of cookies opgeslagen. Bezoekers die "Do Not Track" of Global Privacy Control aan hebben staan, worden niet gemeten.
