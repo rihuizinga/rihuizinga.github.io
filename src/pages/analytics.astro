@@ -7,159 +7,226 @@ const names = {
   '/': 'Home', '/projects': 'Projects overview', '/about': 'About',
   ...Object.fromEntries(projects.map((p) => [`/projects/${p.id}`, p.data.shortTitle ?? p.data.title])),
 };
-const ranges = [[7, '7 days'], [30, '30 days'], [90, '90 days'], [364, 'Year']] as const;
+const ranges = [['today', 'Today'], ['yesterday', 'Yesterday'], ['7', 'Last 7 days'], ['30', 'Last 30 days'], ['90', 'Last 90 days'], ['364', 'Last year']];
+const tabs = [['overview', 'Overview'], ['pages', 'Pages'], ['visits', 'Visits']];
 ---
-<Base title="Portfolio analytics" noindex>
-  <section class="frame analytics" id="stats" data-pages={JSON.stringify(names)}>
-    <div class="inner">
-      <header class="st-head">
-        <h1 class="h-lg">Portfolio analytics</h1>
-        <fieldset data-el="controls" hidden>
-          <legend class="st-sr">Period</legend>
-          <div class="st-range" data-el="range">
-            {ranges.map(([value, label]) => (
-              <label><input type="radio" name="range" value={value} checked={value === 30} /><span>{label}</span></label>
-            ))}
-          </div>
-        </fieldset>
-      </header>
+<Base title="Portfolio analytics" noindex bare>
+  <div class="analytics" id="stats" data-pages={JSON.stringify(names)}>
+    <header class="st-bar">
+      <div class="st-inner">
+        <div class="st-brand"><a href="/">Rachelle Huizinga</a><h1>Analytics</h1></div>
+        <div class="st-controls">
+          <label data-el="controls" hidden>
+            <span class="st-sr">Period</span>
+            <select data-el="range">{ranges.map(([value, label]) => <option value={value} selected={value === '30'}>{label}</option>)}</select>
+          </label>
+          <button class="st-link" type="button" data-el="signout" hidden>Sign out</button>
+        </div>
+      </div>
+    </header>
 
+    <div class="st-inner st-main">
       <p class="st-note" data-el="sample" hidden><b>Sample data.</b> These numbers are made up. Real visits appear once Firebase is connected; the README explains how.</p>
       <div data-el="signin" class="st-signin" hidden>
-        <p>Sign in to see how your portfolio is being viewed.</p>
+        <h2>See how your portfolio is doing</h2>
+        <p>Visits, viewing time and favourite pages. Only the owner of this site can sign in.</p>
         <button class="btn" type="button" data-el="signin-btn">Sign in with Google</button>
       </div>
       <p class="st-note" data-el="message" role="status" hidden></p>
 
       <div data-el="report" hidden>
-        <div class="st-tiles" data-el="tiles"></div>
+        <div class="st-tabs" role="tablist" aria-label="Analytics" data-el="tabs">
+          {tabs.map(([id, label], i) => (
+            <button type="button" role="tab" id={`tab-${id}`} aria-controls={`panel-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{label}</button>
+          ))}
+        </div>
 
-        <section class="st-block">
-          <h2 data-el="chart-title">Visits per day</h2>
-          <div data-el="chart" aria-hidden="true"></div>
-          <details>
-            <summary>Show as table</summary>
-            <table><thead><tr><th>Period</th><th class="num">Visits</th></tr></thead><tbody data-el="chart-table"></tbody></table>
-          </details>
-        </section>
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview">
+          <div class="st-tiles" data-el="tiles" role="group" aria-label="Choose what the chart shows">
+            {['visits', 'seconds', 'pages', 'cv'].map((m) => <button type="button" data-metric={m} data-color={m}></button>)}
+          </div>
+          <p class="st-hint st-compare" data-el="compare"></p>
 
-        <div class="st-cols">
-          <section class="st-block">
-            <h2>Pages</h2>
+          <section class="st-card" data-el="chart-card">
+            <div class="st-card-head">
+              <h2 data-el="chart-title">Visits</h2>
+              <span data-el="today"></span>
+            </div>
+            <p class="st-hint" data-el="chart-note" hidden></p>
+            <div class="st-chart" data-el="chart" aria-hidden="true"></div>
+            <details>
+              <summary>Show as a table</summary>
+              <table><thead><tr><th>Period</th><th class="num" data-el="chart-value">Visits</th></tr></thead><tbody data-el="chart-table"></tbody></table>
+            </details>
+          </section>
+
+          <div class="st-cols">
+            <section class="st-card" data-color="visits">
+              <div class="st-card-head"><h2>Most viewed</h2><button class="st-link" type="button" data-open="tab-pages">All pages</button></div>
+              <table>
+                <thead><tr><th>Page</th><th class="num">Views</th><th class="num">Average time</th></tr></thead>
+                <tbody data-el="top-pages"></tbody>
+              </table>
+            </section>
+            <section class="st-card" data-color="visits">
+              <div class="st-card-head"><h2>Where visitors come from</h2></div>
+              <table><thead><tr><th>Source</th><th class="num">Visits</th></tr></thead><tbody data-el="sources"></tbody></table>
+              <p class="st-hint">Add <code>?ref=company-name</code> to a link you send, and its visits show up here under that name.</p>
+            </section>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-pages" aria-labelledby="tab-pages" hidden>
+          <section class="st-card" data-color="visits">
+            <div class="st-card-head"><h2>All viewed pages</h2></div>
             <table>
               <thead><tr><th>Page</th><th class="num">Views</th><th class="num">Average time</th><th class="num st-wide">Total time</th></tr></thead>
               <tbody data-el="pages"></tbody>
             </table>
           </section>
-          <section class="st-block">
-            <h2>Where visitors come from</h2>
-            <table><thead><tr><th>Source</th><th class="num">Visits</th></tr></thead><tbody data-el="sources"></tbody></table>
-            <p class="st-hint">Add <code>?ref=company-name</code> to a link you send, and visits through it show up here under that name.</p>
-          </section>
         </div>
 
-        <section class="st-block">
-          <h2>Latest visits</h2>
-          <ul class="st-visits" data-el="visits"></ul>
-          <button class="st-more" type="button" data-el="more">Show more visits</button>
-        </section>
-        <p class="st-hint">Time only counts while the page is on screen and in use; it pauses after a minute without activity.</p>
+        <div role="tabpanel" id="panel-visits" aria-labelledby="tab-visits" hidden>
+          <section class="st-card">
+            <div class="st-card-head"><h2>Latest visits</h2></div>
+            <ul class="st-visits" data-el="visits"></ul>
+            <button class="st-more" type="button" data-el="more">Show more visits</button>
+          </section>
+        </div>
       </div>
 
-      <div class="st-account" data-el="account" hidden>
-        <label><input type="checkbox" data-el="ignore" /> Don’t count my visits from this browser</label>
-        <button class="st-more" type="button" data-el="signout">Sign out</button>
-      </div>
+      <label class="st-own" data-el="account" hidden><input type="checkbox" data-el="ignore" /> Don’t count my visits from this browser</label>
     </div>
-  </section>
+  </div>
   <script>import '../scripts/dashboard.js';</script>
 </Base>
 
 <style is:global>
-  .analytics { padding: 64px 0 90px; font-size: 16px; min-height: 70vh; }
+  .analytics { font-size: 16px; min-height: 100vh; --c: var(--blue); --tint: #d3e5ff; }
   .analytics [hidden] { display: none !important; }
+  /* Elke meting heeft een vaste kleur; de tinten komen van de linten op de projectkaarten. */
+  .analytics [data-color='visits'] { --c: var(--blue); --tint: #d3e5ff; }
+  .analytics [data-color='seconds'] { --c: var(--orange); --tint: #ffd9c2; }
+  .analytics [data-color='pages'] { --c: #8b45e0; --tint: #dedcff; }
+  .analytics [data-color='cv'] { --c: var(--green); --tint: #cdeccf; }
   .st-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .st-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
-  .st-head fieldset { border: 0; margin: 0; padding: 0; }
-  .st-range { display: flex; border: 1px solid var(--line); border-radius: 2px; }
-  .st-range label { position: relative; cursor: pointer; }
-  .st-range label + label { border-left: 1px solid var(--line); }
-  .st-range input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-  .st-range span { display: block; padding: 9px 16px; font-size: 15px; }
-  .st-range label:hover span { background: var(--bg-soft); }
-  .st-range input:checked + span { background: var(--ink); color: #fff; }
-  .st-range input:focus-visible + span { outline: 2px solid var(--blue); outline-offset: 2px; }
-  .st-note { background: var(--peach); padding: 14px 18px; margin-bottom: 28px; }
-  .st-signin { display: grid; gap: 20px; justify-items: start; }
-  .st-signin .btn { cursor: pointer; }
+  .st-inner { width: min(1160px, calc(100% - 64px)); margin: 0 auto; }
+  .analytics :is(button, select, a, summary, input):focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+  .st-bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .st-bar .st-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+  .st-brand { display: flex; align-items: center; font-family: var(--serif); font-size: 22px; letter-spacing: -0.03em; white-space: nowrap; }
+  .st-brand a { color: var(--muted); padding-right: 18px; margin-right: 18px; border-right: 1px solid var(--line); }
+  .st-brand a:hover { color: var(--ink); }
+  .st-brand h1 { font-size: inherit; letter-spacing: inherit; }
+  .st-controls { display: flex; align-items: center; gap: 20px; }
+  .st-controls select {
+    appearance: none; font: 600 15px var(--sans); color: var(--ink); cursor: pointer; padding: 10px 40px 10px 18px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23141819' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E") no-repeat right 17px center;
+  }
+  .st-controls select:hover { border-color: var(--faint); }
+  .st-link { background: none; border: 0; padding: 4px 0; font-size: 15px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .st-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  .st-main { padding: 28px 0 80px; }
+  .st-note { background: var(--peach); border-radius: 14px; padding: 14px 20px; margin-bottom: 24px; }
+  .st-signin { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 56px 40px; margin: 8vh auto 24px; max-width: 560px; display: grid; justify-items: center; gap: 16px; text-align: center; }
+  .st-signin h2 { font-size: 30px; line-height: 1.25; }
+  .st-signin p { color: var(--ink-2); max-width: 38ch; }
+  .st-signin .btn { cursor: pointer; border-radius: 999px; padding-inline: 24px; margin-top: 8px; }
   [data-el='report'] { transition: opacity .2s; }
   [data-el='report'][aria-busy] { opacity: .5; }
 
-  .st-tiles { display: grid; grid-template-columns: repeat(4, 1fr); border-block: 1px solid var(--line); }
-  .st-tile { padding: 24px 20px; }
-  .st-tile:first-child { padding-left: 0; }
-  .st-tile + .st-tile { border-left: 1px solid var(--line); }
-  .st-label { color: var(--ink-2); font-size: 15px; }
-  .st-value { font-family: var(--serif); font-size: 40px; letter-spacing: -0.03em; line-height: 1.3; white-space: nowrap; }
-  .st-prev, .st-hint { color: var(--muted); font-size: 14px; }
-  .st-hint { margin-top: 18px; }
-  .st-hint code { background: var(--bg-soft); padding: 2px 5px; font-size: 13px; }
+  .st-tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+  .st-tabs button { background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 12px 18px; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .st-tabs button:hover { color: var(--ink); }
+  .st-tabs [aria-selected='true'] { color: var(--ink); border-color: var(--ink); }
 
-  .st-block { margin-top: 56px; min-width: 0; }
-  .st-block h2 { font-size: 26px; margin-bottom: 20px; }
-  .st-cols { display: grid; grid-template-columns: 3fr 2fr; gap: 0 64px; }
+  .st-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .st-tiles button { background: #fff; border: 0; border-bottom: 4px solid transparent; padding: 24px 26px 20px; text-align: left; cursor: pointer; display: grid; justify-items: start; align-content: start; gap: 4px; transition: background .25s; }
+  .st-tiles button:hover { background: color-mix(in srgb, var(--tint) 30%, #fff); }
+  .st-tiles button:focus-visible { outline-offset: -4px; border-radius: 18px; }
+  .st-tiles [aria-pressed='true'], .st-tiles [aria-pressed='true']:hover { background: var(--tint); border-bottom-color: var(--c); }
+  .st-label { font-weight: 600; font-size: 15px; }
+  .st-value { font-family: var(--serif); font-size: 42px; letter-spacing: -0.04em; line-height: 1.3; white-space: nowrap; }
+  .st-pill { background: #f1efe8; color: var(--ink-2); border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 600; }
+  .st-pill.up { background: #dff3e1; color: #1d5d25; }
+  .st-pill.down { background: #ffe4d6; color: #8a3a0d; }
+  .st-tiles [aria-pressed='true'] .st-pill { background: #fff; }
+  .st-hint { color: var(--muted); font-size: 14px; }
+  .st-compare { margin: 12px 4px 0; }
+  .st-hint code { background: var(--bg-soft); border-radius: 5px; padding: 2px 6px; font-size: 13px; }
 
-  .st-plot { position: relative; height: 220px; margin: 10px 0 0 34px; }
-  .st-grid { position: absolute; left: 0; right: 0; border-top: 1px solid var(--line); }
-  .st-grid span { position: absolute; right: calc(100% + 10px); top: -10px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .st-bars { position: absolute; inset: 0; display: flex; }
-  .st-col { flex: 1; display: flex; align-items: end; justify-content: center; padding: 0 1px; }
-  .st-col i { display: block; width: 100%; max-width: 24px; background: var(--blue); border-radius: 4px 4px 0 0; }
-  .st-col:hover i { background: #0f4fc0; }
-  .st-tip { position: absolute; top: -14px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 7px 11px; border-radius: 2px; font-size: 13px; line-height: 1.4; white-space: nowrap; pointer-events: none; }
-  .st-tip span { display: block; color: #d0d0cc; }
-  .st-axis { display: flex; justify-content: space-between; margin: 8px 0 0 34px; font-size: 13px; color: var(--muted); }
-  .analytics details { margin-top: 16px; font-size: 14px; }
-  .analytics summary { cursor: pointer; width: max-content; color: var(--ink-2); }
-  .analytics details table { max-width: 420px; margin-top: 10px; }
+  .st-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 26px 28px; margin-top: 20px; min-width: 0; }
+  [role='tabpanel'] > .st-card:first-child { margin-top: 0; }
+  .st-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+  .st-card h2 { font-size: 23px; line-height: 1.3; }
+  .st-card-head > span { color: var(--muted); font-size: 15px; white-space: nowrap; }
+  .st-card > .st-hint:last-child { margin-top: 18px; }
+  .st-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+
+  .st-chart { position: relative; height: 260px; }
+  .st-chart svg { display: block; touch-action: pan-y; }
+  .st-chart text { font: 13px var(--sans); fill: var(--muted); }
+  .st-chart .grid { stroke: #e6e5e0; }
+  .st-chart .area { fill: var(--tint); opacity: .65; }
+  .st-chart .line { fill: none; stroke: var(--c); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  .st-chart .point { fill: var(--c); }
+  .st-chart .cross { stroke: var(--faint); stroke-dasharray: 3 4; }
+  .st-chart .dot { fill: var(--c); stroke: #fff; stroke-width: 2; }
+  .st-tip { position: absolute; top: -8px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 10px; font-size: 13px; line-height: 1.45; white-space: nowrap; pointer-events: none; }
+  .st-tip b { display: block; font-size: 14px; }
+  .st-tip span { color: #d0d0cc; }
+  .analytics details { margin-top: 14px; font-size: 14px; }
+  .analytics summary { cursor: pointer; width: max-content; font-weight: 600; }
+  .analytics details table { max-width: 420px; margin-top: 12px; }
 
   .analytics table { width: 100%; border-collapse: collapse; }
   .analytics th { text-align: left; font-weight: 400; font-size: 14px; color: var(--muted); padding: 0 0 8px; vertical-align: bottom; }
-  .analytics td { border-top: 1px solid var(--line); padding: 11px 0; vertical-align: top; overflow-wrap: anywhere; }
+  .analytics td { border-top: 1px solid #eceae4; padding: 12px 0; vertical-align: top; overflow-wrap: anywhere; }
   .analytics .num { text-align: right; padding-left: 18px; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .analytics td a:hover { text-decoration: underline; }
-  .st-meter { height: 4px; margin-top: 7px; background: #e6e9f0; border-radius: 2px; }
-  .st-meter i { display: block; height: 100%; background: var(--blue); border-radius: 2px; }
+  .analytics td a { font-weight: 600; }
+  .analytics td a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .st-meter { height: 6px; margin-top: 8px; background: #f1efe8; border-radius: 3px; }
+  .st-meter i { display: block; height: 100%; background: var(--c); border-radius: 3px; }
   .analytics .st-empty { color: var(--muted); padding: 14px 0; }
 
   .st-visits { list-style: none; margin: 0; padding: 0; }
-  .st-visit { display: grid; grid-template-columns: 230px 1fr auto; gap: 24px; padding: 15px 0; border-top: 1px solid var(--line); }
+  .st-visit { display: grid; grid-template-columns: 220px 1fr auto; gap: 24px; padding: 18px 0; border-top: 1px solid #eceae4; }
+  .st-visit:first-child { border-top: 0; padding-top: 4px; }
   .st-visit b { display: block; font-weight: 600; font-size: 15px; }
   .st-visit > div > span { font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
-  .st-path { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 15px; }
-  .st-path li + li::before { content: '→'; color: var(--faint); margin: 0 10px; }
-  .st-path span { color: var(--muted); margin-left: 6px; font-size: 14px; }
-  .st-cv { font-weight: 600; }
-  .st-total { font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .st-more { background: none; border: 1px solid var(--line); border-radius: 2px; padding: 9px 16px; font-size: 15px; cursor: pointer; }
-  .st-more:hover { background: var(--bg-soft); }
-  .st-visits + .st-more { margin-top: 18px; }
-  .st-account { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .st-path { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-content: start; gap: 8px; font-size: 14px; }
+  .st-path li { background: var(--bg-soft); border-radius: 999px; padding: 4px 13px; }
+  .st-path li.st-cv { background: #cdeccf; color: #1d5d25; font-weight: 600; }
+  .st-path span { color: var(--muted); margin-left: 7px; }
+  .st-total { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .st-more { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 10px 20px; margin-top: 14px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .st-more:hover { border-color: var(--faint); }
+  .st-own { display: flex; align-items: center; gap: 10px; width: max-content; max-width: 100%; margin-top: 28px; font-size: 15px; color: var(--ink-2); cursor: pointer; }
+  .st-own input { width: 17px; height: 17px; accent-color: var(--ink); }
 
   @media (max-width: 1024px) {
     .st-tiles { grid-template-columns: 1fr 1fr; }
-    .st-tile:nth-child(odd) { border-left: 0; padding-left: 0; }
-    .st-tile:nth-child(n + 3) { border-top: 1px solid var(--line); }
     .st-cols { grid-template-columns: 1fr; }
   }
   @media (max-width: 760px) {
-    .analytics { padding-top: 40px; }
-    .analytics .inner { width: calc(100% - 32px); }
-    .st-tile { padding: 16px 12px; }
-    .st-value { font-size: 30px; }
-    .st-range span { padding: 9px 12px; }
+    .st-inner { width: calc(100% - 32px); }
+    .st-bar .st-inner { min-height: 64px; }
+    .st-brand { font-size: 20px; }
+    .st-brand a { display: none; }
+    .st-controls { gap: 14px; }
+    .st-main { padding-top: 14px; }
+    .st-tabs { margin-bottom: 18px; gap: 0; }
+    .st-tabs button { padding: 12px 14px; }
+    .st-tiles button { padding: 16px 16px 14px; }
+    .st-value { font-size: 32px; }
+    .st-card { padding: 20px 18px; border-radius: 16px; }
+    .st-card h2 { font-size: 20px; }
+    .st-signin { padding: 40px 24px; }
     .st-wide { display: none; }
-    .st-visit { grid-template-columns: 1fr auto; gap: 8px 16px; }
+    .st-visit { grid-template-columns: 1fr auto; gap: 10px 16px; }
     .st-path { grid-column: 1 / -1; grid-row: 2; }
   }
 </style>

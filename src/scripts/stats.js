@@ -41,15 +41,35 @@ export function bySource(visits) {
   return [...map].map(([source, count]) => ({ source, count })).sort((a, b) => b.count - a.count);
 }
 
-export const daysAgo = (n, now = new Date()) => new Date(now.getFullYear(), now.getMonth(), now.getDate() - n);
+const day = (now, back, hour = 0) => new Date(now.getFullYear(), now.getMonth(), now.getDate() - back, hour);
 
-// Verdeelt de laatste `days` dagen in blokken van `step` dagen; het laatste eindigt vandaag.
-export function buckets(visits, days, step, now = new Date()) {
+// Gekozen periode plus een even lange periode ervoor. Loopt de periode nog, dan
+// stopt de vorige op hetzelfde tijdstip, zodat je eerlijk vergelijkt.
+export function period(key, now = new Date()) {
+  if (key === 'yesterday') return { from: day(now, 1), to: day(now, 0), prevFrom: day(now, 2), prevTo: day(now, 1) };
+  const days = key === 'today' ? 1 : Number(key);
+  const prevTo = new Date(now);
+  prevTo.setDate(prevTo.getDate() - days);
+  return { from: day(now, days - 1), to: now, prevFrom: day(now, days * 2 - 1), prevTo };
+}
+
+export const within = (visits, from, to) => visits.filter((v) => v.start >= from && v.start < to);
+
+// Blokken voor de grafiek: per uur, of per `step` dagen. `last` is het einde van de as.
+export function buckets(visits, key, now = new Date()) {
   const out = [];
-  for (let back = days; back > 0; back -= step) {
-    const from = daysAgo(back - 1, now);
-    const to = daysAgo(back - 1 - step, now);
-    out.push({ from, to, count: visits.filter((v) => v.start >= from && v.start < to).length });
+  const add = (from, to) => out.push({ from, to, future: from > now, ...summary(within(visits, from, to)) });
+  if (key === 'today' || key === 'yesterday') {
+    const back = key === 'today' ? 0 : 1;
+    for (let h = 0; h < 24; h++) add(day(now, back, h), day(now, back, h + 1));
+  } else {
+    const step = { 90: 7, 364: 28 }[key] ?? 1;
+    // 90 dagen is geen heel aantal weken; het oudste blok is dan korter.
+    for (let back = Number(key); back > 0;) {
+      const size = back % step || step;
+      add(day(now, back - 1), day(now, back - 1 - size));
+      back -= size;
+    }
   }
   return out;
 }
@@ -68,8 +88,8 @@ export function sampleViews(pages) {
   const pick = (a) => a[Math.floor(r() ** 1.6 * a.length)];
   const projects = pages.filter((p) => p.startsWith('/projects/'));
   const views = [];
-  for (let i = 0; i < 420; i++) {
-    let t = Date.now() - 36e5 - r() ** 1.3 * 200 * 864e5;
+  for (let i = 0; i < 900; i++) {
+    let t = Date.now() - 36e5 - r() ** 1.4 * 200 * 864e5;
     const source = pick(['linkedin.com', '', 'google.com', 'studio-application', 'instagram.com']);
     const device = pick(['desktop', 'mobile', 'desktop', 'tablet']);
     const steps = ['/'];
