@@ -694,8 +694,10 @@ button { font: inherit; color: inherit; }
 /* Posters naast elkaar in een projecttekst */
 .posters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: start; margin: 40px 0; }
 .posters--pair { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
+.posters--docs { grid-template-columns: repeat(3, 1fr); }
 .prose .posters img { margin: 0; }
-@media (max-width: 760px) { .posters { grid-template-columns: 1fr 1fr; gap: 12px; } }
+.prose .posters--docs img { border: 1px solid var(--line); }
+@media (max-width: 760px) { .posters { grid-template-columns: 1fr 1fr; gap: 12px; } .posters--docs { grid-template-columns: 1fr; } }
 
 /* Projecten met wachtwoord */
 .lock-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 8px 16px; background: var(--bg); color: var(--ink); font-size: 15px; white-space: nowrap; }
