@@ -46,7 +46,7 @@ html{background:#050a16}
 .upbtn:active{transform:scale(.96)}
 @keyframes upp{to{filter:drop-shadow(0 4px 10px #0009) drop-shadow(0 0 14px #4ee07a99)}}
 @keyframes upar{50%{translate:0 -4px}}
-.uppt{position:fixed;left:0;top:0;width:26px;height:26px;pointer-events:none;z-index:60;background:url(BASE/ui/icon-boost.webp) center/contain no-repeat}
+.uppt{position:fixed;left:0;top:0;width:26px;height:26px;pointer-events:none;z-index:60;background:url(BASE/ui/icon-boost-bubble.webp) center/contain no-repeat}
 .uppt.st{width:12px;height:12px;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
 .upring{position:fixed;left:0;top:0;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:4px solid #8dffb0;pointer-events:none;z-index:59;box-shadow:0 0 20px #4ee07a}
 #up h3{margin:26px 0 10px;text-align:center;font:400 22px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.06em;color:#9fd8ea}
@@ -186,7 +186,7 @@ const LV=[['','Level 1 · Base','The art stays inside the frame.'],
 let upLv=0;const UPC=CARDS.find(c=>c.id==='eel')||CARDS[0];
 function drawUp(){
  $('#up').innerHTML=`<div class="upx"><div class="card" id="upc">${cardH(UPC,false)}</div><div class="lvdots" id="lvd">${LV.map(()=>'<i></i>').join('')}</div>
-  <div class="upinfo"><b id="upl"></b><span id="upd"></span></div><button class="upbtn" id="upb" type="button"><img src="${BASE}/ui/icon-boost.webp" alt=""><span id="upt">Upgrade</span></button></div>
+  <div class="upinfo"><b id="upl"></b><span id="upd"></span></div><button class="upbtn" id="upb" type="button"><span id="upt">Upgrade</span></button></div>
   <h3>All six levels</h3><div class="lvg">${LV.map((l,i)=>`<button class="lvw" type="button" data-lv="${i}"><div class="card ${l[0]}">${cardH(UPC,true)}</div><small>${l[1].replace('Level ','').replace(' · ','. ')}</small></button>`).join('')}</div>`;
  setLv(0,false);
  $('#upb').addEventListener('click',()=>{if(upLv>=LV.length-1){setLv(0,false);return}setLv(upLv+1,true)});
@@ -215,7 +215,7 @@ const KIT=[
  ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger','ui-btn-upgrade','ui-btn-upgrade-off'],200],
  ['Small buttons and marks','Add to deck, remove from deck, in your deck, upgrade and close.',['ui-qa-add','ui-qa-remove','ui-check','ui-upgrade','ui-close'],64],
  ['Energy, power and results','The badges on every card, the High Tide medallion, the pearl you win per match and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-hightide','icon-pearl','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
- ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-boost','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
+ ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-boost-bubble','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
  ['Card families','One badge per family, each in its own color so they never blend together. They label the effects in the card filter.',['th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
  ['Rank shields','One shield per rank, from Recruit to Legend. Each one gets richer: gems, wings, a crown.',['rank-recruit','rank-bronze','rank-silver','rank-gold','rank-platinum','rank-diamond','rank-master','rank-legend'],80],
  ['Mission icons','One picture per kind of mission, so you can tell them apart without reading.',['ms-play','ms-win','ms-card','ms-big','ms-cheap','ms-loc','ms-sweep','ms-power','ms-net','ms-one','ms-four','ms-close','ms-low','ms-skull','ms-arrow','ms-gift'],64],
