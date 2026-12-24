@@ -9,6 +9,7 @@ groups: [Co-op]
 order: 8.5
 role: Volunteer designer
 duration: Jun 2025 – present
+tools: Photoshop, ChatGPT, Canva
 tags: [Volunteering, Graphic Design, Branding]
 ribbons: [Volunteering, Graphic Design]
 ribbonColor: green
@@ -20,7 +21,7 @@ ribbonColor: green
 
 ## Match posters
 
-I design the posters for the first team's games, which the club shares on Instagram. Every poster follows the same recipe, so people recognise an SJZ game straight away, while the players, the opponent and the sponsors change each time.
+I design the posters for the first team's games, which the club shares on Instagram. I made a template in Photoshop that I update for every game, so people recognise an SJZ game straight away, while the players, the opponent and the sponsors change each time.
 
 <div class="posters">
 <img src="/images/projects/sjz-poster-dwo.jpg" alt="Match poster: SJZ against DWO, 12 December 2026" loading="lazy">
@@ -29,16 +30,17 @@ I design the posters for the first team's games, which the club shares on Instag
 <img src="/images/projects/sjz-poster-zest.jpg" alt="Match poster: SJZ against Zestienhoven, 10 October 2026, with the youth team of the week" loading="lazy">
 </div>
 
+- **Everything on it is real:** photos of players from our club and the opponent, and the actual club and sponsor logos.
 - **The SJZ player comes first,** larger and in front of the opponent.
 - **The practical details sit in one row:** date, time and place.
 - **Sponsors have their own strip** at the bottom, so their logos stay readable.
 - **There is room for extras,** such as the youth team of the week or a bouncy castle.
 
-Each game gets a tall version and a shorter one for the Instagram feed.
+The template has two formats, one for Instagram stories and one for posts. I use Photoshop and ChatGPT to make the posters.
 
 <div class="posters posters--pair">
-<img src="/images/projects/sjz-poster-dwo.jpg" alt="The tall version of the SJZ against DWO poster" loading="lazy">
-<img src="/images/projects/sjz-poster-dwo-feed.jpg" alt="The shorter Instagram feed version of the same poster" loading="lazy">
+<img src="/images/projects/sjz-poster-dwo.jpg" alt="The story format of the SJZ against DWO poster" loading="lazy">
+<img src="/images/projects/sjz-poster-dwo-feed.jpg" alt="The post format of the same poster" loading="lazy">
 </div>
 
 I also made posters for the activities around the club's 80th anniversary.
