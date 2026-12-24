@@ -7,7 +7,7 @@ cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
 groups: [Co-op]
 order: 9
-role: Branding, Graphic Design
+role: Branding, Graphic Design, Social Media
 duration: Ongoing
 tools: Photoshop, Claude, Netlify
 tags: [Branding, Graphic Design, Website]
@@ -77,6 +77,8 @@ She also made an interactive house presentation for the studio's clients: see [C
 - **Graphic design:** logos for the studio's projects, and brochures.
 - **Renders:** post-production in Photoshop.
 - **Website:** I designed earlier versions. For the current one I give feedback, and I helped my friend get comfortable with Claude and Netlify so she could build it herself.
+- **Social media:** I made videos and managed the social media team.
+- **Recruiting:** I helped with job applications.
 - **Measurements:** I also help with measuring.
 
 ## Key choices
