@@ -1,17 +1,17 @@
 ---
 title: Fedara Arquitectos Website
 shortTitle: Fedara Website
-summary: The website of a friend's architecture studio. I designed the branding and helped her get comfortable with Claude and Netlify, so she could build the site herself.
-cardSummary: The portfolio website of a friend's architecture studio. I designed the branding and helped her get comfortable with Claude and Netlify, so she could build the site herself.
+summary: Branding and graphic design for a friend's architecture studio. I designed the logo, the brand and earlier versions of the website, and gave feedback on the current one.
+cardSummary: Branding and graphic design for a friend's architecture studio, from the logo and brochures to earlier versions of the website.
 cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
 groups: [Co-op]
 order: 9
-role: Branding, coaching in Claude and Netlify
+role: Branding, Graphic Design
 duration: Ongoing
-tools: Claude, Netlify
-tags: [Branding, Website, Coaching]
-ribbons: [Branding, Coaching]
+tools: Photoshop, Claude, Netlify
+tags: [Branding, Graphic Design, Website]
+ribbons: [Branding, Graphic Design]
 ribbonColor: pink
 ---
 
@@ -19,7 +19,7 @@ ribbonColor: pink
 
 **Fedara Arquitectos is a studio for architecture, interior design and construction, focused on Mexico: about 90% of its projects are there. It also works in the rest of the Americas, Europe and Australia.**
 
-It is the studio of a friend. I designed the branding and helped her get comfortable with tools like Claude and Netlify. She did most of the work on the website herself: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
+It is the studio of a friend. I designed the branding and earlier versions of the website, and I help with graphic design. She built most of the current website herself, after I helped her get comfortable with Claude and Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
 
 ![The Fedara Arquitectos homepage](/images/projects/fedara-home.jpg)
 
@@ -73,7 +73,11 @@ She also made an interactive house presentation for the studio's clients: see [C
 
 ## What I did
 
-I designed the Fedara Arquitectos branding and helped my friend get comfortable with Claude and Netlify, so she could build the website and put it online.
+- **Branding:** the logo and the look of the brand.
+- **Graphic design:** logos for the studio's projects, and brochures.
+- **Renders:** post-production in Photoshop.
+- **Website:** I designed earlier versions. For the current one I give feedback, and I helped my friend get comfortable with Claude and Netlify so she could build it herself.
+- **Measurements:** I also help with measuring.
 
 ## Key choices
 
