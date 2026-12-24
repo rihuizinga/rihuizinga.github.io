@@ -48,7 +48,7 @@ On a computer, move your mouse over a card or drag it. On a phone, spin around o
 
 <iframe src="/demos/gyro-cards/" title="Gyro cards demo" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:640px;border:0;border-radius:16px;background:#0b1d36;display:block;margin:24px 0"></iframe>
 
-You can also [open the cards full screen](/demos/gyro-cards/), which works best on a phone.
+<div class="proto-links full-link"><a class="btn" href="/demos/gyro-cards/" target="_blank" rel="noopener">Open the cards full screen <span>↗</span></a></div>
 
 - **Three layers per card.** The background sits at the back and is a bit bigger than the card, so it can slide the other way when you tilt. The character sits in front of it, and the name and numbers float on top.
 - **Every movement on its own axis.** Spinning around, like a pirouette, turns the cards left and right. Tilting the phone up or down tilts them up and down. Rolling it sideways does nothing. Both are measured against the phone itself, from how you held it when you tapped Allow, not against gravity. So it works the same sitting, standing or lying on your side in bed.
@@ -62,7 +62,7 @@ Every one of the 105 cards, and the 128 custom UI assets the game uses: card pac
 
 <iframe src="/demos/all-cards/" title="All Wild Tide cards and the UI kit" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:720px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
 
-You can also [open the overview full screen](/demos/all-cards/).
+<div class="proto-links full-link"><a class="btn" href="/demos/all-cards/" target="_blank" rel="noopener">Open the overview full screen <span>↗</span></a></div>
 
 ## Upgrading a card
 

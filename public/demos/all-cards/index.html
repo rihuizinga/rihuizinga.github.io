@@ -90,15 +90,20 @@ main{padding:18px 14px 40px}
 .bd{position:absolute;top:-6%;width:32%;aspect-ratio:1;display:grid;place-items:center;transform:translateZ(36cqw);font:400 22cqw/1 'Bebas Neue',Impact,'Arial Narrow',sans-serif;color:#fff;-webkit-text-stroke:1.4cqw #02060f;paint-order:stroke fill;padding-top:4%}
 .bd.c{left:-7%;background:url(BASE/ui/ui-energy.webp) center/contain no-repeat}.bd.p{right:-7%;background:url(BASE/ui/ui-power.webp) center/contain no-repeat}
 .shine{position:absolute;inset:0;border-radius:6%;pointer-events:none;transform:translateZ(1px);mix-blend-mode:screen;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 30%,#ffffff40 calc(48% + var(--px)*20%),transparent 66%)}
-/* UI kit */
+/* UI kit: one grid, equal tiles. Every picture is scaled by its visible artwork (Z), so all icons look the same size */
 .sec{margin:6px 0 30px}
 .sec h2{font:400 26px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;margin:0 0 4px;color:#fff}
 .sec p{margin:0 0 14px;color:#9fd8ea;font-size:13px}
-.kit{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
-.it{display:flex;flex-direction:column;align-items:center;gap:6px;background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px}
-.it img{display:block;max-width:100%;height:auto}
-.it small{font:600 10px/1.2 ui-monospace,Menlo,monospace;color:#7fb8cc}
-.pk{perspective:700px;width:min(26vw,130px)}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kit.w{grid-template-columns:repeat(2,minmax(0,1fr))}.kit.one{grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.kit{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}.kit.w{grid-template-columns:repeat(3,minmax(0,1fr))}.kit.one{max-width:420px}}
+.it{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px 8px 10px}
+.st{display:block;width:100%;max-width:84px;aspect-ratio:1;position:relative}
+.kit.w .st{max-width:220px;aspect-ratio:3.2}.kit.one .st{max-width:320px;aspect-ratio:2.3}
+.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scale(var(--g,1)) translate(var(--x,0),var(--y,0))}
+.it small{font:600 12px/1.2 system-ui,sans-serif;color:#9fd8ea;text-align:center}
+.it.bd1{grid-column:1/-1;max-width:220px;padding:12px}.it.bd1 img{width:100%;height:auto;border-radius:10px;display:block}
+.pk{perspective:700px;width:100%;max-width:130px}
 .pk .tilt{aspect-ratio:308/431}
 .pk img{width:100%;height:100%;filter:drop-shadow(0 10px 14px #000a)}
 .pk .tilt::after{content:'';position:absolute;inset:0;border-radius:6%;mix-blend-mode:screen;pointer-events:none;background:linear-gradient(calc(115deg + var(--px)*40deg),transparent 35%,#ffffff35 calc(50% + var(--px)*20%),transparent 65%)}
@@ -223,10 +228,13 @@ const KIT=[
  ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-hex','ui-avatar-hex-gold'],90],
  ['Effects','Small bursts that play when a card does its thing.',['fx-hightide','fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
  ['Board','The background behind every match.',['board-bg'],180]];
+const Z={"logo-wildtide":[1.003,-0.0,-0.1],"name-tide":[0.94,-0.0,-0.0],"name-deep":[0.94,-0.0,-0.0],"name-legend":[0.92,0.1,-0.0],"name-mystery":[0.92,-0.0,-0.0],"name-boost":[0.942,-0.1,-0.0],"name-theme":[0.942,0.1,-0.0],"name-mega":[0.936,-0.0,-0.3],"ui-btn-primary":[1.062,0.1,-0.0],"ui-btn-secondary":[1.06,-0.0,-0.0],"ui-btn-endturn":[1.112,0.4,-0.0],"ui-btn-danger":[1.06,-0.0,-0.3],"ui-btn-upgrade":[1.064,-0.0,-0.0],"ui-btn-upgrade-off":[1.064,-0.0,-0.0],"ui-qa-add":[0.85,-0.0,-0.0],"ui-qa-remove":[0.85,-0.0,-0.0],"ui-check":[0.847,0.3,-0.0],"ui-upgrade":[0.869,-0.0,-0.0],"ui-close":[0.847,0.3,-0.0],"ui-energy":[0.961,0.3,0.6],"ui-power":[0.98,-0.0,-0.0],"ui-energy-big":[0.867,1.0,1.6],"ui-hightide":[0.849,-0.0,-0.0],"icon-pearl":[0.866,0.3,-0.0],"ui-loc-win":[0.879,-0.0,-0.0],"ui-loc-tie":[0.93,0.3,-0.0],"ui-loc-lose":[0.921,-0.0,-0.0],"nav-home":[1.036,-0.0,-0.0],"nav-cards":[1.024,-0.0,-0.0],"nav-shop":[1.063,0.4,-0.0],"nav-rewards":[1.046,0.4,0.4],"nav-friends":[1.101,-0.0,-0.0],"icon-coin":[0.949,-0.0,0.4],"icon-boost-bubble":[0.805,-0.3,-0.3],"icon-swap":[0.85,-0.0,0.4],"icon-avatar":[0.801,-0.0,-0.4],"icon-filter":[0.85,-0.0,0.4],"icon-sort":[0.85,-0.0,0.4],"icon-lock":[1.056,0.8,2.0],"icon-cardback":[0.984,-0.0,0.7],"icon-settings":[0.847,-0.0,0.3],"icon-sound-on":[0.885,-0.0,0.3],"icon-sound-off":[0.863,-0.0,-0.0],"icon-vibrate-on":[0.903,-0.0,-0.0],"icon-vibrate-off":[0.896,-0.0,-0.0],"th-sun":[0.76,-0.0,-0.0],"th-blood":[0.76,-0.0,-0.0],"th-bolt":[0.76,-0.0,-0.0],"th-wind":[0.76,-0.0,-0.0],"th-frost":[0.76,-0.0,-0.0],"th-wild":[0.76,-0.0,-0.0],"th-magic":[0.76,-0.0,-0.0],"th-blade":[0.76,-0.0,-0.0],"th-sight":[0.76,-0.0,-0.0],"rank-recruit":[0.889,0.2,-0.0],"rank-bronze":[0.898,0.2,-0.0],"rank-silver":[0.905,-0.0,-0.0],"rank-gold":[0.917,0.2,-0.0],"rank-platinum":[0.928,0.2,-0.0],"rank-diamond":[0.896,-0.0,-0.0],"rank-master":[0.977,-0.0,-0.0],"rank-legend":[0.991,-0.0,0.2],"ms-play":[0.896,-0.0,-0.0],"ms-win":[0.85,-0.0,-0.0],"ms-card":[0.975,-0.0,-0.0],"ms-big":[0.945,0.3,-0.0],"ms-cheap":[0.98,0.3,-0.0],"ms-loc":[0.889,-0.0,-0.0],"ms-sweep":[0.844,-0.0,-0.0],"ms-power":[0.906,0.3,-0.0],"ms-net":[0.937,-0.0,0.3],"ms-one":[0.889,-0.0,-0.0],"ms-four":[0.882,-0.0,-0.0],"ms-close":[0.971,-0.0,0.3],"ms-low":[0.899,0.3,-0.0],"ms-skull":[0.85,-0.0,-0.0],"ms-arrow":[0.91,-0.0,-0.0],"ms-gift":[0.85,-0.0,-0.0],"ab-play":[0.889,-0.0,-0.0],"ab-always":[1.018,-0.0,-0.3],"ab-end":[0.984,-0.0,-0.0],"ab-destroy":[0.879,-0.0,0.3],"ab-move":[1.029,-0.0,0.3],"ab-energy":[0.847,0.3,-0.0],"ab-hand":[0.914,0.3,-0.0],"ab-boost":[0.882,-0.0,-0.0],"ab-weaken":[0.863,-0.0,-0.0],"ui-avatar-hex":[0.838,0.2,-0.0],"ui-avatar-hex-gold":[0.841,0.3,-0.2],"fx-hightide":[1.003,-0.0,0.1],"fx-splash":[1.016,-0.8,-2.6],"fx-bubble":[1.031,0.5,-1.3],"fx-ink":[0.948,-0.3,-0.3],"fx-tear":[0.871,-0.0,0.2],"fx-fire":[0.924,0.3,-2.3],"fx-ice":[1.094,-1.3,-2.3],"fx-snow":[0.857,-0.2,-0.2],"fx-lightning":[1.007,-1.3,-3.1],"fx-wind":[0.912,-0.0,-0.0],"fx-leaf":[0.993,-2.9,-2.6],"fx-spore":[0.871,-0.0,0.2],"fx-feather":[0.873,-0.0,-0.0],"fx-rock":[1.025,-0.0,-2.3],"fx-smoke":[1.073,-1.3,0.8],"fx-spark":[1.106,-0.3,-0.3],"fx-sun":[0.867,-0.0,0.2],"fx-ring":[1.061,-0.0,-0.3],"fx-slash":[1.097,1.8,1.3],"fx-blood":[0.873,-0.0,-0.0],"fx-eye":[0.891,-0.0,0.2],"fx-swap":[0.851,-0.0,0.6],"fx-card":[1.007,-0.2,0.2]};
+const KN={'ui-qa-add':'Add','ui-qa-remove':'Remove','ui-check':'In deck','ui-btn-endturn':'End turn','ui-btn-upgrade-off':'Upgrade, off','ui-hightide':'High Tide','fx-hightide':'High Tide','ui-avatar-hex':'Standard','ui-avatar-hex-gold':'Gold rank','ui-energy-big':'My energy','icon-cardback':'Card back','icon-boost-bubble':'Boost','icon-avatar':'Avatar','logo-wildtide':'Wild Tide','board-bg':'Board','ms-loc':'Place','ms-net':'Online','fx-tear':'Destroy'};
+const kn=id=>KN[id]||(t=>t[0].toUpperCase()+t.slice(1))(id.replace(/^(ui-btn|ui-loc|ui|icon|nav|pack|name|th|rank|ms|ab|fx)-/,'').replace(/-/g,' '));
 function drawKit(){
- $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit">${ids.map(id=>sz==='pack'
-  ?`<div class="it"><div class="pk"><div class="tilt"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy"></div></div><small>${id}</small></div>`
-  :`<div class="it"><img src="${BASE}/ui/${id}.webp" alt="${id}" loading="lazy" style="width:${sz}px"><small>${id}</small></div>`).join('')}</div></div>`).join('');
+ $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit ${/^logo/.test(ids[0])?'one':/^(name-|ui-btn)/.test(ids[0])?'w':''}">${ids.map(id=>{const src=`src="${BASE}/ui/${id}.webp" alt="" loading="lazy"`,z=Z[id];
+  return id==='board-bg'?`<div class="it bd1"><img ${src}></div>`:sz==='pack'?`<div class="it"><div class="pk"><div class="tilt"><img ${src}></div></div><small>${kn(id)}</small></div>`
+  :`<div class="it"><span class="st"><img ${src} style="--g:${z[0]};--x:${z[1]}%;--y:${z[2]}%"></span><small>${kn(id)}</small></div>`}).join('')}</div></div>`).join('');
 }
 // tap a card: see it big, with what it does
 const zoom=$('#zoom'),zc=$('#zc');
