@@ -64,6 +64,12 @@ Every one of the 105 cards, and the 126 custom UI assets the game uses: card pac
 
 You can also [open the overview full screen](/demos/all-cards/).
 
+## Upgrading a card
+
+Every card can be upgraded five times with boosts and coins, and each upgrade adds one visible effect: frame break, 3D depth, animation, shine and finally gold. Tap Upgrade to step one card through all six levels, with the same upgrade animation as in the game. All cards in the overview above show the final level.
+
+<iframe src="/demos/all-cards/?tab=up" title="Upgrading a Wild Tide card" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:760px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
+
 ## How I built it
 
 I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
