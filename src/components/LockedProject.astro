@@ -1,0 +1,70 @@
+---
+import { site } from '../data/site';
+const { id } = Astro.props;
+---
+<form class="unlock" data-unlock={id}>
+  <h2>This project is locked</h2>
+  <p>The feature is still in development, so you need a password to read this case study. No password yet? <a href={site.whatsapp}>Ask me on WhatsApp</a> or <a href={site.linkedin}>LinkedIn</a>.</p>
+  <label for="unlock-password">Password</label>
+  <div class="row">
+    <input id="unlock-password" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required aria-describedby="unlock-status" />
+    <button type="submit">Unlock</button>
+  </div>
+  <p class="unlock-status" id="unlock-status" role="status"></p>
+</form>
+<article class="prose" data-unlocked hidden></article>
+<script>
+  // Ontsleutelt het project in de browser. Zonder het juiste wachtwoord is het bestand onleesbaar.
+  const form = document.querySelector<HTMLFormElement>('[data-unlock]')!;
+  const article = document.querySelector<HTMLElement>('[data-unlocked]')!;
+  const input = form.querySelector('input')!;
+  const button = form.querySelector('button')!;
+  const status = form.querySelector('.unlock-status')!;
+  const id = form.dataset.unlock!;
+  const storageKey = `unlock:${id}`;
+  const bytes = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+
+  class WrongPassword extends Error {}
+
+  async function decrypt(password: string) {
+    const res = await fetch(`/locked/${id}.json`);
+    if (!res.ok) throw new Error('Download failed');
+    const box = await res.json();
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(box.salt), iterations: box.iterations }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    let plain;
+    try { plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(box.iv) }, key, bytes(box.data)); }
+    catch { throw new WrongPassword(); }
+    return JSON.parse(new TextDecoder().decode(plain)) as { html: string; cover?: string; files: Record<string, string> };
+  }
+
+  async function unlock(password: string) {
+    button.disabled = true;
+    status.textContent = '';
+    try {
+      const { html, cover, files } = await decrypt(password);
+      article.innerHTML = html.replace(/\/images\/[\w./-]+/g, (url) => files[url] ?? url);
+      article.querySelectorAll('h2, :scope > p, :scope > ul, :scope > ol').forEach((el) => el.setAttribute('data-reveal', 'up'));
+      const hero = document.querySelector<HTMLImageElement>('.case-hero img');
+      if (hero && cover && files[cover]) hero.src = files[cover];
+      form.remove();
+      article.hidden = false;
+      try { sessionStorage.setItem(storageKey, password); } catch {}
+      document.dispatchEvent(new CustomEvent('project-unlocked'));
+    } catch (err) {
+      try { sessionStorage.removeItem(storageKey); } catch {}
+      status.textContent = err instanceof WrongPassword
+        ? 'That password isn’t right. Check it and try again.'
+        : 'The project couldn’t be loaded. Check your connection and try again.';
+      button.disabled = false;
+      input.select();
+    }
+  }
+
+  form.addEventListener('submit', (e) => { e.preventDefault(); unlock(input.value.trim()); });
+
+  // Binnen hetzelfde tabblad hoef je het wachtwoord maar één keer in te vullen.
+  let saved: string | null = null;
+  try { saved = sessionStorage.getItem(storageKey); } catch {}
+  if (saved) unlock(saved);
+</script>

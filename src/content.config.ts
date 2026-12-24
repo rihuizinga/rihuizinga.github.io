@@ -15,6 +15,8 @@ const projects = defineCollection({
     // Waar het project op de Projects-pagina staat: FHC of OSM (Main Quest), Solo of Co-op (Side Quests).
     groups: z.array(z.string()).default([]),
     order: z.number().default(99),
+    // true = alleen te lezen met wachtwoord; de inhoud staat versleuteld in public/locked/<bestandsnaam>.json.
+    locked: z.boolean().default(false),
     featured: z.boolean().default(true),
     role: z.string(),
     duration: z.string(),

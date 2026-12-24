@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "lock": "node scripts/lock.mjs lock",
+    "unlock": "node scripts/lock.mjs unlock"
   },
   "dependencies": {
     "@fontsource/merriweather": "^5.3.1",

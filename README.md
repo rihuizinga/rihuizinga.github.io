@@ -14,6 +14,16 @@ Een nagebouwde versie van de Framer-site. Hij is gemaakt met [Astro](https://ast
 
 Met `order` bepaal je de volgorde op de homepage. Lager staat hoger.
 
+## Een project met wachtwoord aanpassen
+
+Unreleased feature is alleen te lezen met een wachtwoord. De tekst en afbeeldingen staan versleuteld in `public/locked/`. De leesbare versie staat in `private/`; die map komt nooit in de repo, want die is openbaar.
+
+1. Heb je de map `private/` niet? Zet het wachtwoord in `private/password.txt` en draai `npm run unlock -- new-fhc-feature`.
+2. Pas `private/new-fhc-feature.md` aan. Afbeeldingen staan in `private/images/`.
+3. Draai `npm run lock -- new-fhc-feature` en push. Een ander wachtwoord? Wijzig eerst `private/password.txt`.
+
+De titel en korte omschrijving in `src/content/projects/new-fhc-feature.md` zijn wel openbaar.
+
 ## Teksten en links aanpassen
 
 | Wat | Waar |

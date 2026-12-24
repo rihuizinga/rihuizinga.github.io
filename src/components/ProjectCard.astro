@@ -6,6 +6,7 @@ const d = project.data;
   <div class="imgs">
     <img src={d.cover} alt={d.title} loading="lazy" />
     {d.hoverImage && <img src={d.hoverImage} alt="" loading="lazy" />}
+    {d.locked && <span class="lock-badge">Password protected</span>}
   </div>
   <Heading>{d.shortTitle ?? d.title}</Heading>
   <p>{d.summary}</p>

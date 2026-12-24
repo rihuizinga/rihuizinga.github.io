@@ -323,6 +323,9 @@ initDevices();
 initEmbeds();
 initFedaraLogo();
 
+// Een project met wachtwoord komt pas na het ontgrendelen op de pagina.
+document.addEventListener('project-unlocked', () => { initReveal(); initDevices(); });
+
 // Fedara-logo: klik op een naam om de letter direct te tonen; "Play" start de loop opnieuw.
 function initFedaraLogo() {
   const box = document.querySelector('[data-fedara-logo]');

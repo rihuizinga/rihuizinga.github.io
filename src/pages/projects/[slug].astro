@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import LockedProject from '../../components/LockedProject.astro';
 
 export async function getStaticPaths() {
   const projects = await getCollection('projects');
@@ -35,7 +36,7 @@ const html = (project.rendered?.html ?? '').replace('<!-- impact -->', impactHtm
     <div class="case-hero"><img src={d.cover} alt={d.title} /></div>
   </section>
   <section class="frame section">
-    <article class="prose" set:html={html} />
+    {d.locked ? <LockedProject id={project.id} /> : <article class="prose" set:html={html} />}
   </section>
   {others.length > 0 && (
     <section class="frame section recent">
