@@ -126,18 +126,19 @@ $('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');i
  if(b.dataset.tab==='kit'&&!$('#kit').innerHTML)drawKit();scrollTo(0,0)});
 // the UI kit: every custom asset in the game, grouped
 const KIT=[
+ ['Logo','The game logo, with the wave crashing through the letters.',['logo-wildtide'],300],
  ['Card packs','Each pack tilts like a card. Made in ChatGPT, one prompt per pack. The themed packs take turns in the shop, one per day.',['pack-tide','pack-deep','pack-legend','pack-mystery','pack-boost','pack-mega','pack-wild','pack-sun','pack-blood','pack-bolt','pack-frost','pack-magic','pack-blade','pack-sight','pack-wind'],'pack'],
  ['Pack names','Logo-style titles that sit on the shop tiles.',['name-tide','name-deep','name-legend','name-mystery','name-boost','name-theme','name-mega'],170],
  ['Buttons','Real artwork instead of CSS buttons: this gave the game its personality.',['ui-btn-primary','ui-btn-secondary','ui-btn-endturn','ui-btn-danger'],200],
  ['Small buttons and marks','Add to deck, remove from deck, in your deck, upgrade and close.',['ui-qa-add','ui-qa-remove','ui-check','ui-upgrade','ui-close'],64],
- ['Energy, power and results','The badges on every card, the turn counter and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-turn','ui-snap','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
- ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-cube','icon-boost','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
+ ['Energy, power and results','The badges on every card, the High Tide medallion, the pearl you win per match and the win, tie and lose marks on each place.',['ui-energy','ui-power','ui-energy-big','ui-hightide','icon-pearl','ui-loc-win','ui-loc-tie','ui-loc-lose'],80],
+ ['Navigation and icons','',['nav-home','nav-cards','nav-shop','nav-rewards','nav-friends','icon-coin','icon-boost','icon-swap','icon-avatar','icon-filter','icon-sort','icon-lock','icon-cardback','icon-settings','icon-sound-on','icon-sound-off','icon-vibrate-on','icon-vibrate-off'],64],
  ['Card families','One badge per family, each in its own color so they never blend together. They label the effects in the card filter.',['th-sun','th-blood','th-bolt','th-wind','th-frost','th-wild','th-magic','th-blade','th-sight'],56],
  ['Rank shields','One shield per rank, from Recruit to Legend. Each one gets richer: gems, wings, a crown.',['rank-recruit','rank-bronze','rank-silver','rank-gold','rank-platinum','rank-diamond','rank-master','rank-legend'],80],
- ['Mission icons','One picture per kind of mission, so you can tell them apart without reading.',['ms-play','ms-win','ms-card','ms-big','ms-cheap','ms-loc','ms-sweep','ms-snap','ms-power','ms-net','ms-one','ms-four','ms-close','ms-low','ms-skull','ms-arrow','ms-gift'],64],
+ ['Mission icons','One picture per kind of mission, so you can tell them apart without reading.',['ms-play','ms-win','ms-card','ms-big','ms-cheap','ms-loc','ms-sweep','ms-power','ms-net','ms-one','ms-four','ms-close','ms-low','ms-skull','ms-arrow','ms-gift'],64],
  ['Ability icons','Shown on the cards and in the card filter: when played, always (the water loop), at game end, destroy, move, energy, draw, boost and weaken.',['ab-play','ab-always','ab-end','ab-destroy','ab-move','ab-energy','ab-hand','ab-boost','ab-weaken'],56],
  ['Avatar frames','The gold hexagon only shows from Gold rank up.',['ui-avatar-hex','ui-avatar-hex-gold'],90],
- ['Effects','Small bursts that play when a card does its thing.',['fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
+ ['Effects','Small bursts that play when a card does its thing.',['fx-hightide','fx-splash','fx-bubble','fx-ink','fx-tear','fx-fire','fx-ice','fx-snow','fx-lightning','fx-wind','fx-leaf','fx-spore','fx-feather','fx-rock','fx-smoke','fx-spark','fx-sun','fx-ring','fx-slash','fx-blood','fx-eye','fx-swap','fx-card'],64],
  ['Board','The background behind every match.',['board-bg'],180]];
 function drawKit(){
  $('#kit').innerHTML=KIT.map(([h,p,ids,sz])=>`<div class="sec"><h2>${h}</h2>${p?`<p>${p}</p>`:''}<div class="kit">${ids.map(id=>sz==='pack'
