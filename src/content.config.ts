@@ -20,7 +20,7 @@ const projects = defineCollection({
     featured: z.boolean().default(true),
     role: z.string(),
     duration: z.string().optional(),
-    tools: z.string(),
+    tools: z.string().optional(),
     team: z.string().optional(),
     tags: z.array(z.string()).default([]),
     ribbons: z.array(z.string()).default([]),

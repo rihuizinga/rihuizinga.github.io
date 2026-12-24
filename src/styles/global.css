@@ -691,6 +691,12 @@ button { font: inherit; color: inherit; }
   .group-part .cards { gap: 28px; }
 }
 
+/* Posters naast elkaar in een projecttekst */
+.posters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: start; margin: 40px 0; }
+.posters--pair { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
+.prose .posters img { margin: 0; }
+@media (max-width: 760px) { .posters { grid-template-columns: 1fr 1fr; gap: 12px; } }
+
 /* Projecten met wachtwoord */
 .lock-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 8px 16px; background: var(--bg); color: var(--ink); font-size: 15px; white-space: nowrap; }
 .unlock { max-width: 520px; margin: 0 auto; padding: 80px 24px 100px; }
