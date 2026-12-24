@@ -46,7 +46,7 @@ As an experiment, I wanted to see if I could make my own version: cards that til
 
 On a computer, move your mouse over a card or drag it. On a phone, spin around or tilt it up and down, or drag a card with your finger. The little globe shows how you are holding your phone. On an iPhone, tap the button first to allow the motion sensors.
 
-<iframe src="/demos/gyro-cards/" title="Gyro cards demo" loading="lazy" allow="accelerometer; gyroscope" style="width:100%;height:640px;border:0;border-radius:16px;background:#0b1d36;display:block;margin:24px 0"></iframe>
+<iframe src="/demos/gyro-cards/" title="Gyro cards demo" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:640px;border:0;border-radius:16px;background:#0b1d36;display:block;margin:24px 0"></iframe>
 
 You can also [open the cards full screen](/demos/gyro-cards/), which works best on a phone.
 
@@ -60,7 +60,7 @@ You can also [open the cards full screen](/demos/gyro-cards/), which works best 
 
 Every one of the 105 cards, and the 95 custom UI assets I made for the game: card packs, buttons, icons, family badges, effects and frames. The cards and packs move with your phone too. Tap a card to see it big and read what it does.
 
-<iframe src="/demos/all-cards/" title="All Wild Tide cards and the UI kit" loading="lazy" allow="accelerometer; gyroscope" style="width:100%;height:720px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
+<iframe src="/demos/all-cards/" title="All Wild Tide cards and the UI kit" loading="lazy" allow="accelerometer; gyroscope" style="width:1px;min-width:100%;height:720px;border:0;border-radius:16px;background:#050a16;display:block;margin:24px 0"></iframe>
 
 You can also [open the overview full screen](/demos/all-cards/).
 
