@@ -12,6 +12,6 @@
     "@fontsource/merriweather": "^5.3.1",
     "@fontsource/merriweather-sans": "^5.3.1",
     "astro": "^5.18.2",
-    "firebase": "^13.5.1"
+    "firebase": "^12.19.0"
   }
 }
