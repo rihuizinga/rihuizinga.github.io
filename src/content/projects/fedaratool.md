@@ -1,24 +1,23 @@
 ---
 title: Client House Presentation for Fedara
 shortTitle: Fedara Client Tool
-summary: An interactive presentation of a client's house, with 360° tours, renders, materials and plans in one place. Built with the help of Claude.
-cardSummary: "An interactive tool that shows clients their house before it is built: 360° tours, renders, materials and plans in one place."
+summary: An interactive presentation of a client's house, with 360° tours, renders, materials and plans in one place. Made by a friend with Claude, with my help to get started.
+cardSummary: "An interactive tool that shows clients their house before it is built: 360° tours, renders, materials and plans in one place. Made by a friend with Claude, with my help."
 cover: /images/projects/fedaratool-cover.jpg
 hoverImage: /images/projects/tour-renders.jpg
-groups: [Fedara]
+groups: [Co-op]
 order: 10
-role: Co-founder, helped build the tool
+role: Coaching in Claude, UX feedback
 duration: Ongoing
 tools: Claude
-team: 2 Co-founders
-tags: [Own Company, Tool]
-ribbons: [Own Company, Tool]
+tags: [Tool, Coaching]
+ribbons: [Tool, Coaching]
 ribbonColor: pink
 ---
 
 ## Project Overview
 
-**For our clients at [Fedara Arquitectos](/projects/fedara) we built an interactive presentation of their house, with the help of Claude.**
+**My friend's studio, [Fedara Arquitectos](/projects/fedara), shows clients their house in an interactive presentation. She made most of it herself with Claude, and I helped her get comfortable with the tools.**
 
 The first one was for Casa Entreclaros in Cuernavaca, Mexico. Instead of a stack of PDFs, everything about the house is in one place, and the client can explore it before anything is built.
 
@@ -38,7 +37,7 @@ The presentation is private, so it is shown here with screenshots only.
 
 ## What I did
 
-I helped build an interactive house presentation for our clients with Claude, with 360° tours, renders, materials, fittings and plans in one place.
+I helped my friend get comfortable with Claude, so she could build the presentation herself, and gave feedback on the UX.
 
 ## Key choices
 

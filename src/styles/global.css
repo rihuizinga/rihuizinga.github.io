@@ -420,7 +420,7 @@ button { font: inherit; color: inherit; }
 .p-card .imgs img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
 .p-card .imgs img + img { opacity: 0; transform: scale(1.06); }
 .p-card:hover .imgs img + img { opacity: 1; transform: scale(1); }
-.p-card h3 { font-size: 25px; margin-top: 20px; letter-spacing: -.02em; }
+.p-card :is(h3, h4) { font-size: 25px; margin-top: 20px; letter-spacing: -.02em; }
 .p-card p { color: var(--muted); font-size: 16px; margin-top: 10px; }
 
 /* ---------- Projectpagina ---------- */
@@ -663,16 +663,31 @@ button { font: inherit; color: inherit; }
   [data-reveal] , [data-reveal] .ch { opacity: 1 !important; filter: none !important; transform: none !important; }
 }
 
-/* Projects-pagina: groepen per product */
-.group-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 28px 20px 0; }
-.group-nav a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid #e3e2dc; border-radius: 999px; background: rgba(250,249,246,.92); backdrop-filter: blur(6px); color: var(--ink); text-decoration: none; font-size: 15px; transition: background .3s, color .3s; }
-.group-nav a span { font-size: 12px; color: var(--muted); }
-.group-nav a:hover { background: var(--ink); color: #fff; }
-.group-nav a:hover span { color: #ccc; }
-.project-group { scroll-margin-top: 130px; }
-.group-head { max-width: 1240px; margin: 0 auto 28px; padding: 0 20px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; border-bottom: 1px solid #e3e2dc; padding-bottom: 14px; }
-.group-head h2 { font-size: 34px; letter-spacing: -.02em; }
-.group-head p { color: var(--muted); font-size: 16px; }
+/* Projects-pagina: twee gelijke tabs, daaronder de groepen */
+.group-nav { display: grid; grid-template-columns: repeat(2, 1fr); border-bottom: 1px solid var(--line); }
+.group-nav a { display: flex; align-items: center; justify-content: center; height: 64px; font-size: 17px; transition: background .3s var(--ease); }
+.group-nav a + a { border-left: 1px solid var(--line); }
+.group-nav a:hover { background: var(--bg-soft); }
+.group-nav a:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+.project-group { padding: 72px 0 96px; scroll-margin-top: var(--nav-h); }
+.group-head { width: min(1200px, calc(100% - 64px)); margin: 0 auto; }
+.group-head h2 { font-size: 44px; letter-spacing: -.03em; }
+.group-head p { color: var(--muted); font-size: 17px; margin-top: 10px; }
+.group-part { padding-top: 48px; scroll-margin-top: var(--nav-h); }
+.group-part + .group-part { padding-top: 72px; }
+.group-part .cards { padding: 0; }
+.part-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.part-head h3 { font-size: 26px; }
+.part-head p { color: var(--muted); font-size: 16px; }
+@media (max-width: 760px) {
+  .group-nav a { height: 56px; font-size: 16px; }
+  .project-group { padding: 48px 0 64px; }
+  .group-head, .group-part { width: calc(100% - 40px); }
+  .group-head h2 { font-size: 36px; }
+  .group-part { padding-top: 36px; }
+  .group-part + .group-part { padding-top: 56px; }
+  .group-part .cards { gap: 28px; }
+}
 
 /* Tabellen in projectteksten */
 .prose table { width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 15px; font-variant-numeric: tabular-nums; }

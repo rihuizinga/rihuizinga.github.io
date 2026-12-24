@@ -4,15 +4,18 @@ import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
-const slug = (id: string) => id.toLowerCase().replaceAll(' ', '-');
-const groups = [
-  { id: 'FHC', name: 'FHC', text: 'Football Head Coach at Miniclip, the game I work on now.' },
-  { id: 'OSM', name: 'OSM', text: 'Online Soccer Manager at Miniclip, my first four years as a designer.' },
-  { id: 'Dutchlingo', name: 'Dutchlingo', text: 'My own app to learn Dutch.' },
-  { id: 'Fedara', name: 'Fedara', text: 'The architecture studio I built with my business partner.' },
-  { id: 'Wild Tide', name: 'Wild Tide', text: 'My own water-themed take on my favorite card game, Marvel Snap.' },
-  { id: '3D Christmas Wishes', name: '3D Christmas Wishes', text: 'A Christmas card you play, built in 1 night.' },
-].map((g) => ({ ...g, items: projects.filter((p) => (p.data.groups ?? []).includes(g.id)) })).filter((g) => g.items.length);
+const inGroup = (id: string) => projects.filter((p) => p.data.groups.includes(id));
+// Twee tabs met elk twee groepen; `groups` in elk .md-bestand verwijst naar `group`.
+const tabs = [
+  { id: 'main-quest', name: 'Main Quest', text: 'My work as a product designer at Miniclip.', parts: [
+    { group: 'FHC', id: 'fhc', name: 'FHC', text: 'Current level: Football Head Coach, the game I work on now.' },
+    { group: 'OSM', id: 'osm', name: 'OSM', text: 'Level cleared: Online Soccer Manager, my first four years as a designer.' },
+  ] },
+  { id: 'side-quests', name: 'Side Quests', text: 'What I make and help with in my own time.', parts: [
+    { group: 'Solo', id: 'solo', name: 'Solo', text: 'My own apps and games.' },
+    { group: 'Co-op', id: 'co-op', name: 'Co-op', text: "Fedara, a friend's architecture studio. I did the branding and helped her get started with Claude and Netlify." },
+  ] },
+];
 ---
 <Base title="Case Studies & Projects" description="Explore selected product design projects, detailed case studies, and UX processes focused on solving real problems with meaningful outcomes.">
   <section class="frame">
@@ -29,18 +32,26 @@ const groups = [
       </svg>
     </div>
   </section>
-  <nav class="frame group-nav" aria-label="Products">
-    {groups.map((g) => <a href={`#${slug(g.id)}`}>{g.name}<span>{g.items.length}</span></a>)}
+  <nav class="frame group-nav" aria-label="Project groups">
+    {tabs.map((t) => <a href={`#${t.id}`}>{t.name}</a>)}
   </nav>
-  {groups.map((g) => (
-    <section class="frame section project-group" id={slug(g.id)}>
+  {tabs.map((t) => (
+    <section class="frame section project-group" id={t.id}>
       <header class="group-head" data-reveal="up">
-        <h2>{g.name}</h2>
-        <p>{g.text}</p>
+        <h2>{t.name}</h2>
+        <p>{t.text}</p>
       </header>
-      <div class="inner cards">
-        {g.items.map((p, i) => <ProjectCard project={p} i={i} />)}
-      </div>
+      {t.parts.map((part) => (
+        <div class="inner group-part" id={part.id}>
+          <header class="part-head" data-reveal="up">
+            <h3>{part.name}</h3>
+            <p>{part.text}</p>
+          </header>
+          <div class="cards">
+            {inGroup(part.group).map((p, i) => <ProjectCard project={p} i={i} heading="h4" />)}
+          </div>
+        </div>
+      ))}
     </section>
   ))}
 </Base>

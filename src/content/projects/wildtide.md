@@ -5,7 +5,7 @@ summary: A two-day experiment. I recreated my favorite game, Marvel Snap, as a w
 cardSummary: My own water-themed take on Marvel Snap, built in about two days, with sea creatures, merfolk and monsters of the deep as cards.
 cover: /images/prototypes/wildtide-cover.jpg
 hoverImage: /images/prototypes/marea-board.jpg
-groups: [Wild Tide]
+groups: [Solo]
 order: 2.2
 featured: true
 role: Designer & Builder

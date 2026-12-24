@@ -1,18 +1,17 @@
 ---
 title: Fedara Arquitectos Website
 shortTitle: Fedara Website
-summary: The company I built with my business partner. I designed the branding and helped build the portfolio website with Claude.
-cardSummary: The portfolio website of the architecture studio I built with my business partner. I designed the branding and helped build the site with Claude.
+summary: The website of a friend's architecture studio. I designed the branding and helped her get comfortable with Claude and Netlify, so she could build the site herself.
+cardSummary: The portfolio website of a friend's architecture studio. I designed the branding and helped her get comfortable with Claude and Netlify, so she could build the site herself.
 cover: /images/projects/fedara-cover.jpg
 hoverImage: /images/projects/fedara-proyectos.jpg
-groups: [Fedara]
+groups: [Co-op]
 order: 9
-role: Co-founder, Branding, helped build the website
+role: Branding, coaching in Claude and Netlify
 duration: Ongoing
 tools: Claude, Netlify
-team: 2 Co-founders
-tags: [Own Company, Branding, Website]
-ribbons: [Own Company, Branding]
+tags: [Branding, Website, Coaching]
+ribbons: [Branding, Coaching]
 ribbonColor: pink
 ---
 
@@ -20,14 +19,14 @@ ribbonColor: pink
 
 **Fedara Arquitectos is a studio for architecture, interior design and construction, focused on Mexico: about 90% of its projects are there. It also works in the rest of the Americas, Europe and Australia.**
 
-Together with my business partner I built the company. I designed the branding, and with the help of Claude I helped build the portfolio website, which we put online with Netlify: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
+It is the studio of a friend. I designed the branding and helped her get comfortable with tools like Claude and Netlify. She did most of the work on the website herself: [fedaraarquitectos.netlify.app](https://fedaraarquitectos.netlify.app/).
 
 ![The Fedara Arquitectos homepage](/images/projects/fedara-home.jpg)
 
 <div class="stats">
 <div><strong>10</strong><span>Years of experience, since 2016</span></div>
 <div><strong>30+</strong><span>Projects designed and built</span></div>
-<div><strong>7</strong><span>Countries we've designed in</span></div>
+<div><strong>7</strong><span>Countries designed in</span></div>
 </div>
 
 ## Branding
@@ -70,21 +69,21 @@ The website is organised around what visitors come for:
 
 ![Construction: from plan to finished building](/images/projects/fedara-obra.jpg)
 
-We also built an interactive house presentation for our clients: see [Client House Presentation](/projects/fedaratool).
+She also made an interactive house presentation for the studio's clients: see [Client House Presentation](/projects/fedaratool).
 
 ## What I did
 
-I designed the Fedara Arquitectos branding, helped build the website with Claude, and put it online with Netlify.
+I designed the Fedara Arquitectos branding and helped my friend get comfortable with Claude and Netlify, so she could build the website and put it online.
 
 ## Key choices
 
 - **Luxurious and neutral,** because the studio is high-end and its designs are modern and clean.
 - **Let the renders bring the colour,** so the brand itself stays quiet and the work stands out.
-- **A logo with a story:** the house lines hide the founders' initials D, R and F.
+- **A logo with a story:** the house lines hide the initials D, R and F.
 - **The site is organised around what visitors come for,** finished projects, developments, construction and contact, instead of around the company.
 - **Contact goes straight to WhatsApp, email or phone,** so clients can start a project in the way they prefer.
 
 ## What I learned
 
-1. **Keep the story subtle.** For this project it was the right call that you don't really notice the letters. The logo had to look clean and make clear it's about houses, and since people come and go and partners change, it has to work for everyone, even if the company is sold one day. For us, the letters are a nice easter egg.
+1. **Keep the story subtle.** For this project it was the right call that you don't really notice the letters. The logo had to look clean and make clear it's about houses, and since people come and go and partners change, it has to work for everyone, even if the company is sold one day. For the people behind it, the letters are a nice easter egg.
 2. **Anyone can build with the right guidance.** Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.

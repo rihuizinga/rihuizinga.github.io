@@ -5,7 +5,7 @@ summary: My own app to learn Dutch for people who live, study or settle in the N
 cardSummary: A playful app to learn Dutch from A0 to B1, with an AI speaking trainer. Designed, built and launched by me.
 cover: /images/prototypes/dutchlingo-cover.jpg
 hoverImage: /images/prototypes/dutchlingo-games.jpg
-groups: [Dutchlingo]
+groups: [Solo]
 order: 2
 featured: true
 role: Founder, Designer & Builder
