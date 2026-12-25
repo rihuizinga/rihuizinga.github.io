@@ -27,7 +27,13 @@ A colleague had already made wireframes and another colleague had done research,
 
 ## First idea: tap to reveal
 
-**I sketched the whole flow in Procreate.** You reveal your rewards one by one, and each time you see what you earned and how close you are to the next level.
+**I sketched the whole flow in Procreate and made it into a short video,** so the team could see how it moves before anything was designed.
+
+<video controls muted playsinline preload="none" width="1440" height="664" poster="/images/projects/postmatch-video.jpg" aria-label="Animated sketch without sound: tapping reveals medals, Season Pass points and club funds, then the match report opens and the tabs change, and it ends on the home screen" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
+<source src="/videos/postmatch-sketch.mp4" type="video/mp4">
+</video>
+
+You reveal your rewards one by one. Each time you see what you earned and how close you are to the next level.
 
 <div class="posters" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))">
 <img src="/images/projects/postmatch-sketch-1.png" alt="Sketch: tap to reveal your manager division badge" loading="lazy">
