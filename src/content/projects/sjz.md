@@ -49,7 +49,13 @@ I also made posters for the activities around the club's 80th anniversary.
 
 ## Sponsor committee
 
-For "Samen Sterk" I designed the logo and branding, letter templates, the sponsor contracts and the images that explain the sponsor packages.
+<div class="logo-row">
+<img src="/images/projects/sjz-samen-sterk-logo.png" alt="The Samen Sterk logo: a green shield with a soccer ball above a handshake" loading="lazy">
+<div>
+<p>For “Samen Sterk” I designed the logo and branding, letter templates, the sponsor contracts and the images that explain the sponsor packages.</p>
+<p>The logo shows what the committee is about: a handshake between the club and its sponsors, with the ball above it. One hand is green and one is black, and the shield makes it feel like a club badge.</p>
+</div>
+</div>
 
 I made the documents in Canva on purpose, so the other committee members can edit them without an Adobe licence. I started from a template, mainly for the font, and changed the colours, the layout and the content. Every step a sponsor goes through now has the same look:
 

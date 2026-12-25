@@ -694,6 +694,9 @@ button { font: inherit; color: inherit; }
 /* Posters naast elkaar in een projecttekst */
 .posters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: start; margin: 40px 0; }
 .posters--pair { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
+.logo-row { display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: center; margin: 32px 0 40px; }
+.prose .logo-row img { margin: 0; }
+@media (max-width: 760px) { .logo-row { grid-template-columns: 1fr; gap: 16px; } .prose .logo-row img { width: 200px; margin: 0 auto; } }
 .posters--docs { grid-template-columns: repeat(3, 1fr); }
 .prose .posters img { margin: 0; }
 .prose .posters--docs img { border: 1px solid var(--line); }
