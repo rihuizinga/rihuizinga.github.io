@@ -7,7 +7,7 @@ cover: /images/projects/gameart-cover.jpg
 groups: [OSM]
 order: 1.4
 role: Visual Design
-tools: Photoshop, Illustrator, Blender, Midjourney, ChatGPT
+tools: Photoshop, Illustrator, Blender, Mixamo, Midjourney, ChatGPT
 team: Design and marketing teams, for feedback
 tags: [Visual Design, Game Art, 3D, AI]
 ---
@@ -34,21 +34,13 @@ I made the art for Transfer Stars with Midjourney and finished it in Photoshop. 
 
 **Some packs were teamwork.** For two World Cup packs, a colleague and I swapped: I made the characters for Team of the Tournament with AI and my colleague designed the pack. For Global Stars, my colleague made the characters and I designed the pack and the card. A colleague also made the first version of the Conference Cup cards.
 
-## 3D work in Blender
+## 3D animation in Blender
 
-**I also make 3D art for OSM.** I modelled the Boss Coins and tried different materials and light on a diamond. I designed the jerseys as textures on an existing player model. The last image is a study, to learn how to make hair with particles.
-
-<img src="/images/projects/gameart-3d-2.webp" width="2000" height="1578" style="height: auto" loading="lazy" alt="Four 3D images: stacks of yellow Boss Coins, four football players in different jerseys, four versions of a diamond, and a football player with curly hair and a beard">
-
-**I also tried animation.** In this short test, an OSM character scores a penalty and the goalkeeper dives the wrong way. I used Mixamo for the movements and put the scene together in Blender. The stadium is an existing model.
+**In this short test, an OSM character scores a penalty and the goalkeeper dives the wrong way.** I used Mixamo for the movements and put the scene together in Blender. The stadium is an existing model.
 
 <video controls muted loop playsinline preload="none" width="1240" height="698" poster="/images/projects/gameart-penalty.jpg" aria-label="Short 3D animation without sound: a football player in dark blue scores a penalty in the top left corner while the goalkeeper dives to the right" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
 <source src="/videos/gameart-penalty.mp4" type="video/mp4">
 </video>
-
-**I also modelled a goal in Blender,** with a net, grass and an OSM ball.
-
-<img src="/images/projects/gameart-goal.webp" width="1322" height="720" style="height: auto" loading="lazy" alt="A 3D model of a football goal with a white net on a square of grass, with an OSM ball in front of it">
 
 ## Player kits for FHC
 
