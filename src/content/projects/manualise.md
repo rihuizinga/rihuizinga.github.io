@@ -4,7 +4,7 @@ shortTitle: Product Manuals
 summary: At Manualise I made manuals for products from cameras to a rice cooker. I tested them, measured them, checked the 3D models, and wrote and illustrated the steps.
 cardSummary: I tested and measured products, checked their 3D models, and made the text and illustrations for their manuals.
 cover: /images/projects/manualise-cover.jpg
-hoverImage: /images/projects/manualise-final-battery-1.png
+hoverImage: /images/projects/manualise-final-battery-1.webp
 groups: [Manualise]
 order: 12
 featured: false
@@ -30,93 +30,93 @@ This page shows how I worked, step by step. Most examples are from two of the wi
 **I started with the product itself.** I tried out every part, and then measured and photographed the camera from all sides. I sent this with instructions to the 3D modeller, who built the 3D model.
 
 <div class="posters" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))">
-<img src="/images/projects/manualise-measure-1.jpg" alt="Measuring the height of a wildlife camera with a ruler" loading="lazy">
-<img src="/images/projects/manualise-measure-2.jpg" alt="Measuring the width of the camera" loading="lazy">
-<img src="/images/projects/manualise-measure-3.jpg" alt="Measuring the depth of the camera from below" loading="lazy">
+<img src="/images/projects/manualise-measure-1.webp" alt="Measuring the height of a wildlife camera with a ruler" loading="lazy">
+<img src="/images/projects/manualise-measure-2.webp" alt="Measuring the width of the camera" loading="lazy">
+<img src="/images/projects/manualise-measure-3.webp" alt="Measuring the depth of the camera from below" loading="lazy">
 </div>
 
 A cutting mat with a grid was useful too, because you can read the sizes straight from the photo.
 
-![The other camera, opened on a green cutting mat with a centimetre grid](/images/projects/manualise-open.jpg)
+![The other camera, opened on a green cutting mat with a centimetre grid](/images/projects/manualise-open.webp)
 
 ## Checking the 3D model
 
 **The illustrations are made from the 3D model, so the model has to be right.** I held the real camera next to the model on my screen, and drew lines to compare the height of each part.
 
-![The real camera next to the 3D model, with black lines that show which parts are not at the same height](/images/projects/manualise-check-1.jpg)
+![The real camera next to the 3D model, with black lines that show which parts are not at the same height](/images/projects/manualise-check-1.webp)
 
 The lens and the sensor were too high, and some shapes were different. I drew the right shapes in red on top of the model and sent it back as feedback, so it was clear what to change.
 
-![The same photo, with the correct shapes drawn in red on top of the 3D model](/images/projects/manualise-check-2.jpg)
+![The same photo, with the correct shapes drawn in red on top of the 3D model](/images/projects/manualise-check-2.webp)
 
 In the final manual the front of the camera has the right shapes, in the right place:
 
-<img src="/images/projects/manualise-final-wildcam.png" alt="Final drawing from the manual: the wildlife camera open, from the back and from the front, with 25 numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 520px; height: auto; margin: 28px auto">
+<img src="/images/projects/manualise-final-wildcam.webp" alt="Final drawing from the manual: the wildlife camera open, from the back and from the front, with 25 numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 520px; height: auto; margin: 28px auto">
 
 ## Making the illustrations
 
 **An illustration only shows what you need for that step.** I used SolidWorks Composer to choose the angle, open the camera and add arrows. Then I finished the drawings in Illustrator.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-final-battery-1.png" alt="Final drawing: arrows show the batteries and the cover going into the first camera" loading="lazy">
-<img src="/images/projects/manualise-final-battery-2.png" alt="Final drawing: arrows show the grey batteries going into the second camera and the cover closing" loading="lazy">
+<img src="/images/projects/manualise-final-battery-1.webp" alt="Final drawing: arrows show the batteries and the cover going into the first camera" loading="lazy">
+<img src="/images/projects/manualise-final-battery-2.webp" alt="Final drawing: arrows show the grey batteries going into the second camera and the cover closing" loading="lazy">
 </div>
 
 A 3D model has a lot more lines than you need. For the ash cleaner, for example, I removed many of them in Composer and Illustrator, until only the lines that help you were left.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-final-ash.png" alt="Ash cleaner taken apart, with ten numbered parts" loading="lazy">
-<img src="/images/projects/manualise-final-ash-use.png" alt="Ash cleaner with arrows that show how to put on the lid and the hose" loading="lazy">
+<img src="/images/projects/manualise-final-ash.webp" alt="Ash cleaner taken apart, with ten numbered parts" loading="lazy">
+<img src="/images/projects/manualise-final-ash-use.webp" alt="Ash cleaner with arrows that show how to put on the lid and the hose" loading="lazy">
 </div>
 
 For the parts list of the wildlife camera I made one overview of the camera, the strap and the cable, with a line and a number for each part.
 
-![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and 24 numbered parts](/images/projects/manualise-final-parts.png)
+![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and 24 numbered parts](/images/projects/manualise-final-parts.webp)
 
 ## Writing the steps
 
 **I wrote the text with the camera open on my desk,** so I could check the steps on the real product. Each step is one action, in the order you do it.
 
-<img src="/images/projects/manualise-write.jpg" alt="My desk: the text of the manual on the screen, and the opened camera in front of it" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
+<img src="/images/projects/manualise-write.webp" alt="My desk: the text of the manual on the screen, and the opened camera in front of it" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
 The text and the illustration work together. This is the manual for a Bluetooth speaker. Every number in the text is a part in the drawing, and the name of the part is always next to it, so you don't have to look it up.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-speaker-drawings.png" alt="Page from the final speaker manual with two drawings: A shows all the numbered parts, B shows with arrows how to open the cap and plug in the cables" loading="lazy">
-<img src="/images/projects/manualise-speaker-steps.png" alt="Page from the final speaker manual with the steps for charging, pairing with Bluetooth and connecting an audio cable" loading="lazy">
+<img src="/images/projects/manualise-speaker-drawings.webp" alt="Page from the final speaker manual with two drawings: A shows all the numbered parts, B shows with arrows how to open the cap and plug in the cables" loading="lazy">
+<img src="/images/projects/manualise-speaker-steps.webp" alt="Page from the final speaker manual with the steps for charging, pairing with Bluetooth and connecting an audio cable" loading="lazy">
 </div>
 
 ## The rice cooker
 
 **First I took the rice cooker apart on screen,** so you can see every part that comes with it.
 
-<video controls muted playsinline preload="none" width="1128" height="792" poster="/images/projects/manualise-ricecooker.jpg" aria-label="Short video without sound: a line drawing of a rice cooker comes apart into the cooker, inner pot, steamer, lid, cup and spoon" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
+<video controls muted playsinline preload="none" width="1128" height="792" poster="/images/projects/manualise-ricecooker.webp" aria-label="Short video without sound: a line drawing of a rice cooker comes apart into the cooker, inner pot, steamer, lid, cup and spoon" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
 <source src="/videos/manualise-ricecooker.mp4" type="video/mp4">
 </video>
 
 That became the overview of all the parts:
 
-![Final drawing: the rice cooker taken apart, with twelve numbered parts](/images/projects/manualise-final-rice-parts.png)
+![Final drawing: the rice cooker taken apart, with twelve numbered parts](/images/projects/manualise-final-rice-parts.webp)
 
 Then I drew how to fill it. I drew the grains of rice and the water too, so you can follow the steps without reading.
 
-![Final drawing in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.png)
+![Final drawing in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.webp)
 
 The last drawing shows how to put the rice cooker together, and zooms in on the switch you need to start cooking.
 
-<img src="/images/projects/manualise-final-rice-cook.png" alt="Final drawing: arrows show the pans and the lid going into the cooker, with a zoomed-in circle around the switch" loading="lazy" style="display: block; width: 100%; max-width: 360px; height: auto; margin: 28px auto">
+<img src="/images/projects/manualise-final-rice-cook.webp" alt="Final drawing: arrows show the pans and the lid going into the cooker, with a zoomed-in circle around the switch" loading="lazy" style="display: block; width: 100%; max-width: 360px; height: auto; margin: 28px auto">
 
 ## The vacuum cleaner
 
 **A vacuum cleaner has a lot of parts.** The first drawing shows them all, with a number for each one.
 
-![Final drawing: overview of the vacuum cleaner with fourteen numbered parts](/images/projects/manualise-final-vacuum-parts.png)
+![Final drawing: overview of the vacuum cleaner with fourteen numbered parts](/images/projects/manualise-final-vacuum-parts.webp)
 
 After that, each drawing shows one job, such as putting it together or cleaning a filter. The arrows show which way a part moves.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-final-vacuum-assemble.png" alt="Final drawing B: arrows show how the hose, the tube and the floor brush fit together" loading="lazy">
-<img src="/images/projects/manualise-final-vacuum-filters.png" alt="Final drawings D and E: arrows show how to take out the two filters" loading="lazy">
+<img src="/images/projects/manualise-final-vacuum-assemble.webp" alt="Final drawing B: arrows show how the hose, the tube and the floor brush fit together" loading="lazy">
+<img src="/images/projects/manualise-final-vacuum-filters.webp" alt="Final drawings D and E: arrows show how to take out the two filters" loading="lazy">
 </div>
 
 ## The manuals
@@ -124,15 +124,15 @@ After that, each drawing shows one job, such as putting it together or cleaning 
 **I laid out the manuals in InDesign.** The one for the speaker is in 17 languages. The illustrations are only in there once, so every language uses the same drawings.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-speaker-languages.png" alt="Contents page of the speaker manual with 17 languages" loading="lazy">
-<img src="/images/projects/manualise-speaker-dutch.png" alt="Dutch page of the speaker manual, with the same steps and numbers as the English page" loading="lazy">
+<img src="/images/projects/manualise-speaker-languages.webp" alt="Contents page of the speaker manual with 17 languages" loading="lazy">
+<img src="/images/projects/manualise-speaker-dutch.webp" alt="Dutch page of the speaker manual, with the same steps and numbers as the English page" loading="lazy">
 </div>
 
 Some of the drawings from the other manuals:
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-final-actioncam.png" alt="Action cam with an arrow that shows where the memory card goes" loading="lazy">
-<img src="/images/projects/manualise-final-charger.png" alt="Wireless charger with an arrow that shows where to plug in the cable" loading="lazy">
+<img src="/images/projects/manualise-final-actioncam.webp" alt="Action cam with an arrow that shows where the memory card goes" loading="lazy">
+<img src="/images/projects/manualise-final-charger.webp" alt="Wireless charger with an arrow that shows where to plug in the cable" loading="lazy">
 </div>
 
 You can still find these manuals I made for Nedis online:
