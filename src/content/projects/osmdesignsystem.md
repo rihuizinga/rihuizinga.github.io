@@ -9,7 +9,7 @@ groups: [OSM]
 order: 0.3
 featured: true
 role: Product Designer
-duration: "2026"
+duration: About a month, 2026
 tools: Figma, Claude
 team: New UI designed by a colleague, design system and components by me
 tags: [Design System, Components]
