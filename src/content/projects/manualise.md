@@ -123,7 +123,7 @@ A small product gets a small manual. This is the one for a portable wireless cha
 
 <img src="/images/projects/manualise-charger.jpg" alt="Manual for the Nedis portable wireless charger: the cover with a line drawing, and drawing A with four numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 28px auto">
 
-In four months I also worked on the manuals for:
+In those three months I also worked on the manuals for:
 
 - Four action cams
 - An ash cleaner, a vacuum cleaner for fireplaces
