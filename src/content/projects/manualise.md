@@ -126,6 +126,7 @@ A small product gets a small manual. This is the one for a portable wireless cha
 In four months I also worked on the manuals for:
 
 - Four action cams
+- Two rechargeable security cameras, one for indoors and one for outdoors
 - An ash cleaner, a vacuum cleaner for fireplaces
 - An industrial fan heater, together with a colleague
 
