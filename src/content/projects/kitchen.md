@@ -1,8 +1,8 @@
 ---
 title: From Drawing to Real Kitchen
 shortTitle: Kitchen Design
-summary: A kitchen I designed and drew in Procreate, in different colours and materials. Now it is a real kitchen.
-cardSummary: A kitchen I designed and drew in Procreate, in different colours and materials. Now it is a real kitchen.
+summary: The shop's plan had too little counter space and too few cabinets. I changed the layout, drew it in Procreate and tried different colours and light. Now it is a real kitchen.
+cardSummary: I changed a kitchen plan to get more counter space and cabinets, and drew it in different colours and light. Now it is a real kitchen.
 cover: /images/projects/kitchen-green.jpg
 hoverImage: /images/projects/kitchen-built.jpg
 groups: [Solo]
@@ -12,37 +12,43 @@ tools: Procreate
 tags: [Interior Design, Illustration]
 ---
 
-## First the lines
+## The problem: not enough space
 
-**I designed this kitchen and started with a line drawing in Procreate, with only the light and the marble worked out.**
+**This was the proposal from the kitchen shop. It looked nice, but the kitchen needed more counter space and more cabinets.**
 
-The drawing shows the whole corner, with the stairs next to it. So you see the kitchen as part of the room.
-
-<div class="posters" style="grid-template-columns: 1fr">
-<img src="/images/projects/kitchen-lines.jpg" alt="Line drawing of a corner kitchen with a cooker hood, an oven, a marble wall with small lights, and stairs on the right" loading="lazy">
-</div>
-
-## Then colour and texture
-
-**On top of the same drawing I tried different colours and materials.** The lines stay the same, so you can compare the versions easily.
-
-The first one is dark wood with green cabinets, a soft green wall and a wooden post.
+Two tall cabinets fill the whole back wall, with the oven in one of them. So there is almost no worktop left on that side. Above the worktop there are only open shelves.
 
 <div class="posters" style="grid-template-columns: 1fr">
-<img src="/images/projects/kitchen-green.jpg" alt="The kitchen with dark wooden lower cabinets, green upper cabinets, a light green wall and a grey hood" loading="lazy">
+<img src="/images/projects/kitchen-shop.jpg" alt="The shop's 3D proposal: green lower cabinets on the left, and two tall wooden cabinets with an oven on the back wall" loading="lazy">
 </div>
 
-The second one turns it around: light wood at the top and green at the bottom, with a black hood. I drew it with a dark and a warm brown floor.
+<p style="text-align:center;font-size:15px;color:var(--muted);margin-top:-24px">The shop's proposal, not my work.</p>
+
+## A new layout
+
+**I moved the oven under the worktop. Now there is only one tall cabinet, and the counter continues around the corner.**
+
+I replaced the open shelves with a row of wall cabinets, with lights under them. I drew the new layout in Procreate to see if it worked in the room.
+
+<div class="posters" style="grid-template-columns: 1fr">
+<img src="/images/projects/kitchen-lines.jpg" alt="Line drawing of the new layout: a corner worktop with the oven under it, wall cabinets with lights, and one tall cabinet" loading="lazy">
+</div>
+
+## Four concepts for colour and light
+
+**On top of the same drawing I tried different colours, materials and light.** Only those change, so the concepts are easy to compare.
 
 <div class="posters posters--wide">
-<img src="/images/projects/kitchen-oakdark.jpg" alt="The kitchen with light wooden upper cabinets, green lower cabinets, a black hood and a dark floor" loading="lazy">
-<img src="/images/projects/kitchen-oak.jpg" alt="The same kitchen with a warm brown floor" loading="lazy">
+<img src="/images/projects/kitchen-green.jpg" alt="Concept with dark wooden lower cabinets, green upper cabinets and a grey hood" loading="lazy">
+<img src="/images/projects/kitchen-oak.jpg" alt="Concept with light wooden upper cabinets, green lower cabinets, a marble back wall and a black hood" loading="lazy">
+<img src="/images/projects/kitchen-white.jpg" alt="Concept with light wooden upper cabinets, white lower cabinets and a marble back wall" loading="lazy">
+<img src="/images/projects/kitchen-splash.jpg" alt="Concept with light wooden upper cabinets, white lower cabinets and a soft green back wall" loading="lazy">
 </div>
 
 ## The real kitchen
 
-**The kitchen was built, and you can still see my drawing in it.** The corner shape, the hood, the lights under the cabinets and the tall cabinet next to the wooden post are all there.
+**The kitchen was built with the new layout: the oven under the worktop, wall cabinets above it and a counter around the corner.**
 
-Some colours and materials changed. The upper cabinets are wood and the lower ones are light. The green moved to the back wall, and the worktop became black.
+It looks most like the last concept, with wood at the top, light cabinets below and a soft green back wall. The worktop became black, and the tall cabinet became light too.
 
 <img src="/images/projects/kitchen-built.jpg" alt="Photo of the finished kitchen with wooden upper cabinets, light lower cabinets, a black worktop, a soft green back wall and a wooden post" loading="lazy" style="display:block;width:100%;max-width:720px;margin:40px auto;border-radius:12px">
