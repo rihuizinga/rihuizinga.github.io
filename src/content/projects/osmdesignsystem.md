@@ -101,7 +101,7 @@ That's when it was good that the design system was already there. The team could
 
 **The design system is on hold for now.** I moved to another game, Football Head Coach, and the OSM team decided not to continue with it at the moment.
 
-It showed me that a design system is never really finished. After you build it, someone still needs the time and the knowledge to look after it. Next time, I'd keep it as simple as possible from the start and involve more people early, so it doesn't depend on one or two of them.
+It showed me that a design system is never really finished. After you build it, someone has to look after it. I involved the team while I was making it, but that's not enough on its own. Working with components, variables and styles in Figma is a skill that takes time to learn, so handing over a design system also means making time for that.
 
 ## What I learned
 
