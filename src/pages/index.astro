@@ -9,7 +9,7 @@ const projects = (await getCollection('projects'))
   .filter((p) => p.data.featured)
   .sort((a, b) => a.data.order - b.data.order);
 
-const skills = ['Product Strategy', 'UI / UX Design', 'User Research', 'Prototyping', 'Design Systems', 'A/B Testing', 'Automation'];
+const skills = ['Product Design', 'UX / UI Design', 'User Research', 'Prototyping', 'Design Systems', 'A/B Testing', 'Automation'];
 
 const words = [
   { word: 'Motivate', color: '#1c6ffa' },
