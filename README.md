@@ -16,7 +16,7 @@ Met `order` bepaal je de volgorde op de homepage. Lager staat hoger.
 
 ## Een project met wachtwoord aanpassen
 
-Unreleased feature is alleen te lezen met een wachtwoord. De tekst en afbeeldingen staan versleuteld in `public/locked/`. De leesbare versie staat in `private/`; die map komt nooit in de repo, want die is openbaar.
+De nog niet uitgebrachte FHC-feature is alleen te lezen met een wachtwoord. De tekst en afbeeldingen staan versleuteld in `public/locked/`. De leesbare versie staat in `private/`; die map komt nooit in de repo, want die is openbaar.
 
 1. Heb je de map `private/` niet? Zet het wachtwoord in `private/password.txt` en draai `npm run unlock -- new-fhc-feature`.
 2. Pas `private/new-fhc-feature.md` aan. Afbeeldingen staan in `private/images/`.

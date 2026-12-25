@@ -36,7 +36,7 @@ So I rebuilt Football Head Coach as a clickable phone prototype, from the very f
 <span class="proto-kicker">Base prototype · Football Head Coach</span>
 <h3>FHC '27</h3>
 <p>For FHC I built the same kind of base: the onboarding where you open your head coach contract, pick a logo, name yourself and your franchise and meet your new roster, followed by the main screens of the game.</p>
-<p>Colleagues use the FHC base to work out new social ideas, such as playing with friends and clans. New features, like <a href="/projects/new-fhc-feature">Unreleased feature</a>, start from a copy of it.</p>
+<p>Colleagues use the FHC base to work out new social ideas, such as playing with friends and clans. New features, like <a href="/projects/new-fhc-feature">this unreleased one</a>, start from a copy of it.</p>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device landscape" data-device>
@@ -84,7 +84,7 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 
 <!-- impact -->
 
-Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this, Unreleased feature, is now in development.
+Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this is now in development.
 
 ## What I learned
 

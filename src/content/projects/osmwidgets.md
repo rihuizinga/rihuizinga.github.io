@@ -15,7 +15,7 @@ ribbons: [Winning project, Hackaton]
 ribbonColor: purple
 impact:
   - { value: "#1", label: "Voted Miniclip Netherlands Hackaton winner from 14 participating teams" }
-  - { value: "Roadmap", label: "Proved roadmap potential to stakeholders" }
+  - { value: "3 days", label: "From first idea to working prototype" }
   - { value: "Design System", label: "Proved the value of component-based design for OSM's first design system" }
 ---
 
@@ -23,7 +23,7 @@ impact:
 
 OSM Widgets is a **winning 3-day hackathon project** in which we designed and built a working set of home-screen widgets for OSM. The widgets keep players informed about their club outside the game — from upcoming matches and active timers to login streaks — while creating additional reasons to return.
 
-The concept was designed, built and tested in 2026 and is currently on the roadmap for release.
+The concept was designed, built and tested in 2026.
 
 As the **sole Product Designer**, I designed a variety of widget concepts and worked closely with iOS and Android developers to turn them into functional prototypes within three days.
 
@@ -80,7 +80,7 @@ I built high-fidelity designs in Figma that the developers could reference in re
 
 <!-- impact -->
 
-**What started as a 3-day experiment became a winning concept, earned a place on the OSM roadmap, and helped inspire a more modular approach to design that eventually contributed to our design system.**
+**What started as a 3-day experiment became a winning concept and helped inspire a more modular approach to design that eventually contributed to our design system.**
 
 **As a bonus, we won a LEGO FIFA World Cup trophy that still lives in our office — and its clever modular construction became an unexpected source of inspiration for how we approached our design system.**
 
@@ -92,7 +92,7 @@ I built high-fidelity designs in Figma that the developers could reference in re
 4. **Less is more on a small tile.** A widget has very little space, and adding more information quickly makes it look busy. Each widget needs one clear message.
 5. **Don't reinvent the wheel.** When another company already has a proven idea, like Duolingo's widgets, you can build on it and make it your own, for example with your own mascot, and get the same emotional impact.
 
-## Next Steps
+## What I would do next
 
 1. **Prioritize the strongest concepts.** Select three widgets with the highest potential, such as **Daily Match, Daily Login and Timers**.
 2. **Design the adoption flow.** Introduce widgets to new players after their club commitment, while encouraging existing players through in-game promotion and rewards.

@@ -1,7 +1,7 @@
 ---
-title: Unreleased feature for FHC
-shortTitle: FHC Unreleased feature
-summary: A new game mode for Football Head Coach that I designed, illustrated, prototyped and user tested. It is now in development.
+title: Unreleased Feature for FHC
+shortTitle: Unreleased FHC Feature
+summary: An unreleased feature for Football Head Coach that I designed, illustrated, prototyped and user tested. It is now in development.
 cover: /images/prototypes/new-fhc-feature-locked.jpg
 groups: [FHC]
 order: 1
@@ -11,7 +11,7 @@ role: UX/UI Designer
 duration: Ongoing
 tools: Claude Code, Figma, ChatGPT, UserTesting
 team: 1 UX/UI Designer, 1 Game Designer, developers
-tags: [New Game Mode, In Development, Password protected]
+tags: [New Feature, In Development, Password protected]
 ribbons: [User Tested, Feature Design]
 ribbonColor: blue
 ---
