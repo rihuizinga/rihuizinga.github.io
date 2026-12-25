@@ -18,7 +18,7 @@ tags: [Visual Design, Game Art, 3D, AI]
 
 I made these images for events, leagues and packs.
 
-<img src="/images/projects/gameart-popups-5.webp" width="2000" height="1747" style="height: auto" alt="Twelve images for OSM: Super Showdown Weekend, Halloween Rivals, Extraordinary Scout, Día de los Muertos, World 2026 kicks off, Team of the Month, Training Madness, National Pride Pack, Scary Switchers, Champions Cup Winners, Historical Champions and Retro Leagues.">
+<img src="/images/projects/gameart-popups-6.webp" width="2000" height="1747" style="height: auto" alt="Twelve images for OSM: Super Showdown Weekend, World 2026 kicks off, Extraordinary Scout, Halloween Rivals, Día de los Muertos, Scary Switchers, Team of the Month, National Pride Pack, Training Madness, Champions Cup Winners, Historical Champions and Retro Leagues.">
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
 
