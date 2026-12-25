@@ -89,6 +89,12 @@ I did the same for other screens. They all use the same tiles, with different im
 
 ![The Rewards screen rebuilt with components](/images/projects/osmdesignsystem-rewards.webp)
 
+## When the design changed
+
+**The new UI wasn't completely final yet when I made the design system.** After a test, the team decided to make changes to it.
+
+That's when it was good that the design system was already there. The team could update the components more easily, instead of changing every screen one by one. They also had a good overview of all the tiles, states and styles, so it was clear what was there and what had to change.
+
 ## What I learned
 
 1. **Just start somewhere** You can get lost in naming conventions and token logic: which layers do you need, what belongs in the semantic layer, and what do you call everything? I read a lot about it, but at some point it's better to just start. Making an overview of what is already there helped me most. Once you see all the colours, texts and parts together, it's much easier to decide on names, and you can still change them later.
