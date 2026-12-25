@@ -47,6 +47,12 @@ The template has two formats, one for Instagram stories and one for posts.
 
 I also made posters for the activities around the club's 80th anniversary.
 
+### From sketch to poster
+
+For some posters I drew the concept myself first. Then I used ChatGPT to turn my drawing into the final poster. This sketch is for a poster about "sjoelen", a Dutch shuffleboard game.
+
+<img src="/images/projects/sjz-sketch-sjoelen.jpg" alt="Line drawing of a focused man with his tongue out, sliding wooden discs down a long shuffleboard on a table" loading="lazy" style="display:block;width:100%;max-width:460px;margin:40px auto;border-radius:12px">
+
 ## Sponsor committee
 
 <div class="logo-row">
