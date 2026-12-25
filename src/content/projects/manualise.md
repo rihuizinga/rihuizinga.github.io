@@ -98,13 +98,9 @@ That became the overview of all the parts:
 
 ![Final drawing: the rice cooker taken apart, with twelve numbered parts](/images/projects/manualise-final-rice-parts.png)
 
-Then I drew how to fill it. In my first version the spoon and the cup were still empty.
+Then I drew how to fill it. I drew the grains of rice and the water too, so you can follow the steps without reading.
 
-![First version: an empty spoon and an empty cup above the pot, each with an arrow](/images/projects/manualise-rice-before.jpg)
-
-In the next version I drew the rice and the water, and added the step where you measure the rice with the cup. Now you can follow it without reading.
-
-![New version in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.png)
+![Final drawing in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.png)
 
 The last drawing shows how to put the rice cooker together, and zooms in on the switch you need to start cooking.
 
