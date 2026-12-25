@@ -9,7 +9,7 @@ groups: [OSM]
 order: 6.5
 featured: false
 role: Product Designer
-duration: Spring 2023
+duration: February to May 2023
 tools: Procreate, Figma
 team: OSM product team
 tags: [Concept, Sketches, User Flow]
