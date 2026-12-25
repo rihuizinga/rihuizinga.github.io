@@ -1,7 +1,7 @@
 ---
 title: Manuals You Can Follow
 shortTitle: Product Manuals
-summary: At Manualise I made manuals for products I had never used before. I tested them, measured them, checked the 3D models, and wrote and illustrated the steps.
+summary: At Manualise I made manuals for products from cameras to a rice cooker. I tested them, measured them, checked the 3D models, and wrote and illustrated the steps.
 cardSummary: I tested and measured products, checked their 3D models, and made the text and illustrations for their manuals.
 cover: /images/projects/manualise-cover.jpg
 hoverImage: /images/projects/manualise-battery.jpg
@@ -19,9 +19,9 @@ ribbonColor: green
 
 ## The project
 
-**A good manual explains a product to someone who has never seen it before.** At Manualise I made manuals for products from Nedis, such as a rice cooker, an action cam and wildlife cameras: cameras you strap to a tree to photograph animals.
+**A good manual explains a product to someone who has never seen it before.** At Manualise I made manuals for very different products: a rice cooker, a vacuum cleaner, a speaker, action cams and wildlife cameras, which you strap to a tree to photograph animals.
 
-This page shows how I worked, with two of those wildlife cameras as the example.
+This page shows how I worked, step by step. Most photos are from two of the wildlife cameras.
 
 ## Trying it out and measuring it
 
@@ -82,13 +82,44 @@ Sometimes I started with a pen. These are sketches for two action cams, to show 
 
 <img src="/images/projects/manualise-write.jpg" alt="My desk: the text of the manual on the screen, and the opened camera in front of it" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
+The text and the illustration work together. Every number in the text is a part in the drawing, like here for the speaker.
+
+<img src="/images/projects/manualise-speaker.jpg" alt="Page of the speaker manual: a drawing with four numbered parts, and below it three steps to charge the speaker that use the same numbers" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
+
+## The rice cooker
+
+**First I took the rice cooker apart on screen,** so you can see every part that comes with it.
+
+<video controls muted playsinline preload="none" width="1128" height="792" poster="/images/projects/manualise-ricecooker.jpg" aria-label="Short video without sound: a line drawing of a rice cooker comes apart into the cooker, inner pot, steamer, lid, cup and spoon" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
+<source src="/videos/manualise-ricecooker.mp4" type="video/mp4">
+</video>
+
+Then I drew how to fill it. In my first version the spoon and the cup were still empty.
+
+![First version: an empty spoon and an empty cup above the pot, each with an arrow](/images/projects/manualise-rice-before.jpg)
+
+In the next version I drew the rice and the water, and added the step where you measure the rice with the cup. Now you can follow it without reading.
+
+![New version in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-rice.jpg)
+
+<img src="/images/projects/manualise-rice-detail.jpg" alt="Close-up of the drawing: grains of rice fall from the spoon into the cup" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
+
+## The vacuum cleaner
+
+**This one had fifteen parts to name.** After the overview, each drawing shows one job, such as changing the bag or cleaning a filter. The arrows show which way a part moves.
+
+<div class="posters posters--wide" style="align-items: start">
+<img src="/images/projects/manualise-vacuum-parts.jpg" alt="Overview drawing of the vacuum cleaner with fifteen numbered parts" loading="lazy">
+<img src="/images/projects/manualise-vacuum-steps.jpg" alt="Two drawings with arrows: putting in a new bag, and taking out the filter" loading="lazy">
+</div>
+
 ## The manuals
 
-**I laid out the manuals in InDesign.** This one is a folded leaflet with the same text in many languages. The cover and the illustrations are only in there once, so every language uses the same drawings.
+**I laid out the manuals in InDesign.** This one, for a wildlife camera, is a folded leaflet with the same text in many languages. The cover and the illustrations are only in there once, so every language uses the same drawings.
 
 <img src="/images/projects/manualise-layout.jpg" alt="Both sides of the leaflet on my screen: narrow columns full of text, with the cover and the illustrations in the column at the top right" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
-You can still find three of the manuals online:
+You can still find three of the manuals I made for Nedis online:
 
 - [Wildlife camera](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
