@@ -21,7 +21,7 @@ ribbonColor: green
 
 **A good manual explains a product to someone who has never seen it before.** At Manualise I made manuals for very different products: a rice cooker, a vacuum cleaner, a speaker, a wireless charger, action cams and wildlife cameras, which you strap to a tree to photograph animals.
 
-It was a three-month job, and I learned the whole process faster than they expected.
+It was a four-month job, and I learned the whole process faster than they expected.
 
 This page shows how I worked, step by step. Most examples are from two of the wildlife cameras.
 
