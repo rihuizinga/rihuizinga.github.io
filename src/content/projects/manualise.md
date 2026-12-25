@@ -125,17 +125,14 @@ A small product gets a small manual. This is the one for a portable wireless cha
 
 <img src="/images/projects/manualise-charger.jpg" alt="Manual for the Nedis portable wireless charger: the cover with a line drawing, and drawing A with four numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 28px auto">
 
-In those three months I also worked on the manuals for:
+You can still find these manuals I made for Nedis online:
 
-- Four action cams
-- An ash cleaner, a vacuum cleaner for fireplaces
-- An industrial fan heater, together with a colleague
-
-You can still find three of the manuals I made for Nedis online:
-
-- [Wildlife camera](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
+- Wildlife cameras: [WCAM130GN](https://cdn.nedis.com/manuals/html/WCAM130GN/?locale=en-GB) and [WCAM150GN](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
+- Action cams: [ACAM11BK](https://cdn.nedis.com/manuals/html/ACAM11BK/?locale=en-GB), [ACAM21BK](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB), [ACAM41BK](https://cdn.nedis.com/manuals/html/ACAM41BK/?locale=en-GB) and [ACAM61BK](https://cdn.nedis.com/manuals/html/ACAM61BK/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
-- [Action cam](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB)
+- [Portable wireless charger](https://cdn.nedis.com/manuals/html/WCHAQ5W2BK/?locale=en-GB)
+- [Ash cleaner](https://cdn.nedis.com/manuals/html/VCAC118BK/?locale=en-GB), a vacuum cleaner for fireplaces
+- [Industrial fan heater](https://cdn.nedis.com/manuals/html/HTIF30FYW/?locale=en-GB), together with a colleague
 
 ## What I still use as a designer
 
