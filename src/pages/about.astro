@@ -5,7 +5,11 @@ import Base from '../layouts/Base.astro';
 const work = [
   {
     logo: '/images/logos/miniclip.png', name: 'Miniclip Netherlands', role: 'UX/UI Designer', date: 'Mar 2022 – Present',
-    roles: [{ t: 'Medior UX/UI Designer · FHC', date: 'Oct 2026 – Present' }, { t: 'Medior UX/UI Designer · OSM', date: 'Mar 2025 – Oct 2026' }, { t: 'Junior UX/UI Designer · OSM', date: 'Mar 2022 – Mar 2025' }],
+    roles: [
+      { t: 'Medior UX/UI Designer · FHC', date: 'Oct 2026 – Present', d: 'I design new features and player kits for our American football game, and made a prototype kit that my colleagues use for their own ideas.' },
+      { t: 'Medior UX/UI Designer · OSM', date: 'Mar 2025 – Oct 2026', d: 'I designed features like Quick Match, Missions, Match Preparation and Team Training, and made the base for the game’s first design system.' },
+      { t: 'Junior UX/UI Designer · OSM', date: 'Mar 2022 – Mar 2025', d: 'I designed flows like the new password reset, and game art like the World Cup 2022 jerseys and the Retro Leagues theme.' },
+    ],
   },
   { logo: '/images/logos/manualise.png', name: 'Manualise', role: 'Technical writer & illustrator', date: 'May 2019 – Aug 2019', roles: [],
     text: 'I tested products and wrote and illustrated their manuals. I photographed and measured each product for the 3D modeller, made the illustrations from the 3D model with SolidWorks Composer and Illustrator, and laid out the manuals in InDesign. Here you can see my process and some of the manuals:',
@@ -87,7 +91,7 @@ const hobbies = [
           <div class="date">{w.date}</div>
           {w.roles.length > 0 && (
             <div class="roles">
-              {w.roles.map((r) => <div class="role"><b>{r.t}</b><time>{r.date}</time></div>)}
+              {w.roles.map((r) => <div class="role"><b>{r.t}</b><time>{r.date}</time>{r.d && <span>{r.d}</span>}</div>)}
             </div>
           )}
           {w.text && <p class="xp-text">{w.text}{w.links?.map((l) => <> <a href={l.url} target="_blank" rel="noopener">{l.text} ↗</a></>)}</p>}
