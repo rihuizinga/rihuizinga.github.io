@@ -1,8 +1,8 @@
 ---
-title: Player Pack Concepts for OSM
+title: Player Packs for OSM
 shortTitle: Player Packs
-summary: My concepts for the Diamond Pack and the Elite Pack in Online Soccer Manager. I posed the characters and designed the theme. The packs went live with more generic art.
-cardSummary: My concepts for the Diamond Pack and the Elite Pack, from posing the characters to the theme of the pack.
+summary: The Diamond Pack and the Elite Pack for Online Soccer Manager, from concept to the versions that went live.
+cardSummary: The Diamond Pack and the Elite Pack, from concept to the versions that went live.
 cover: /images/projects/playerpacks-cover.jpg
 groups: [OSM]
 order: 2.8
@@ -10,8 +10,6 @@ role: Character Posing & Visual Design
 tools: Blender
 team: OSM design team, for feedback
 tags: [Visual Design, 3D, Game Art]
-ribbons: [Concept]
-ribbonColor: orange
 ---
 
 ## The assignment
@@ -58,10 +56,10 @@ The name is in the same place and in the same style as on the Diamond Pack, so t
 
 ## What went live
 
-**In the end we chose more generic art for the packs, so my poses never went live.**
+**In the end we chose more generic art. I designed the Diamond Pack and the Elite Pack in the style of the Silver and Gold Packs, which already existed.**
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/playerpacks-live.jpg" alt="The Silver, Gold, Diamond and Elite Pack in the OSM shop, each with three characters standing side by side" loading="lazy">
 </div>
 
-All packs now have the same set-up: three characters side by side, with a different colour for each type. The Diamond Pack is still light blue and the Elite Pack is still purple.
+These are the standard packs in the shop, and special promo packs should look more exclusive. If the standard packs already look very valuable, there is little room left to go bigger.
