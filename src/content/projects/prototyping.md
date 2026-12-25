@@ -89,7 +89,7 @@ Several colleagues now prototype this way: they build social features on the FHC
 ## What I learned
 
 1. **I'm the director, Claude is the engine** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
-2. **A phone shows problems that a computer hides** Some issues, like overlapping tiles, only showed up on a real phone. That's why I also check every prototype on my own phone.
+2. **UX issues are easier to spot on a real phone** On a laptop it's hard to judge if a button is too small, or if there is too much information on the screen. It's also much easier to test the click areas on a phone, because you use your thumbs like a player does. That's why I also check every prototype on my own phone.
 3. **A good base saves time with every new idea** Because I rebuilt the main screens of the game once, a new idea now starts inside the real game instead of from zero.
 4. **The flow is easier to change before the visuals are done** So I start with the flow and structure, then add the states and edge cases, and do the visual design last.
 5. **A visual makes the discussion easier** Having something to click through helps everyone talk about the same thing.
