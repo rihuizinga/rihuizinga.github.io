@@ -6,7 +6,7 @@ const work = [
     logo: '/images/logos/miniclip.png', name: 'Miniclip Netherlands', role: 'UI/UX Designer', date: 'Mar 2022 – Present',
     roles: [{ t: 'Medior UI/UX Designer · FHC', d: 'Oct 2026 – Present' }, { t: 'Medior UI/UX Designer · OSM', d: 'Mar 2025 – Oct 2026' }, { t: 'Junior UI/UX Designer · OSM', d: 'Mar 2022 – Mar 2025' }],
   },
-  { logo: '/images/logos/manualise.png', name: 'Manualise', role: 'Technical writer & illustrator', date: 'May 2019 to Aug 2019', roles: [] },
+  { logo: '/images/logos/manualise.png', name: 'Manualise', role: 'Technical writer & illustrator', date: 'May 2019 – Aug 2019', roles: [{ t: 'Product manuals', d: 'I wrote manuals for Nedis products, such as:', links: [{ text: 'KARC06WT', url: 'https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB' }, { text: 'WCAM150GN', url: 'https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB' }] }] },
 ];
 const volunteer = [
   {
@@ -74,7 +74,7 @@ const hobbies = [
           <div class="date">{w.date}</div>
           {w.roles.length > 0 && (
             <div class="roles">
-              {w.roles.map((r) => <div class="role"><b>{r.t}</b><span>{r.d}</span></div>)}
+              {w.roles.map((r) => <div class="role"><b>{r.t}</b><span>{r.d}{r.links?.map((l) => <> <a href={l.url} target="_blank" rel="noopener">{l.text} ↗</a></>)}</span></div>)}
             </div>
           )}
         </div>
