@@ -18,9 +18,19 @@ tags: [Visual Design, Game Art, 3D, AI]
 
 I made these images for events, new features, packs and the shop.
 
-<img src="/images/projects/gameart-popups-3.webp" width="2000" height="2979" style="height: auto" alt="Fifteen images for OSM: Super Showdown Weekend, Halloween Rivals, Extraordinary Scout, Team of the Month, Día de los Muertos, a Boss Coins offer, Training Madness, National Pride Pack, Scary Switchers, Champions Cup Winners, Retro Leagues, Transfer Deadline Day, Historical Champions, Re-roll your daily missions and World Cup jerseys.">
+<img src="/images/projects/gameart-popups-4.webp" width="2000" height="2175" style="height: auto" alt="Fifteen images for OSM: Super Showdown Weekend, Halloween Rivals, Extraordinary Scout, Team of the Month, Día de los Muertos, a Boss Coins offer, Training Madness, World 2026 kicks off, Scary Switchers, Champions Cup Winners, National Pride Pack, Retro Leagues, Transfer Deadline Day, Historical Champions and Re-roll your daily missions.">
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
+
+## World Cup jerseys for OSM
+
+**For the World Cup of 2022, I designed jerseys with the name and number on the back, so you know who the player is without a photo.** I also wanted the fonts of the real jerseys, because they look so cool and make each jersey easier to recognize. So I recreated them in Illustrator.
+
+<img src="/images/projects/gameart-jerseys-1.webp" width="2000" height="1025" style="height: auto" loading="lazy" alt="Eight World Cup jerseys from the back, each with its own number font: Modric 10, Kane 9, Richarlison 9, Di María 11, Griezmann 7, Koulibaly 3, Rodrigo 16 and Sergej 20.">
+
+I used the jerseys in five inbox images that showed which players were in form.
+
+<img src="/images/projects/gameart-inform-1.webp" width="2000" height="1323" style="height: auto" loading="lazy" alt="Five World Cup 2022 inbox images, each with five In Form cards. Every card shows a national team jersey from the back, such as Modric 10, Kane 9, Richarlison 9, Rodri 16, Lloris 1 and Di María 11.">
 
 ## Player packs and cards for OSM
 
