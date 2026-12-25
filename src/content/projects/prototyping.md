@@ -89,9 +89,10 @@ Several colleagues now prototype this way: they build social features on the FHC
 ## What I learned
 
 1. **I'm the director, Claude is the engine** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
-2. **UX issues are easier to spot on a real phone** On a laptop it's hard to judge if a button is too small, or if there is too much information on the screen. It's also much easier to test the click areas on a phone, because you use your thumbs like a player does. That's why I also check every prototype on my own phone.
-3. **A good base saves time with every new idea** Because I rebuilt the main screens of the game once, a new idea now starts inside the real game instead of from zero.
-4. **The flow is easier to change before the visuals are done** So I start with the flow and structure, then add the states and edge cases, and do the visual design last.
-5. **Figma is still very helpful** I like to try out different designs in Figma first, before I go to Claude with what I made. Claude is great for turning a design into something you can click through.
-6. **A visual makes the discussion more lively** That doesn't always make it easier, but more people join in. A lot of people feel more comfortable giving feedback on a visual than on a spec, for example, because it's easier to understand, to judge and to feel.
-7. **I learned more than prototyping** I now use tokens more efficiently, build and publish pages with GitHub, and make kits and plugins. I also helped colleagues get started with the same way of working.
+2. **Claude makes things up when you don't give it enough information** If you don't give it rules for how a design scales, for example, it often invents them. This is true for every decision it makes. Sometimes it even adds states or popups that don't exist. So I always check what it made, and I ask it not to build anything without my confirmation.
+3. **UX issues are easier to spot on a real phone** On a laptop it's hard to judge if a button is too small, or if there is too much information on the screen. It's also much easier to test the click areas on a phone, because you use your thumbs like a player does. That's why I also check every prototype on my own phone.
+4. **A good base saves time with every new idea** Because I rebuilt the main screens of the game once, a new idea now starts inside the real game instead of from zero.
+5. **The flow is easier to change before the visuals are done** So I start with the flow and structure, then add the states and edge cases, and do the visual design last.
+6. **Figma is still very helpful** I like to try out different designs in Figma first, before I go to Claude with what I made. Claude is great for turning a design into something you can click through.
+7. **A visual makes the discussion more lively** That doesn't always make it easier, but more people join in. A lot of people feel more comfortable giving feedback on a visual than on a spec, for example, because it's easier to understand, to judge and to feel.
+8. **I learned more than prototyping** I now use tokens more efficiently, build and publish pages with GitHub, and make kits and plugins. I also helped colleagues get started with the same way of working.
