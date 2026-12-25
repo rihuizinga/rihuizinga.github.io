@@ -24,13 +24,16 @@ ribbonColor: green
 
 I design the posters for the first team's games, which the club shares on Instagram. I made a template in Photoshop that I update for every game, so people recognise an SJZ game straight away, while the players, the opponent and the sponsors change each time.
 
-<div class="posters posters--three">
+<div class="posters posters--two">
+<img src="/images/projects/sjz-poster-zest.jpg" alt="Match poster: SJZ against Zestienhoven, 10 October 2026, with the youth team of the week" loading="lazy">
+<img src="/images/projects/sjz-poster-ariston.jpg" alt="Match poster: SJZ against Ariston'80, 19 September 2026" loading="lazy">
+</div>
+
+<div class="posters">
 <img src="/images/projects/sjz-poster-dwo.jpg" alt="Match poster: SJZ against DWO, 12 December 2026" loading="lazy">
 <img src="/images/projects/sjz-poster-steeds.jpg" alt="Match poster: SJZ against Steeds Hooger, 28 November 2026" loading="lazy">
 <img src="/images/projects/sjz-poster-sev.jpg" alt="Match poster: SJZ against SEV, 14 November 2026" loading="lazy">
 <img src="/images/projects/sjz-poster-ppsc.jpg" alt="Match poster: SJZ against PPSC, 31 October 2026, with an announcement for the party after the match" loading="lazy">
-<img src="/images/projects/sjz-poster-zest.jpg" alt="Match poster: SJZ against Zestienhoven, 10 October 2026, with the youth team of the week" loading="lazy">
-<img src="/images/projects/sjz-poster-ariston.jpg" alt="Match poster: SJZ against Ariston'80, 19 September 2026" loading="lazy">
 </div>
 
 - **The players and logos are real:** I use photos of players from our club and the opponent, and the clubs' and sponsors' own logos.
