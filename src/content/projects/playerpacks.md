@@ -7,6 +7,7 @@ cover: /images/projects/playerpacks-cover-2.jpg
 groups: [OSM]
 order: 2.8
 role: Visual Design
+tools: Photoshop
 team: OSM design team, for feedback
 tags: [Visual Design, Game Art]
 ---
