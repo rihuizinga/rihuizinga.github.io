@@ -7,6 +7,7 @@ cover: /images/projects/events-missyou.jpg
 hoverImage: /images/projects/events-showdown.jpg
 groups: [OSM]
 order: 2.86
+featured: false
 role: Visual Design
 team: OSM design and marketing team
 tags: [Visual Design, Game Art]

@@ -7,7 +7,7 @@ cover: /images/prototypes/christmas-cover.jpg
 hoverImage: /images/prototypes/christmas-lift.jpg
 groups: [Solo]
 order: 11
-featured: true
+featured: false
 role: Just me, having fun
 duration: 1 night, Christmas holidays 2026
 tools: Claude Code, Three.js, GitHub Pages

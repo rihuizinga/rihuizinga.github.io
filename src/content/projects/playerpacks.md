@@ -5,7 +5,7 @@ summary: Player packs and matching player cards for Online Soccer Manager, each 
 cardSummary: Player packs and matching player cards, each with its own theme.
 cover: /images/projects/playerpacks-cover-2.jpg
 groups: [OSM]
-order: 2.8
+order: 1.4
 role: Visual Design
 tools: Photoshop, Midjourney
 team: OSM design team, for feedback

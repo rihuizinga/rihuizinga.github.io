@@ -7,6 +7,7 @@ cover: /images/projects/sjz-cover.jpg
 hoverImage: /images/projects/sjz-cover-2.jpg
 groups: [Solo]
 order: 8.5
+featured: false
 role: Volunteer designer
 team: Solo
 duration: Jun 2025 – present

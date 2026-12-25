@@ -7,6 +7,7 @@ cover: /images/projects/matchprep-cover.jpg
 hoverImage: /images/projects/matchprep-list.jpg
 groups: [OSM]
 order: 5
+featured: false
 role: Product Designer, research & testing
 duration: OSM 26/27
 tools: Photoshop, Figma, UserTesting

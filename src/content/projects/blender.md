@@ -7,6 +7,7 @@ cover: /images/projects/blender-cover.jpg
 hoverImage: /images/projects/blender-jerseys.jpg
 groups: [OSM]
 order: 2.87
+featured: false
 role: Visual Design
 tools: Blender
 tags: [Visual Design, Game Art, 3D]

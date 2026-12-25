@@ -6,6 +6,7 @@ cardSummary: Spooky player cards, packs and promo images for Online Soccer Manag
 cover: /images/projects/halloween-teaser.jpg
 groups: [OSM]
 order: 2.85
+featured: false
 role: Visual Design
 team: OSM design and marketing team
 tags: [Visual Design, Game Art, AI]

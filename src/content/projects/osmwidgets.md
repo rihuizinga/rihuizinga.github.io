@@ -5,7 +5,7 @@ cardSummary: Keeping managers connected to OSM and giving them a reason to come 
 cover: /images/projects/osmwidgets-cover.jpg
 hoverImage: /images/projects/osmwidgets-widgets.jpg
 groups: [OSM]
-order: 3
+order: 1.2
 role: Product Designer
 duration: 3 days
 tools: Figma, Photoshop

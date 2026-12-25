@@ -5,7 +5,7 @@ summary: A tool I built with Claude Code that turns a reference image into a gam
 cardSummary: A tool that turns a reference image into a game-ready jersey, plus a script that fills our Photoshop template and exports the images in 22 languages.
 cover: /images/projects/jerseygen-cover.jpg
 groups: [OSM]
-order: 2.7
+order: 0.6
 role: Product Designer & Tool Builder
 tools: Claude Code, AI image models, Photoshop, Crowdin API
 team: Solo, with a developer for the hosting

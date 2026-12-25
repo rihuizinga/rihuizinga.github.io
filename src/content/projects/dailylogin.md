@@ -6,7 +6,7 @@ cardSummary: Daily Login reimagines OSM’s existing daily reward as a more enga
 cover: /images/projects/dailylogin-cover.png
 hoverImage: /images/projects/dailylogin-screen-1.png
 groups: [OSM]
-order: 4
+order: 0.4
 role: Product Designer
 duration: 4 months
 tools: Figma, Procreate, Illustrator

@@ -7,6 +7,7 @@ cover: /images/projects/kitchen-green.jpg
 hoverImage: /images/projects/kitchen-built.jpg
 groups: [Solo]
 order: 8.7
+featured: false
 role: Design & Illustration
 tools: Procreate
 tags: [Interior Design, Illustration]

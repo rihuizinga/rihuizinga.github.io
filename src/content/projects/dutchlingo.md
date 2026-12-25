@@ -6,7 +6,7 @@ cardSummary: A playful app to learn Dutch from A0 to B1, with an AI speaking tra
 cover: /images/prototypes/dutchlingo-cover.jpg
 hoverImage: /images/prototypes/dutchlingo-games.jpg
 groups: [Solo]
-order: 2
+order: 0.8
 featured: true
 role: Founder, Designer & Builder
 duration: Ongoing

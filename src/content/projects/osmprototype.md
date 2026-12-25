@@ -7,6 +7,7 @@ cover: /images/prototypes/osmprototype-cover.jpg
 hoverImage: /images/prototypes/osm-home.jpg
 groups: [OSM]
 order: 2.5
+featured: false
 role: Product Designer & Prototyper
 duration: 2 days
 tools: Claude Code, Figma, Photoshop, GitHub Pages

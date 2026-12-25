@@ -6,8 +6,8 @@ cardSummary: Players who missed a day got stuck. I redesigned Missions so they c
 cover: /images/projects/missionsredesign-cover.jpg
 hoverImage: /images/projects/missionsredesign-v1.jpg
 groups: [OSM]
-order: 5.9
-featured: false
+order: 0.2
+featured: true
 role: Product Designer
 duration: June to August 2026
 tools: Figma

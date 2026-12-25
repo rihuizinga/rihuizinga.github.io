@@ -6,6 +6,7 @@ cardSummary: Cards, packs, logos and player art for Football Head Coach.
 cover: /images/projects/fhckits-cover.jpg
 groups: [FHC]
 order: 2.75
+featured: false
 role: Visual Design
 tools: Photoshop, ChatGPT
 team: FHC design team, for feedback

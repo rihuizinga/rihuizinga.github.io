@@ -7,6 +7,7 @@ cover: /images/projects/fedaratool-cover.jpg
 hoverImage: /images/projects/tour-renders.jpg
 groups: [Co-op]
 order: 10
+featured: false
 role: Coaching in Claude, UX feedback
 tools: Claude
 tags: [Tool, Coaching]
