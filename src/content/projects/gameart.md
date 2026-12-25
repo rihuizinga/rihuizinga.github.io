@@ -1,8 +1,8 @@
 ---
 title: Game Art for OSM & FHC
 shortTitle: Game Art
-summary: Popups, shop images, player packs and cards for Online Soccer Manager, and player kits for Football Head Coach.
-cardSummary: Popups, shop images, packs and cards for two sports games.
+summary: Popups, jerseys, player packs and cards for Online Soccer Manager, and player kits for Football Head Coach.
+cardSummary: Popups, jerseys, packs and cards for two sports games.
 cover: /images/projects/gameart-cover.jpg
 groups: [OSM]
 order: 1.4
@@ -12,13 +12,13 @@ team: Design and marketing teams, for feedback
 tags: [Visual Design, Game Art, 3D, AI]
 ---
 
-## Popups, inboxes and shop images for OSM
+## Popups for OSM
 
 **When players open Online Soccer Manager (OSM), an image often tells them what is new. They look at it for a moment, so it has to be clear straight away.**
 
-I made these images for events, new features, packs and the shop.
+I made these images for events, leagues and packs.
 
-<img src="/images/projects/gameart-popups-4.webp" width="2000" height="2175" style="height: auto" alt="Fifteen images for OSM: Super Showdown Weekend, Halloween Rivals, Extraordinary Scout, Team of the Month, Día de los Muertos, a Boss Coins offer, Training Madness, World 2026 kicks off, Scary Switchers, Champions Cup Winners, National Pride Pack, Retro Leagues, Transfer Deadline Day, Historical Champions and Re-roll your daily missions.">
+<img src="/images/projects/gameart-popups-5.webp" width="2000" height="1747" style="height: auto" alt="Twelve images for OSM: Super Showdown Weekend, Halloween Rivals, Extraordinary Scout, Día de los Muertos, World 2026 kicks off, Team of the Month, Training Madness, National Pride Pack, Scary Switchers, Champions Cup Winners, Historical Champions and Retro Leagues.">
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
 
