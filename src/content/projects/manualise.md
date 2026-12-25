@@ -58,6 +58,10 @@ The lens and the sensor were too high, and some shapes were different. I drew th
 
 *Putting in the batteries, photographed from my screen.*
 
+For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part. In this photo I was still working on it, so every number is still a 1.
+
+![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and numbered lines to each part](/images/projects/manualise-parts.jpg)
+
 The strap that comes with the camera, as a photo and as a drawing:
 
 <div class="posters posters--wide">
