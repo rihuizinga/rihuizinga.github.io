@@ -40,6 +40,16 @@ I made the art for Transfer Stars with Midjourney and finished it in Photoshop. 
 
 <img src="/images/projects/gameart-3d-2.webp" width="2000" height="1578" style="height: auto" loading="lazy" alt="Four 3D images: stacks of yellow Boss Coins, four football players in different jerseys, four versions of a diamond, and a football player with curly hair and a beard">
 
+**I also tried animation.** In this short test, an OSM character scores a penalty and the goalkeeper dives the wrong way. I used Mixamo for the movements and put the scene together in Blender. The stadium is an existing model.
+
+<video controls muted loop playsinline preload="none" width="1240" height="698" poster="/images/projects/gameart-penalty.jpg" aria-label="Short 3D animation without sound: a football player in dark blue scores a penalty in the top left corner while the goalkeeper dives to the right" style="display: block; width: 100%; height: auto; margin: 28px auto; border-radius: 12px">
+<source src="/videos/gameart-penalty.mp4" type="video/mp4">
+</video>
+
+**I also modelled a goal in Blender,** with a net, grass and an OSM ball.
+
+<img src="/images/projects/gameart-goal.webp" width="1322" height="720" style="height: auto" loading="lazy" alt="A 3D model of a football goal with a white net on a square of grass, with an OSM ball in front of it">
+
 ## Player kits for FHC
 
 **Football Head Coach (FHC) is our American football game. I design player kits for it.** A kit is everything one theme needs: the card, the logo, the pack, small icons and the pages in the collection book.
