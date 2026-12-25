@@ -596,7 +596,7 @@ button { font: inherit; color: inherit; }
 .drawings { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 32px 20px; max-width: 720px; margin: 56px auto 0; }
 .drawings figure { margin: 0; }
 .drawings .wide { grid-column: 1 / -1; }
-.drawings video { display: block; width: 100%; height: auto; border-radius: 12px; background: #fdfdfd; }
+.drawings video, .drawings img { display: block; width: 100%; height: auto; border-radius: 12px; background: #fdfdfd; }
 .drawings figcaption { margin-top: 12px; font-size: 16px; color: var(--muted); text-align: center; }
 @media (max-width: 600px) { .drawings { grid-template-columns: 1fr; } }
 
