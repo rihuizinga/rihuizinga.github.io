@@ -23,7 +23,7 @@ ribbonColor: blue
 
 A colleague designed a new look for OSM, with the menu buttons on the left instead of a hamburger menu. This is closer to our other games. But if one colour changes in Photoshop, you have to change it in every screen by hand, and it's hard to see which parts are the same.
 
-It was also a good moment to start. **OSM has been around for 25 years, and it never had a design system.** The Android developers were planning to move from Views to Compose, a newer way to build screens out of reusable components. For that, a clean design system would be a big help.
+It was also a good moment to start. **OSM has been around for 25 years, and it never had a design system.** The Android developers were planning to move from Views to Compose, the new standard for Android apps. It's more modern and more future-proof, and you build screens out of reusable components. For that, a clean design system would be a big help.
 
 So I rebuilt the design in Figma as a design system: **one place for the colours, the text and all the parts.**
 
