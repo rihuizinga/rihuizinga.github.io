@@ -12,7 +12,7 @@ team: OSM design team, for feedback
 tags: [Visual Design, Game Art]
 ---
 
-## One pack, one theme
+## A different look for every pack
 
 **Players can buy or earn packs with new footballers for their team in Online Soccer Manager (OSM). Each pack needs its own look, so you can tell them apart at a glance.**
 
