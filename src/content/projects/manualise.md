@@ -149,8 +149,6 @@ You can still find these manuals I made for Nedis online:
 ## What I still use as a designer
 
 1. **Back to the essentials.** Removing the lines you don't need is still a big part of my work. In a design I also cut what isn't necessary.
-2. **Design checks.** I compared the product with the 3D model, and drew lines on top to show what was wrong and how to build it. I still do this with developers: I compare what they built with my design, and show the differences in the image.
-3. **Designing for translations.** The same manual had to work in many languages. In my designs I still keep in mind that text will be translated.
-4. **Testing products.** I still try everything out myself, and write down the steps to reproduce a problem for QA.
-5. **Clear instructions.** I write instructions and documentation for my colleagues.
-6. **Showing instead of telling.** I make visuals to explain an idea.
+2. **Checking and testing.** I drew lines on the 3D model to show what was wrong. With developers I still do this: I compare what they built with my design, and show the differences in the image. I also test everything myself, and write down the steps to reproduce a problem for QA.
+3. **Clear instructions.** I write instructions and documentation for my colleagues, and make visuals to explain an idea.
+4. **Designing for translations.** The same manual had to work in many languages. In my designs I still keep in mind that text will be translated.
