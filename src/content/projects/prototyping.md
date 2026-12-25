@@ -15,10 +15,6 @@ team: Solo, used by designers across the studio
 tags: [AI Workflow, Prototype Kit]
 ribbons: [Built with Claude Code, Tested on real phones]
 ribbonColor: orange
-impact:
-  - { value: "1", label: "Playable FHC base, from onboarding to the main screens" }
-  - { value: "2", label: "Games prototyped with the kit so far, FHC and OSM" }
-  - { value: "1", label: "Starter kit, now used by colleagues" }
 ---
 
 ## Why prototypes
@@ -81,8 +77,6 @@ The kit comes as a zip and as a Claude Code plugin, so studios can install and u
 Most rounds take minutes. Every prototype opens full screen with its own icon, keeps clear of notches and rounded corners, and gets a new version on every push, so testers always see the latest build. Designers can ask for their own copy of a base, with its own link, and try an idea without getting in each other's way. Good ideas move back into the base.
 
 ## Impact
-
-<!-- impact -->
 
 Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this is now in development.
 
