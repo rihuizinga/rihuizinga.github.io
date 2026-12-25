@@ -134,3 +134,10 @@ You can still find three of the manuals I made for Nedis online:
 - [Wildlife camera](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
 - [Action cam](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB)
+
+## What I still use as a designer
+
+1. **Designing for translations.** The same manual had to work in many languages. In my designs I still keep in mind that text will be translated.
+2. **Testing products.** I still try everything out myself, and write down the steps to reproduce a problem for QA.
+3. **Clear instructions.** I write instructions and documentation for my colleagues.
+4. **Showing instead of telling.** I make visuals to explain an idea.
