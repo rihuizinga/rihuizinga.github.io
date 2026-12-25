@@ -22,20 +22,6 @@ I made these images for events, new features, packs and the shop.
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
 
-## OSM misses you
-
-**This one is for players who stopped playing. How do you get someone back? By making them feel a little guilty.**
-
-The marketing team liked how Duolingo does this, so I looked for the same feeling in our own style. We already had a sad manager. I put him alone in the rain, with drops on the screen.
-
-<div class="posters" style="grid-template-columns: 1fr">
-<img src="/images/projects/events-missyou.jpg" alt="A sad cartoon football manager in a black suit stands in the rain at night, with water drops on the screen" loading="lazy">
-</div>
-
-<div class="quotes">
-<figure class="wide"><blockquote>“Love how this makes me sad!”</blockquote><figcaption>Colleague on the design team</figcaption></figure>
-</div>
-
 ## Player packs and cards
 
 **Every pack needs its own look, so you can tell them apart at a glance. The player cards match the pack, so you can see that they belong together.**
