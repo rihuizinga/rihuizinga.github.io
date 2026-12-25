@@ -43,6 +43,18 @@ I did the same for OSM. Yellow 500 is the colour, "primary title" is its role, a
 
 ![Three colours with their role and where you see them: yellow for the title of a tile, dark blue for the title when you can claim, and blue for the border of a tile](/images/projects/osmdesignsystem-names.webp)
 
+## Where the theory got stuck
+
+**A design system often has three layers of names, called tokens.** The primitive layer says what colour it is, the semantic layer says what it's for, and the component layer says where it's used. Each layer points to the one before. So if you change blue 700, every border that uses it changes too.
+
+That sounds logical, but I got stuck on it. Is "claim" a role, or does it belong to the tile? Does every component need its own names, or is a role enough? You can keep moving things from one layer to another without getting any further.
+
+And then there were the gradients. **In Figma you can't save a gradient as a token, only as a style.** The two colours inside it can come from the first layer, but the gradient itself can't get a semantic or component name that points back to them. For OSM that was a big problem, because almost every tile, button and event has a gradient. The most important colours in the UI didn't fit in the three layers.
+
+![Three layers of tokens: one colour can go from primitive to semantic to component, but a gradient stops after the primitive layer and is saved as a style](/images/projects/osmdesignsystem-layers.webp)
+
+So it became a mix: **tokens for text, borders and progress bars, and styles for gradients.** It's less neat than the theory, but it fits how OSM really looks.
+
 ## Small parts
 
 **The bigger components are made of small parts, like a progress bar.** The checkered areas are empty spots for an image, like a club logo.
@@ -78,7 +90,7 @@ I did the same for other screens. They all use the same tiles, with different im
 1. **Just start somewhere** You can get lost in naming conventions and token logic: which layers do you need, what belongs in the semantic layer, and what do you call everything? I read a lot about it, but at some point it's better to just start. Making an overview of what is already there helped me most. Once you see all the colours, texts and parts together, it's much easier to decide on names, and you can still change them later.
 2. **Claude can show you what's already in the code** A game that has been around for years already has its own logic, even if nobody wrote it down. We used Claude to go through the code and make an overview of the fonts, tiles and padding that were already there. That helped us get started, because we could build on what the game already uses instead of making everything up from zero.
 3. **Don't pick colours by feeling** The game now has around 100 different shades of blue. That happens when everyone picks a blue that seems to fit well with the rest. In the design system, every colour has fixed steps, like Blue 100, Blue 200 and Blue 300. The hue and saturation stay the same, and only the brightness changes. That way the shades always fit together, and you choose from a small, fixed set instead of adding blue number 101.
-4. **Rules are a base, and you can break them for a good reason** I started with one scale per colour, to keep everything consistent. But then a blue gradient only goes from light to dark, and I think a gradient gets interesting when the hue changes too. Figma didn't make it easier: you can save a colour as a variable, but a gradient only as a style, which was quite annoying because OSM uses gradients almost everywhere. I struggled with the balance between unity and variety, and in the end I broke my own rule. There are now three scales of blue: turquoise, blue and dark blue. The rule is still the base, but this was a good reason to break it.
+4. **Rules are a base, and you can break them for a good reason** I started with one scale per colour, to keep everything consistent. But then a blue gradient only goes from light to dark, and I think a gradient gets interesting when the hue changes too. I struggled with the balance between unity and variety, and in the end I broke my own rule. There are now three scales of blue: turquoise, blue and dark blue. The rule is still the base, but this was a good reason to break it.
 5. **Name a colour after its role, not its place** My first gradients were named after the spot where I used them, like "header background" and "default tile background". Those two were exactly the same blue. With names like that, you need a new one for every new part, and if the blue changes, you have to remember all of them. In the second version it's just called "default", so you can use it anywhere.
 6. **Test components with real content** An empty tile almost always looks good. When I rebuilt the real screens, I saw how different the content is: "Tactics" is one short word, but "Earn free 50 Boss Coins per invited friend" needs two lines. Some tiles also need a timer, a progress bar or an event label, and a doctor without injured players should look inactive. You only find those things when you use real screens.
 7. **Small parts save the most work** The same progress bar is used for Match Preparation, Quick Match and Missions. Because it's one component, a change to the bar shows up in all of them. So it's worth getting the small parts right first, before you make the big ones.
