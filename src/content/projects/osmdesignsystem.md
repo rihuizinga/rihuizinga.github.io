@@ -103,6 +103,8 @@ That's when it was good that the design system was already there. The team could
 
 It showed me that a design system is never really finished. After you build it, someone has to look after it. I involved the team while I was making it, but that's not enough on its own. Working with components, variables and styles in Figma is a skill that takes time to learn, so handing over a design system also means making time for that.
 
+**I still believe this base is valuable.** We put a lot of thought into it and discussed it with the developers, so whoever continues doesn't have to start from zero. With the help of Claude, it will also be easier to pick up than before. The [OSM prototype](/projects/osmprototype/) I made later can help too, because it has all the assets in one place.
+
 ## What I learned
 
 1. **Just start somewhere** You can get lost in naming conventions and token logic: which layers do you need, what belongs in the semantic layer, and what do you call everything? I read a lot about it, but at some point it's better to just start. Making an overview of what is already there helped me most. Once you see all the colours, texts and parts together, it's much easier to decide on names, and you can still change them later.
