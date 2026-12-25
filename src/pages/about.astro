@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import { site } from '../data/site';
 
 // Een oranje punt (roles) is altijd één functie met een periode; andere uitleg staat in 'text'.
 const work = [
@@ -100,6 +102,7 @@ const hobbies = [
     <p class="about-intro" data-scroll-text>
       Product Designer at Miniclip, the world's biggest game studio by downloads in 2026. I spent 4 years on OSM and now work on FHC. In my free time I design my own apps and websites, and I use AI to work smarter.
     </p>
+    <div class="about-cta"><a class="btn" href={site.resume} target="_blank" rel="noopener" data-reveal="up">Open Resume <Arrow /></a></div>
   </section>
 
   <section class="frame about-block">
