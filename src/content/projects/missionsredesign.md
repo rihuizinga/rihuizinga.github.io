@@ -3,7 +3,7 @@ title: Helping Players Catch Up on Missions
 shortTitle: Missions Redesign
 summary: Players who missed a day of Missions in OSM got stuck and gave up. I redesigned the screen so they can catch up, and improved it step by step with feedback from the team.
 cardSummary: Players who missed a day got stuck. I redesigned Missions so they can catch up, in several rounds of feedback.
-cover: /images/projects/missionsredesign-cover-2.jpg
+cover: /images/projects/missionsredesign-cover-3.jpg
 hoverImage: /images/projects/missionsredesign-v1.jpg
 groups: [OSM]
 order: 0.2
@@ -70,16 +70,6 @@ I also tried violet tiles, to make the blue button stand out more. It made the s
 - **The rewards are shaped like arrows,** so you see the direction without numbers.
 - **Yellow always means claim,** for missions and for rewards.
 - **New missions share one tile:** "3 new missions in 10h" instead of three locked tiles.
-
-After this, we made it even simpler: you only see the tile for the next day.
-
-<div class="posters" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))">
-<img src="/images/projects/missionsredesign-day1.jpg" alt="Day one: three missions and one tile that says three new missions in 10 hours" loading="lazy">
-<img src="/images/projects/missionsredesign-claim.jpg" alt="Two completed missions in yellow, ready to claim" loading="lazy">
-<img src="/images/projects/missionsredesign-catchup.jpg" alt="Catching up: six open missions from different days, with the first reward completed" loading="lazy">
-</div>
-
-*The first day, missions to claim, and catching up with missions from more than one day.*
 
 ## Try the prototype
 
