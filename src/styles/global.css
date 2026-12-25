@@ -585,10 +585,12 @@ button { font: inherit; color: inherit; }
 .travel img { display: block; width: 100%; height: auto; }
 .travel figcaption { margin-top: 16px; font-size: 16px; color: var(--muted); text-align: center; }
 .photos { max-width: 860px; margin: 56px auto 0; }
-.photos div { columns: 3; column-gap: 12px; }
-.photos img { display: block; width: 100%; height: auto; margin-bottom: 12px; border-radius: 12px; break-inside: avoid; }
-.photos figcaption { margin-top: 4px; font-size: 16px; color: var(--muted); text-align: center; }
-@media (max-width: 600px) { .photos div { columns: 2; column-gap: 8px; } .photos img { margin-bottom: 8px; border-radius: 8px; } }
+.photos > div { display: flex; align-items: flex-start; gap: 12px; }
+.photos > div > div { flex: 1 1 0; min-width: 0; display: grid; gap: 12px; }
+.photos .photos__small { display: none; }
+.photos img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.photos figcaption { margin-top: 16px; font-size: 16px; color: var(--muted); text-align: center; }
+@media (max-width: 600px) { .photos .photos__wide { display: none; } .photos .photos__small { display: flex; gap: 8px; } .photos > div > div { gap: 8px; } .photos img { border-radius: 8px; } }
 .drawings { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 32px 20px; max-width: 720px; margin: 56px auto 0; }
 .drawings figure { margin: 0; }
 .drawings .wide { grid-column: 1 / -1; }
