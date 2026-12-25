@@ -69,6 +69,13 @@ The strap that comes with the camera, as a photo and as a drawing:
 <img src="/images/projects/manualise-strap-drawing.jpg" alt="Line drawing of the same strap" loading="lazy">
 </div>
 
+Sometimes I started with a pen. These are sketches for two action cams, to show the order of the modes: video, photo, playback and settings. One of the cameras has an extra mode.
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-sketch-1.jpg" alt="Pen sketch of four icons in a circle with arrows between them: video, photo, playback and settings" loading="lazy">
+<img src="/images/projects/manualise-sketch-2.jpg" alt="Pen sketch of five icons in a circle: settings, video, photo, a running person and playback" loading="lazy">
+</div>
+
 ## Writing the steps
 
 **I wrote the text with the camera open on my desk,** so I could check the steps on the real product. Each step is one action, in the order you do it.
@@ -77,7 +84,11 @@ The strap that comes with the camera, as a photo and as a drawing:
 
 ## The manuals
 
-I laid out the manuals in InDesign. You can still find them online:
+**I laid out the manuals in InDesign.** This one is a folded leaflet with the same text in many languages. The cover and the illustrations are only in there once, so every language uses the same drawings.
+
+<img src="/images/projects/manualise-layout.jpg" alt="Both sides of the leaflet on my screen: narrow columns full of text, with the cover and the illustrations in the column at the top right" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
+
+You can still find three of the manuals online:
 
 - [Wildlife camera](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
