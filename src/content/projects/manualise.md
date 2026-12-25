@@ -112,11 +112,15 @@ The last drawing shows how to put the rice cooker together, and zooms in on the 
 
 ## The vacuum cleaner
 
-**This one had fifteen parts to name.** After the overview, each drawing shows one job, such as changing the bag or cleaning a filter. The arrows show which way a part moves.
+**A vacuum cleaner has a lot of parts.** The first drawing shows them all, with a number for each one.
 
-<div class="posters posters--wide" style="align-items: start">
-<img src="/images/projects/manualise-vacuum-parts.jpg" alt="Overview drawing of the vacuum cleaner with fifteen numbered parts" loading="lazy">
-<img src="/images/projects/manualise-vacuum-steps.jpg" alt="Two drawings with arrows: putting in a new bag, and taking out the filter" loading="lazy">
+![Final drawing: overview of the vacuum cleaner with fourteen numbered parts](/images/projects/manualise-final-vacuum-parts.png)
+
+After that, each drawing shows one job, such as putting it together or cleaning a filter. The arrows show which way a part moves.
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-final-vacuum-assemble.png" alt="Final drawing B: arrows show how the hose, the tube and the floor brush fit together" loading="lazy">
+<img src="/images/projects/manualise-final-vacuum-filters.png" alt="Final drawings D and E: arrows show how to take out the two filters" loading="lazy">
 </div>
 
 ## The manuals
@@ -141,6 +145,7 @@ You can still find these manuals I made for Nedis online:
 - Action cams: [ACAM11BK](https://cdn.nedis.com/manuals/html/ACAM11BK/?locale=en-GB), [ACAM21BK](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB), [ACAM41BK](https://cdn.nedis.com/manuals/html/ACAM41BK/?locale=en-GB) and [ACAM61BK](https://cdn.nedis.com/manuals/html/ACAM61BK/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
 - [Bluetooth speaker](https://www.digitalija-shop.si/assets/manualnedisbluetooth-speaker.pdf) (PDF)
+- [Vacuum cleaner](https://cdn.nedis.com/datasheets/VCBG300BK_MAN_COMP_0919_web.PDF) (PDF)
 - [Wireless charger](https://cdn.nedis.com/manuals/html/WCHAQ5W2BK/?locale=en-GB)
 - [Ash cleaner](https://cdn.nedis.com/manuals/html/VCAC118BK/?locale=en-GB), a vacuum cleaner for fireplaces
 - [Industrial fan heater](https://cdn.nedis.com/manuals/html/HTIF30FYW/?locale=en-GB), together with a colleague
