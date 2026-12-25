@@ -5,9 +5,10 @@ summary: Volunteer design for my local soccer club, from match posters to the br
 cardSummary: Volunteer design for my local soccer club, with match posters, branding for the sponsor committee and surveys to improve the website.
 cover: /images/projects/sjz-cover.jpg
 hoverImage: /images/projects/sjz-cover-2.jpg
-groups: [Co-op]
+groups: [Solo]
 order: 8.5
 role: Volunteer designer
+team: Solo
 duration: Jun 2025 – present
 tools: Photoshop, ChatGPT, Canva
 tags: [Volunteering, Graphic Design, Branding]
