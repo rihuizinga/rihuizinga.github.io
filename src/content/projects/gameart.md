@@ -22,6 +22,16 @@ I made these images for events, leagues and packs.
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
 
+## Retro Leagues theme for OSM
+
+**In Retro Leagues, you play a football season from the past. I created the theme: torn paper, an old stadium and gold badges with the year.** The paper comes back inside every badge, so you can see that they belong together.
+
+<img src="/images/projects/gameart-retro-leagues.webp" width="2000" height="1515" style="height: auto" loading="lazy" alt="Overview of 55 Retro Leagues badges on torn gold paper and a dark stadium. Each badge has a flag, ball or trophy between torn paper edges and a plate with the year, from 1974 to 2024.">
+
+I used the same paper and stadium for the background in the game and the cards for the app stores.
+
+<img src="/images/projects/gameart-retro-screens.webp" width="2000" height="1554" style="height: auto" loading="lazy" alt="Top: the Retro Leagues background, a dark stadium between two edges of torn paper. Bottom: three store cards in different sizes with the England 19-20 badge and the word Retro.">
+
 ## World Cup jerseys for OSM
 
 **For the World Cup of 2022, I designed jerseys with the name and number on the back, so you know who the player is without a photo.** I also wanted the fonts of the real jerseys, because they look so cool and make each jersey easier to recognize. So I recreated them in Illustrator.
