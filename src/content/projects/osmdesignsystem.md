@@ -35,11 +35,13 @@ And seven text sizes in Saira Condensed, each in bold and a lighter version.
 
 ![Seven text sizes from 24 to 10 pixels, each in bold and a lighter version](/images/projects/osmdesignsystem-type.webp)
 
-## Names that say what it's for
+## Giving colours a role
 
-**A colour called "claim tile" tells you more than "yellow".** I looked at how Material Design names its colours, and used the same idea. The name says where you use it, so nobody has to guess which one is right.
+**"Yellow" tells you what a colour looks like, but not when to use it.** So I looked at how Material Design, Google's design system, handles this. There, a colour first gets a role, and the parts of the screen use that role instead of the colour itself.
 
-![Six gradients named after their use: logo, tile, claim tile, event, default button and Boss Coin button](/images/projects/osmdesignsystem-gradients.webp)
+I did the same for OSM. Yellow 500 is the colour, "primary title" is its role, and every normal tile uses that role for its title. If we want another colour for titles, we only change it in one place.
+
+![Three colours with their role and where you see them: yellow for the title of a tile, dark blue for the title when you can claim, and blue for the border of a tile](/images/projects/osmdesignsystem-names.webp)
 
 ## Small parts
 
@@ -73,5 +75,6 @@ I did the same for other screens. They all use the same tiles, with different im
 
 ## What I learned
 
-1. **Rebuilding real screens shows what's missing** A component can look finished on its own, until you put it in a screen with real text and images.
-2. **Good names save questions** If the name says where you use something, you don't have to explain it.
+1. **Name a colour after its role, not its place** My first gradients were named after the spot where I used them, like "header background" and "default tile background". Those two were exactly the same blue. With names like that, you need a new one for every new part, and if the blue changes, you have to remember all of them. In the second version it's just called "default", so you can use it anywhere.
+2. **Test components with real content** An empty tile almost always looks good. When I rebuilt the real screens, I saw how different the content is: "Tactics" is one short word, but "Earn free 50 Boss Coins per invited friend" needs two lines. Some tiles also need a timer, a progress bar or an event label, and a doctor without injured players should look inactive. You only find those things when you use real screens.
+3. **Small parts save the most work** The same progress bar is used for Match Preparation, Quick Match and Missions. Because it's one component, a change to the bar shows up in all of them. So it's worth getting the small parts right first, before you make the big ones.
