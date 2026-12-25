@@ -59,7 +59,7 @@ I rebuilt OSM as a clickable phone prototype in two days with Claude Code, using
 
 Colleagues now use the OSM base to work out new onboarding ideas and test them with users.
 
-The prototype can also help the OSM design system. I made the base for that system before I moved to FHC, and it is on hold for now. Because the prototype brings the assets from Figma and Google Drive together in one place, it is a practical starting point to continue and improve it.
+The prototype can also help the [OSM design system](/projects/osmdesignsystem/). I made the base for that system before I moved to FHC, and it is on hold for now. Because the prototype brings the assets from Figma and Google Drive together in one place, it is a practical starting point to continue and improve it.
 
 ## What I learned
 
