@@ -76,6 +76,21 @@ The kit comes as a zip and as a Claude Code plugin, so studios can install and u
 
 Most rounds take minutes. Every prototype opens full screen with its own icon, keeps clear of notches and rounded corners, and gets a new version on every push, so testers always see the latest build. Designers can ask for their own copy of a base, with its own link, and try an idea without getting in each other's way. Good ideas move back into the base.
 
+## Testing on a real phone
+
+<div class="proto">
+<div class="proto-text" data-reveal="up">
+<p>Claude can also show a prototype as an artifact, a page that you open with a link. But that isn't enough for testing on a phone, because it doesn't open full screen. That's why I publish the prototypes on GitHub Pages. We could do user tests for a feature this way too.</p>
+<p>There is one downside. To use the prototype full screen, you first have to add the website to your home screen as a web app. That can be a bit tricky if you've never done it before, so I made a screen with instructions. The steps change with your phone and browser.</p>
+<p>I'm still looking for a way to make this easier.</p>
+</div>
+<div class="proto-demo" data-reveal="up" style="--d:150ms">
+<div class="device portrait">
+<div class="screen"><img src="/images/prototypes/osm-install.webp" alt="Instruction screen on an iPhone: Install the OSM prototype, with four steps to add it to your home screen from Safari" loading="lazy"></div>
+</div>
+</div>
+</div>
+
 ## Impact
 
 Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this is now in development.
