@@ -593,9 +593,12 @@ button { font: inherit; color: inherit; }
 .hobby:hover div { transform: translateY(-6px) rotate(-3deg); }
 .hobby svg { width: 52px; height: 52px; color: var(--ink); }
 .hobby span { font-size: 12px; letter-spacing: .16em; font-weight: 600; text-transform: uppercase; color: var(--muted); text-align: center; max-width: 150px; line-height: 1.5; }
-.drawing { margin: 56px auto 0; max-width: 720px; }
-.drawing video { display: block; width: 100%; height: auto; aspect-ratio: 1090 / 768; border-radius: 12px; background: #0a86b5; }
-.drawing figcaption { margin-top: 14px; font-size: 16px; color: var(--muted); text-align: center; }
+.drawings { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 20px; max-width: 720px; margin: 56px auto 0; }
+.drawings figure { margin: 0; }
+.drawings .wide { grid-column: 1 / -1; }
+.drawings video { display: block; width: 100%; height: auto; border-radius: 12px; background: #fdfdfd; }
+.drawings figcaption { margin-top: 12px; font-size: 16px; color: var(--muted); text-align: center; }
+@media (max-width: 600px) { .drawings { grid-template-columns: 1fr; } }
 
 /* ==========================================================================
    Responsief
