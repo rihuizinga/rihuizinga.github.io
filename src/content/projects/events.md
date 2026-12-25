@@ -16,7 +16,7 @@ tags: [Visual Design, Game Art]
 
 **When players open OSM, an image often tells them what is new. They look at it for a moment, so it has to be clear straight away.**
 
-Here are some of the images I made between 2024 and 2025.
+Here are some of the images I made between 2022 and 2025.
 
 ## OSM misses you
 
@@ -66,4 +66,16 @@ You tap the button, you watch a video, and you get a new mission. The manager wi
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/events-reroll.jpg" alt="Three panels: a mission with a re-roll button, a manager with a video camera, and a new mission" loading="lazy">
+</div>
+
+## World Cup 2022: in form
+
+**During the World Cup I made a series of images about players who were in form, with a jersey for each player.**
+
+You see each jersey from the back, with the name and number, so you know who it is without a photo.
+
+<div class="posters" style="grid-template-columns: 1fr">
+<img src="/images/projects/events-wc-form-3.jpg" alt="Five In Form cards with the jerseys of Kimmich, Modric, Koulibaly, Rashford and Hakimi" loading="lazy">
+<img src="/images/projects/events-wc-form-1.jpg" alt="Five In Form cards with the jerseys of Courtois, Kane, Richarlison, Griezmann and Fernandes" loading="lazy">
+<img src="/images/projects/events-wc-form-6.jpg" alt="Five In Form cards with the jerseys of Ziyech, Konaté, Di María, Oršić and Álvarez" loading="lazy">
 </div>
