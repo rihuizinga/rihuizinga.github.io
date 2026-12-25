@@ -88,7 +88,8 @@ Several colleagues now prototype this way: they build social features on the FHC
 
 <div class="quotes">
 <figure><blockquote>“…she set up a Prototype creation kit with Figma and its asset library, so we can easily create wireframes.”</blockquote><figcaption>Colleague at Miniclip</figcaption></figure>
-<figure><blockquote>“Second this, it works really well! 🔥”</blockquote><figcaption>Another colleague, in reply</figcaption></figure>
+<figure><blockquote>“Second this, it works really well! 🔥”</blockquote><figcaption>Colleague on OSM, in reply</figcaption></figure>
+<figure class="wide"><blockquote>“You also helped a lot with the Claude setup of FHC with Figma, and things like that really help the product.”</blockquote><figcaption>Colleague on FHC</figcaption></figure>
 </div>
 
 ## What I learned

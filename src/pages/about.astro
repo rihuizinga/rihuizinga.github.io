@@ -12,6 +12,12 @@ const work = [
     { t: 'Final manual', d: 'I laid out the manuals in InDesign. Three examples for Nedis:', links: [{ text: 'Rice cooker', url: 'https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB' }, { text: 'Wildlife camera', url: 'https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB' }, { text: 'Action cam', url: 'https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB' }] },
   ] },
 ];
+// Letterlijke citaten uit feedback van collega's, zonder namen. Weggelaten tekst staat als […].
+const quotes = [
+  { q: 'She has that rare combination of the creative thinker on one side and the technical structured one on the other. This literally made her the bridge between those disciplines. I believe every team should have a Rachelle.', by: 'Colleague on OSM' },
+  { q: 'She’s always looking into ways to automate or simplify repetitive tasks. She has built multiple tools throughout the year to optimize our workflows. […] To me she is already a lead figure in embracing AI.', by: 'The same colleague, about my tools' },
+  { q: 'You’re proactive in your tasks and want to finish everything properly, from A to Z. […] Your UX skills on top of your art skills are very welcome and make you very all-round, which adds a lot to the team.', by: 'Colleague on FHC' },
+];
 const volunteer = [
   {
     name: 'vv SJZ', role: 'Local soccer club', date: '', icon: 'ball',
@@ -83,6 +89,16 @@ const hobbies = [
           )}
         </div>
       ))}
+    </div>
+  </section>
+  <div class="frame about-gap"></div>
+
+  <section class="frame about-block">
+    <div class="panel">
+      <h3 data-reveal="letters">What Colleagues Say</h3>
+      <div class="quotes quotes--about">
+        {quotes.map((c, i) => <figure data-reveal="up" style={`--d:${i * 120}ms`}><blockquote>“{c.q}”</blockquote><figcaption>{c.by}</figcaption></figure>)}
+      </div>
     </div>
   </section>
   <div class="frame about-gap"></div>
