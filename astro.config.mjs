@@ -12,6 +12,7 @@ export default defineConfig({
     '/projects/gyrocards': '/projects/wildtide',
     '/projects/mareasalvaje': '/projects/wildtide',
     '/projects/playerpacks': '/projects/gameart',
+    '/projects/fhckits': '/projects/gameart',
     '/projects/events': '/projects/gameart',
     '/projects/halloween': '/projects/gameart',
     '/projects/blender': '/projects/gameart',
