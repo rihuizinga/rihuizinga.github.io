@@ -7,7 +7,6 @@ cover: /images/projects/halloween-teaser.jpg
 groups: [OSM]
 order: 2.85
 role: Visual Design
-tools: Photoshop, AI
 team: OSM design and marketing team
 tags: [Visual Design, Game Art, AI]
 ---
@@ -60,11 +59,9 @@ A colleague also used my pack design to make a video with AI, to promote the pac
 <img src="/images/projects/halloween-rivals.jpg" alt="Halloween Rivals: two cartoon footballers with a skull and a bat on their shirts stare at each other over a carved pumpkin" loading="lazy">
 </div>
 
-I made this image mainly in Photoshop, with existing OSM characters and stock art from Shutterstock for the grass and the skull.
-
 For Mexico I made a separate version for Día de Muertos. Both images went to Google Play and the App Store in different sizes, to promote the event.
 
-For this one I used AI and existing OSM characters.
+I made the characters in both images with AI and existing OSM characters.
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/halloween-muertos.jpg" alt="Two cartoon footballers with painted skull faces play guitar in a stadium full of orange flowers" loading="lazy">
