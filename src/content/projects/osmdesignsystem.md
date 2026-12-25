@@ -103,7 +103,7 @@ That's when it was good that the design system was already there. The team could
 
 It showed me that a design system is never really finished. After you build it, someone has to look after it. I involved the team while I was making it, but that's not enough on its own. Working with components, variables and styles in Figma is a skill that takes time to learn, so handing over a design system also means making time for that.
 
-**I still believe this base is valuable.** We put a lot of thought into it and discussed it with the developers, so whoever continues doesn't have to start from zero. With the help of Claude, it will also be easier to pick up than before. The [OSM prototype](/projects/osmprototype/) I made later can help too, because it has all the assets in one place.
+**I still believe this base is valuable.** We put a lot of thought into it and discussed it with the developers, so whoever continues doesn't have to start from zero. The Android app also still has to move to Compose at some point, because Google [doesn't add new features to Views anymore](https://android-developers.googleblog.com/2026/05/android-ui-development-is-compose-first.html). Then a design system with clear components will be useful again. With the help of Claude, it will also be easier to pick up than before. The [OSM prototype](/projects/osmprototype/) I made later can help too, because it has all the assets in one place.
 
 ## What I learned
 
