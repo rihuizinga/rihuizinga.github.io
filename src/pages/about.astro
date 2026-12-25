@@ -51,6 +51,24 @@ const skills = [
   { t: 'Data & Validation', items: ['A/B Testing', 'Product Analytics', 'KPI Analysis'] },
 ];
 // Lijn-iconen (24x24, stroke). Pas de tekst aan om een hobby te hernoemen.
+// Foto's uit Türkiye: bestandsnaam, breedte, hoogte, alt-tekst. Volgorde loopt per kolom van boven naar beneden.
+const photos = [
+  ['me', 674, 1180, 'Me holding a Canon camera in front of my face, next to an old stone wall'],
+  ['jeep', 1200, 900, 'A yellow jeep on a winding road between big round rocks in warm evening light'],
+  ['balloon', 900, 1200, 'A hot air balloon full of people, floating just above the rooftops and rocks of Cappadocia'],
+  ['cat', 1200, 900, 'Close-up of a tabby cat with green eyes'],
+  ['school', 900, 1200, 'A red brick building with a Turkish flag, framed by green fig leaves'],
+  ['pinkcar', 757, 1200, 'A pink open car driving past, with a blue and yellow hot air balloon in the sky above it'],
+  ['castle', 900, 1200, 'A tall rock with old rooms carved into it, with small trees in front'],
+  ['peacock', 1200, 900, 'A street with colourful houses and a big painting of a peacock on a green wall'],
+  ['valley', 901, 1200, 'A white path that winds towards pointed orange rocks under a clear blue sky'],
+  ['fountain', 1200, 900, 'Water from a fountain splashing up in front of dark palm leaves'],
+  ['calligraphy', 900, 1200, 'A marble wall decoration with golden calligraphy on dark panels'],
+  ['quads', 900, 1200, 'A row of red quad bikes in front of a tall carved rock at sunset'],
+  ['sunlight', 1200, 900, 'Low golden sunlight shining through leaves'],
+  ['caves', 900, 1200, 'People walking on sandy paths below openings carved into the rock'],
+  ['rocks', 900, 1200, 'Smooth pink rocks behind green trees, under a bright blue sky'],
+];
 const hobbies = [
   ['Drawing', '<path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 0l.5.5a2.1 2.1 0 0 1 0 3L8.5 19 4 20z"/><path d="m14.5 6 3.5 3.5"/>'],
   ['Building apps & websites', '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="m9.5 8-2 2 2 2"/><path d="m14.5 8 2 2-2 2"/>'],
@@ -170,8 +188,13 @@ const hobbies = [
       </div>
       <figure class="travel">
         <img src="/images/misc/travel-world.svg" width="1200" height="560" loading="lazy" alt="World map with the 27 countries and regions I have been to in orange: Austria, Belgium, China, Croatia, Czechia, Denmark, France, Germany, Hong Kong, Hungary, Iceland, India, Ireland, Italy, Mexico, Morocco, the Netherlands, Norway, Poland, Portugal, Spain, Switzerland, Thailand, Türkiye, the United Kingdom, the United States and Vatican City" />
-        <img src="/images/misc/travel-europe.svg" width="800" height="780" loading="lazy" alt="The same map, zoomed in on Europe" />
         <figcaption>I love to travel. I've been to 27 countries and regions so far, and most of them are in Europe.</figcaption>
+      </figure>
+      <figure class="photos">
+        <div>
+          {photos.map(([n, w, h, alt]) => <img src={`/images/photography/turkiye-${n}.webp`} width={w} height={h} loading="lazy" alt={alt} />)}
+        </div>
+        <figcaption>Photos I took in Türkiye. Only the one of me with my camera was taken by a friend.</figcaption>
       </figure>
       <div class="drawings">
         <figure class="wide">
