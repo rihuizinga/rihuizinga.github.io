@@ -7,16 +7,16 @@ cover: /images/projects/fhckits-cover.jpg
 groups: [FHC]
 order: 2.75
 role: Visual Design
-tools: Photoshop
+tools: Photoshop, ChatGPT
 team: FHC design team, for feedback
-tags: [Visual Design, Game Art]
+tags: [Visual Design, Game Art, AI]
 ---
 
 ## One theme, one kit
 
 **Football Head Coach (FHC) is our American football game. I design player kits for it.** A kit is everything one theme needs: the card, the logo, the pack, small icons and the pages in the collection book.
 
-I made all the themes on this page myself. For the cards and packs, I could start from the Photoshop files of existing themes.
+I made all the themes on this page myself. For the cards and packs, I could start from the Photoshop files of existing themes. I used ChatGPT for the art, and Photoshop to tie it all together.
 
 ## Collision
 
