@@ -81,8 +81,8 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 <div class="proto">
 <div class="proto-text" data-reveal="up">
 <p>Claude can also show a prototype as an artifact, a page that you open with a link. But that isn't enough for testing on a phone, because it doesn't open full screen. That's why I publish the prototypes on GitHub Pages. This way, we could also use them for user tests.</p>
-<p>There is one downside. To use the prototype full screen, you first have to add the website to your home screen as a web app. That can be a bit tricky if you've never done it before, so I made a screen with instructions. The steps are different for each operating system and browser, which makes it a bit complex.</p>
-<p>It worked well enough for our user tests, but I'm still looking for a way to make this easier.</p>
+<p>There are two downsides. To use the prototype full screen, you first have to add the website to your home screen as a web app. That can be a bit tricky if you've never done it before, so I made a screen with instructions. The steps are different for each operating system and browser, which makes it a bit complex. The page also has to be public, so anyone with the link can open it.</p>
+<p>It worked well enough for our user tests, but I'm still looking for a way to make installing it easier.</p>
 </div>
 <div class="proto-demo" data-reveal="up" style="--d:150ms">
 <div class="device portrait">
