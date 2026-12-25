@@ -95,6 +95,12 @@ I did the same for other screens. They all use the same tiles, with different im
 
 That's when it was good that the design system was already there. The team could update the components more easily, instead of changing every screen one by one. They also had a good overview of all the tiles, states and styles, so it was clear what was there and what had to change.
 
+## Where it is now
+
+**The design system is on hold for now.** I moved to another game, Football Head Coach, and the OSM team decided not to continue with it at the moment.
+
+It showed me that a design system is never really finished. After you build it, someone still needs the time and the knowledge to look after it. Next time, I'd keep it as simple as possible from the start and involve more people early, so it doesn't depend on one or two of them.
+
 ## What I learned
 
 1. **Just start somewhere** You can get lost in naming conventions and token logic: which layers do you need, what belongs in the semantic layer, and what do you call everything? I read a lot about it, but at some point it's better to just start. Making an overview of what is already there helped me most. Once you see all the colours, texts and parts together, it's much easier to decide on names, and you can still change them later.
