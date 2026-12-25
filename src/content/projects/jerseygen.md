@@ -44,7 +44,7 @@ The colours, stripes, name and number stay. The badges, the creases and the back
 - **Batch Automation:** upload a ZIP with many reference images and let the tool work through them.
 - **Production Queue:** see what is being made.
 - **A choice of six AI models,** including one that supports transparent backgrounds.
-- **The right size for the game.** This came in a later update, because the first image models didn't have that option. Before that, I resized the jerseys by hand.
+- **The right size for the game:** this came in a later update, because the first image models didn't have that option. Before that, I resized the jerseys by hand.
 
 I built the tool with Claude Code, and a developer helped me with the hosting.
 

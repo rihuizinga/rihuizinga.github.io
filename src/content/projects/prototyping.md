@@ -94,10 +94,10 @@ Several colleagues now prototype this way: they build social features on the FHC
 
 ## What I learned
 
-1. **I'm the director, Claude is the engine.** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
-2. **Real assets only.** Screenshots are reference, never cut up as art. When assets are missing, the prototype says so instead of hiding it.
-3. **Always test on a real phone.** Some issues, like overlapping tiles, only showed on a device.
-4. **Build a base first.** Rebuilding the game's main screens once means every new idea starts in context, instead of from zero.
-5. **Build in layers.** First the flow and structure, then states and edge cases, then the visual design. Changes are cheapest at the bottom.
-6. **New skills along the way.** I learned to use tokens more efficiently, to build and publish pages with GitHub, and to create kits and plugins, and then onboard colleagues to do the same.
-7. **A visual makes the discussion easier.** Having something to click through helps everyone talk about the same thing.
+1. **I'm the director, Claude is the engine** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
+2. **Real assets only** Screenshots are reference, never cut up as art. When assets are missing, the prototype says so instead of hiding it.
+3. **Always test on a real phone** Some issues, like overlapping tiles, only showed on a device.
+4. **Build a base first** Rebuilding the game's main screens once means every new idea starts in context, instead of from zero.
+5. **Build in layers** First the flow and structure, then states and edge cases, then the visual design. Changes are cheapest at the bottom.
+6. **New skills along the way** I learned to use tokens more efficiently, to build and publish pages with GitHub, and to create kits and plugins, and then onboard colleagues to do the same.
+7. **A visual makes the discussion easier** Having something to click through helps everyone talk about the same thing.

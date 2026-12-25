@@ -47,10 +47,10 @@ These are my wireframes, made on top of screenshots of the website. The text is 
 
 ## Safe, but still clear
 
-1. **An envelope instead of a check mark.** The old flow used the same check mark twice. Now you see straight away that you have to open your email, and the check mark only comes when you are done.
-2. **The same message for everyone.** The website doesn't tell you if an email address has an account, because that is private. So the text has to help you without saying it. If you don't get an email, you can go to the help centre.
-3. **Rules you can see while you type.** Each rule gets a green check when your password meets it, and a meter shows how strong it is.
-4. **A link that stops working.** For safety, the link only works for a short time. A developer asked what you see when you are too late, so I added a screen that helps you to get a new one.
+1. **An envelope instead of a check mark** The old flow used the same check mark twice. Now you see straight away that you have to open your email, and the check mark only comes when you are done.
+2. **The same message for everyone** The website doesn't tell you if an email address has an account, because that is private. So the text has to help you without saying it. If you don't get an email, you can go to the help centre.
+3. **Rules you can see while you type** Each rule gets a green check when your password meets it, and a meter shows how strong it is.
+4. **A link that stops working** For safety, the link only works for a short time. A developer asked what you see when you are too late, so I added a screen that helps you to get a new one.
 
 ## What happened next
 

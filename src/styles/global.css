@@ -448,7 +448,7 @@ button { font: inherit; color: inherit; }
   counter-increment: n; position: relative; padding: 22px 24px 22px 78px; background: var(--bg-soft);
   border: 1px solid #e7e5de; border-radius: 6px; font-size: 17px; transition: transform .5s var(--ease), background .4s;
 }
-.prose ol li:hover { transform: translateX(6px); background: #efede6; }
+@media (hover: hover) { .prose ol li:hover { transform: translateX(6px); background: #efede6; } }
 .prose ol li::before {
   content: counter(n, decimal-leading-zero); position: absolute; left: 24px; top: 20px;
   font-family: var(--serif); font-size: 22px; color: var(--orange);
@@ -475,7 +475,7 @@ button { font: inherit; color: inherit; }
 .prose h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(28px, 2.6vw, 36px); color: #333; letter-spacing: -.03em; margin: 6px 0 4px; }
 .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 40px 0 10px; counter-reset: f; }
 .flow > div { position: relative; background: var(--bg-soft); border: 1px solid #e7e5de; border-radius: 6px; padding: 22px 18px 24px; display: grid; gap: 6px; align-content: start; transition: transform .5s var(--ease), background .4s; }
-.flow > div:hover { transform: translateY(-6px); background: var(--peach); }
+@media (hover: hover) { .flow > div:hover { transform: translateY(-6px); background: var(--peach); } }
 .flow > div:not(:last-child)::after { content: ''; position: absolute; right: -8px; top: 34px; width: 8px; height: 1px; background: var(--orange); }
 .flow b { font-family: var(--serif); font-weight: 400; color: var(--orange); font-size: 20px; }
 .flow strong { font-family: var(--serif); font-weight: 500; font-size: 18px; }

@@ -62,5 +62,5 @@ Tekst met **vetgedrukte woorden**.
 
 ## Lessons Learned
 
-1. **Titel van les één.** Uitleg.
-2. **Titel van les twee.** Uitleg.
+1. **Titel van les één** Uitleg.
+2. **Titel van les twee** Uitleg.

@@ -50,10 +50,10 @@ On a computer, move your mouse over a card or drag it. On a phone, spin around o
 
 <div class="proto-links full-link"><a class="btn" href="/demos/gyro-cards/" target="_blank" rel="noopener">Open the cards full screen <span>↗</span></a></div>
 
-- **Three layers per card.** The background sits at the back and is a bit bigger than the card, so it can slide the other way when you tilt. The character sits in front of it, and the name and numbers float on top.
-- **Every movement on its own axis.** Spinning around, like a pirouette, turns the cards left and right. Tilting the phone up or down tilts them up and down. Rolling it sideways does nothing. Both are measured against the phone itself, from how you held it when you tapped Allow, not against gravity. So it works the same sitting, standing or lying on your side in bed.
-- **Finger and mouse too.** You can always grab a card and turn it by hand. It springs back when you let go.
-- **Moving light.** A soft shine slides across the card with the tilt, which makes it feel like a shiny, printed card.
+- **Three layers per card:** the background sits at the back and is a bit bigger than the card, so it can slide the other way when you tilt. The character sits in front of it, and the name and numbers float on top.
+- **Every movement on its own axis:** spinning around, like a pirouette, turns the cards left and right. Tilting the phone up or down tilts them up and down. Rolling it sideways does nothing. Both are measured against the phone itself, from how you held it when you tapped Allow, not against gravity. So it works the same sitting, standing or lying on your side in bed.
+- **Finger and mouse too:** you can always grab a card and turn it by hand. It springs back when you let go.
+- **Moving light:** a soft shine slides across the card with the tilt, which makes it feel like a shiny, printed card.
 - **Gently moving when you do nothing,** so it is clear right away that the cards are 3D.
 
 ## All the cards and the UI kit
@@ -75,6 +75,6 @@ Every card can be upgraded five times with boosts and coins, and each upgrade ad
 I wrote the game with Claude Code and generated all the card art in ChatGPT: a character, a background and a name logo for every card, put together in layers so the cards feel 3D when they tilt. I host it on GitHub Pages.
 ## What I learned
 
-1. **ChatGPT draws, Claude directs.** I used ChatGPT as my art department and Claude as my builder and art director. Claude knew from the code which pictures were still missing, so it wrote the prompts for me: exact file names, sizes and backgrounds, in batches of 16 (the most I could upload at once). I pasted them into ChatGPT, dropped the zip back to Claude, and the new art was in the game minutes later. No renaming, no cropping, no guessing.
-2. **Depth is decided in the prompt, not in the code.** The 3D tilt only works because every card was generated as three separate pictures: a background, a character on a see-through background, and a name logo, each in its own contrasting colour. The code just moves them at different speeds. A single flat picture, or layers in the same colour, can't be fixed later with code.
-3. **When building is fast, my job becomes playtester and director.** Claude could build a feature in minutes and its own tests passed. But only playing on my own iPhone showed what really felt wrong: a result screen with too many choices, friend games that broke on mobile data, and getting lost after a match. The hard part was no longer building things, but noticing what feels off and saying it clearly.
+1. **ChatGPT draws, Claude directs** I used ChatGPT as my art department and Claude as my builder and art director. Claude knew from the code which pictures were still missing, so it wrote the prompts for me: exact file names, sizes and backgrounds, in batches of 16 (the most I could upload at once). I pasted them into ChatGPT, dropped the zip back to Claude, and the new art was in the game minutes later. No renaming, no cropping, no guessing.
+2. **Depth is decided in the prompt, not in the code** The 3D tilt only works because every card was generated as three separate pictures: a background, a character on a see-through background, and a name logo, each in its own contrasting colour. The code just moves them at different speeds. A single flat picture, or layers in the same colour, can't be fixed later with code.
+3. **When building is fast, my job becomes playtester and director** Claude could build a feature in minutes and its own tests passed. But only playing on my own iPhone showed what really felt wrong: a result screen with too many choices, friend games that broke on mobile data, and getting lost after a match. The hard part was no longer building things, but noticing what feels off and saying it clearly.

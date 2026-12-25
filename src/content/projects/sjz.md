@@ -90,9 +90,9 @@ I made the documents in Canva on purpose, so the other committee members can edi
 <img src="/images/projects/sjz-sponsor-letter.jpg" alt="Letter that confirms the sponsorship and lists what happens next, in Dutch" loading="lazy">
 </div>
 
-1. **Choose.** An overview compares the five packages side by side, with the extras in bold.
-2. **Sign.** A one-page agreement with the package choice, contact details and signatures.
-3. **Confirm.** A thank-you letter that sums up what the sponsor gets and which images the club needs from them.
+1. **Choose** An overview compares the five packages side by side, with the extras in bold.
+2. **Sign** A one-page agreement with the package choice, contact details and signatures.
+3. **Confirm** A thank-you letter that sums up what the sponsor gets and which images the club needs from them.
 
 Names, contact details and amounts are hidden here.
 

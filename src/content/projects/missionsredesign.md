@@ -99,6 +99,6 @@ After this, we made it even simpler: you only see the tile for the next day.
 
 ## What I learned
 
-1. **Showing options works better than discussing them.** With ten tiles next to each other, it was much easier for the team to say what worked and why.
-2. **Attention is limited.** Making the replace button clearer also made it too important. Moving it out of the tiles solved both problems.
-3. **Think about long languages early.** Greek texts are much longer than English ones, so a design that fits in English can still break. New translations need a character limit.
+1. **Showing options works better than discussing them** With ten tiles next to each other, it was much easier for the team to say what worked and why.
+2. **Attention is limited** Making the replace button clearer also made it too important. Moving it out of the tiles solved both problems.
+3. **Think about long languages early** Greek texts are much longer than English ones, so a design that fits in English can still break. New translations need a character limit.

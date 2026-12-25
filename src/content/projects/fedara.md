@@ -92,5 +92,5 @@ She also made an interactive house presentation for the studio's clients: see [C
 
 ## What I learned
 
-1. **Keep the story subtle.** For this project it was the right call that you don't really notice the letters. The logo had to look clean and make clear it's about houses, and since people come and go and partners change, it has to work for everyone, even if the company is sold one day. For the people behind it, the letters are a nice easter egg.
-2. **Anyone can build with the right guidance.** Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.
+1. **Keep the story subtle** For this project it was the right call that you don't really notice the letters. The logo had to look clean and make clear it's about houses, and since people come and go and partners change, it has to work for everyone, even if the company is sold one day. For the people behind it, the letters are a nice easter egg.
+2. **Anyone can build with the right guidance** Helping someone who isn't technical or a UX/UI designer build their own website and tools is easier than it sounds. If you show them how it works, they can do a lot themselves, especially when they already have plenty of files, images and ideas.

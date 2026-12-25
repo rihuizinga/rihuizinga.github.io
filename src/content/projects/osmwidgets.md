@@ -86,15 +86,15 @@ I built high-fidelity designs in Figma that the developers could reference in re
 
 ## What I learned
 
-1. **Focus enables speed.** A dedicated, distraction-free team can brainstorm, design, build, test and present a working prototype in just three days.
-2. **AI accelerates development.** Developers could use screenshots of the designs to quickly translate concepts into working widgets, although AI credit limits became a constraint during intensive use.
-3. **Figma enables scalable collaboration.** Real-time access to evolving designs and reusable components made parallel collaboration possible and demonstrated that a cross-platform Figma design system for OSM was both feasible and valuable.
-4. **Less is more on a small tile.** A widget has very little space, and adding more information quickly makes it look busy. Each widget needs one clear message.
-5. **Don't reinvent the wheel.** When another company already has a proven idea, like Duolingo's widgets, you can build on it and make it your own, for example with your own mascot, and get the same emotional impact.
+1. **Focus enables speed** A dedicated, distraction-free team can brainstorm, design, build, test and present a working prototype in just three days.
+2. **AI accelerates development** Developers could use screenshots of the designs to quickly translate concepts into working widgets, although AI credit limits became a constraint during intensive use.
+3. **Figma enables scalable collaboration** Real-time access to evolving designs and reusable components made parallel collaboration possible and demonstrated that a cross-platform Figma design system for OSM was both feasible and valuable.
+4. **Less is more on a small tile** A widget has very little space, and adding more information quickly makes it look busy. Each widget needs one clear message.
+5. **Don't reinvent the wheel** When another company already has a proven idea, like Duolingo's widgets, you can build on it and make it your own, for example with your own mascot, and get the same emotional impact.
 
 ## What I would do next
 
-1. **Prioritise the strongest concepts.** Select three widgets with the highest potential, such as **Daily Match, Daily Login and Timers**.
-2. **Design the adoption flow.** Introduce widgets to new players after their club commitment, while encouraging existing players through in-game promotion and rewards.
-3. **Polish for implementation.** Refine the selected widgets and ensure all relevant states, scenarios and edge cases are covered.
-4. **Build the OSM design system.** Use the component-based approach validated during the hackathon as a foundation for a scalable, cross-platform design system.
+1. **Prioritise the strongest concepts** Select three widgets with the highest potential, such as **Daily Match, Daily Login and Timers**.
+2. **Design the adoption flow** Introduce widgets to new players after their club commitment, while encouraging existing players through in-game promotion and rewards.
+3. **Polish for implementation** Refine the selected widgets and ensure all relevant states, scenarios and edge cases are covered.
+4. **Build the OSM design system** Use the component-based approach validated during the hackathon as a foundation for a scalable, cross-platform design system.

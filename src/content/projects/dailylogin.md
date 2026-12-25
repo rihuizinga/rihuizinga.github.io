@@ -95,15 +95,15 @@ This is the Figma prototype we used back then to test flows like this with playe
 
 ## What I learned
 
-1. **Align on structure before visual design.** Starting with wireframes and low-fidelity prototypes would have helped us align on layout and information hierarchy earlier, reducing unnecessary high-fidelity iterations.
-2. **Impact isn’t always immediate.** The initial impact was smaller than we hoped, but Daily Login created a **flexible, future-proof system**. Reward tracks can be updated, segmented and A/B tested without redesigning the feature, giving us a foundation to continuously experiment and improve its impact.
-3. **Show a feature at the right moment.** Retention improved mainly for players who were already active: **the group that logs in every day grew by 8%**. We first showed Daily Login to new players too, but it had no measurable impact on them, so we later removed it there. We think it becomes relevant once players know the game.
-4. **More Shop traffic ≠ more revenue.** Daily Login increased **Shop visits by 20%**, but this didn't translate into higher IAP. Moving an intermediate funnel metric doesn't necessarily move the business outcome behind it.
-5. **Craft can make a difference.** The fire I animated myself was a success. I tried different fire styles until I found one that worked well in the game, drew it frame by frame and brought it into Illustrator before exporting, which gave me more control over the colour and glow so it matched the game's look.
-6. **Ambitious UI has a cost.** The arrow-shaped tiles and the animations with colours, scaling and moving tiles were complex for developers to build. They led to many bugs and extra design checks, so next time I'd weigh each effect against the build effort earlier.
+1. **Align on structure before visual design** Starting with wireframes and low-fidelity prototypes would have helped us align on layout and information hierarchy earlier, reducing unnecessary high-fidelity iterations.
+2. **Impact isn’t always immediate** The initial impact was smaller than we hoped, but Daily Login created a **flexible, future-proof system**. Reward tracks can be updated, segmented and A/B tested without redesigning the feature, giving us a foundation to continuously experiment and improve its impact.
+3. **Show a feature at the right moment** Retention improved mainly for players who were already active: **the group that logs in every day grew by 8%**. We first showed Daily Login to new players too, but it had no measurable impact on them, so we later removed it there. We think it becomes relevant once players know the game.
+4. **More Shop traffic ≠ more revenue** Daily Login increased **Shop visits by 20%**, but this didn't translate into higher IAP. Moving an intermediate funnel metric doesn't necessarily move the business outcome behind it.
+5. **Craft can make a difference** The fire I animated myself was a success. I tried different fire styles until I found one that worked well in the game, drew it frame by frame and brought it into Illustrator before exporting, which gave me more control over the colour and glow so it matched the game's look.
+6. **Ambitious UI has a cost** The arrow-shaped tiles and the animations with colours, scaling and moving tiles were complex for developers to build. They led to many bugs and extra design checks, so next time I'd weigh each effect against the build effort earlier.
 
 ## Next Steps
 
-1. **Improve visibility & claiming.** Test clearer **FREE states, stronger in-game reminders and optimised push notifications** to reduce forgotten or missed rewards.
-2. **Strengthen Team Boost communication.** Make the gameplay benefit more explicit and test whether better understanding increases its perceived value and motivation.
-3. **Experiment with reward tracks.** Use the flexible system to **A/B test different rewards, milestones and tracks for different player segments**, finding what motivates less-engaged users to build a daily habit.
+1. **Improve visibility & claiming** Test clearer **FREE states, stronger in-game reminders and optimised push notifications** to reduce forgotten or missed rewards.
+2. **Strengthen Team Boost communication** Make the gameplay benefit more explicit and test whether better understanding increases its perceived value and motivation.
+3. **Experiment with reward tracks** Use the flexible system to **A/B test different rewards, milestones and tracks for different player segments**, finding what motivates less-engaged users to build a daily habit.
