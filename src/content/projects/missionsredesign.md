@@ -3,7 +3,7 @@ title: Helping Players Catch Up on Missions
 shortTitle: Missions Redesign
 summary: Players who missed a day of Missions in OSM got stuck and gave up. I redesigned the screen so they can catch up, and improved it step by step with feedback from the team.
 cardSummary: Players who missed a day got stuck. I redesigned Missions so they can catch up, in several rounds of feedback.
-cover: /images/projects/missionsredesign-cover.jpg
+cover: /images/projects/missionsredesign-cover-2.jpg
 hoverImage: /images/projects/missionsredesign-v1.jpg
 groups: [OSM]
 order: 0.2

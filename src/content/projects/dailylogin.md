@@ -3,7 +3,7 @@ title: Daily Login Feature for OSM
 shortTitle: Daily Login Feature
 summary: A new flexible reward system that motivates users to come back daily and make long-term login commitments
 cardSummary: Daily Login reimagines OSM’s existing daily reward as a more engaging and flexible reward system designed to build daily habits and improve retention.
-cover: /images/projects/dailylogin-cover.png
+cover: /images/projects/dailylogin-cover-2.jpg
 hoverImage: /images/projects/dailylogin-screen-1.png
 groups: [OSM]
 order: 0.4
