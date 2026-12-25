@@ -198,7 +198,7 @@ button { font: inherit; color: inherit; }
 }
 @keyframes glow { to { transform: translateX(-120px) } }
 .hero__photo { position: relative; overflow: hidden; background: #ddd; }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 0 18%; }
+.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 18%; }
 .hero__stats { display: grid; grid-template-rows: repeat(3, 1fr); border-left: 1px solid var(--line); }
 .stat { display: grid; place-content: center; text-align: center; border-bottom: 1px solid var(--line); position: relative; overflow: hidden; }
 .stat:last-child { border-bottom: 0; }
@@ -219,20 +219,12 @@ button { font: inherit; color: inherit; }
 .skills-band .item::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #18c23a; box-shadow: 0 0 0 3px rgba(24, 194, 58, .18); }
 
 /* ---------- How I work ---------- */
-.how { padding: 90px 0 130px; overflow: hidden; }
-.how__head { display: flex; justify-content: space-between; gap: 40px; position: relative; }
-.how__shapes { position: relative; width: 420px; height: 240px; flex: none; }
 .shape { position: absolute; width: 150px; aspect-ratio: 1; border: 1px solid rgba(234, 108, 17, .45); padding: 4px; will-change: transform; }
 .shape img { width: 100%; height: 100%; object-fit: contain; animation: float 7s ease-in-out infinite; }
 .shape--a { left: 30px; top: 10px; transform: rotate(4deg); }
 .shape--b { left: 190px; top: 8px; width: 190px; transform: rotate(-20deg); }
 .shape--b img { animation-duration: 9s; animation-delay: -2s; }
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(0) } 50% { transform: translateY(-10px) rotate(6deg) } }
-.how__grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 110px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.how__card { padding: 32px 32px 64px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-height: 322px; transition: background .4s; }
-.how__card:hover { background: rgba(255, 255, 255, .6); }
-.how__card h3 { font-size: 25px; margin-top: 44px; letter-spacing: -.02em; }
-.how__card p { color: var(--muted); margin-top: 10px; font-size: 16.5px; line-height: 1.45; }
 .icon-box {
   width: 64px; height: 64px; display: grid; place-items: center; position: relative; color: #1b2a55;
   background: rgba(255, 255, 255, .5);
@@ -245,10 +237,6 @@ button { font: inherit; color: inherit; }
 .icon-box::after { top: 0; right: 0; border-left: 0; border-bottom: 0; }
 .icon-box > i::before { bottom: 0; left: 0; border-right: 0; border-top: 0; }
 .icon-box > i::after { bottom: 0; right: 0; border-left: 0; border-top: 0; }
-.how__card:hover .icon-box::before { transform: translate(-4px, -4px); }
-.how__card:hover .icon-box::after { transform: translate(4px, -4px); }
-.how__card:hover .icon-box > i::before { transform: translate(-4px, 4px); }
-.how__card:hover .icon-box > i::after { transform: translate(4px, 4px); }
 
 /* ---------- Selected works (gestapelde kaarten) ---------- */
 .works { padding: 60px 0 120px; }
@@ -622,7 +610,7 @@ button { font: inherit; color: inherit; }
   .hero { grid-template-columns: 1fr 1fr; max-height: none; }
   .hero__stats { grid-column: 1 / -1; grid-template-rows: none; grid-template-columns: repeat(3, 1fr); border-left: 0; border-top: 1px solid var(--line); }
   .stat { padding: 30px 0; border-bottom: 0; border-right: 1px solid var(--line); }
-  .how__grid, .tools__grid { grid-template-columns: 1fr 1fr; }
+  .tools__grid { grid-template-columns: 1fr 1fr; }
   .tools__head { grid-template-columns: 1fr; }
   .bento { grid-template-columns: 1fr 1fr; grid-template-rows: none; }
   .b-photo { grid-row: auto; aspect-ratio: 1; }
@@ -646,13 +634,9 @@ button { font: inherit; color: inherit; }
   .stat .num { font-size: 32px; }
   .stat .lbl { font-size: 10px; }
   .skills-band .item { font-size: 22px; }
-  .how { padding: 60px 0 80px; }
-  .how__head { flex-direction: column; }
-  .how__shapes { width: 100%; height: 200px; transform: scale(.8); transform-origin: left top; }
-  .how__grid, .tools__grid, .cards, .stats, .impact { grid-template-columns: 1fr; }
+  .tools__grid, .cards, .stats, .impact { grid-template-columns: 1fr; }
   .banner h1 { padding-left: 24px; }
   .banner .torus { width: 340px; right: -120px; }
-  .how__grid { margin-top: 30px; }
   .stack__item { position: relative; top: 0; height: auto; padding: 20px 0; }
   .stack__item + .stack__item { margin-top: 30px; }
   .work-card { grid-template-columns: 1fr; gap: 16px; }

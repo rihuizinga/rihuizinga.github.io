@@ -17,24 +17,6 @@ const words = [
   { word: 'Scale', color: '#00a825' },
 ];
 
-const how = [
-  { t: 'Product Thinking', d: 'I turn complex problems into clear product opportunities, balancing user needs, business goals and technical constraints.', icon: 'brain' },
-  { t: 'UX & Interaction Design', d: 'I structure complex flows and information into intuitive experiences, from early concepts and wireframes to detailed interactions.', icon: 'phone' },
-  { t: 'Research & Validation', d: 'I incorporate user research, usability testing, competitor insights, A/B testing and product data to understand problems and validate decisions.', icon: 'chart' },
-  { t: 'UI & Prototyping', d: 'I translate concepts into polished interfaces and interactive prototypes that make ideas tangible and easy to evaluate.', icon: 'cursor' },
-  { t: 'Tools & Automation', d: 'I look beyond the product itself, using AI to write scripts and automate repetitive work and help teams work more efficiently.', icon: 'bolt' },
-  { t: 'Design Systems', d: 'I create reusable components and tokens that improve consistency across platforms and make designs easy to scale.', icon: 'grid' },
-];
-
-const icons: Record<string, string> = {
-  brain: '<path d="M9 4.5a3 3 0 0 0-3 3 3 3 0 0 0-1.5 5.6A3 3 0 0 0 9 17.5V4.5zM15 4.5a3 3 0 0 1 3 3 3 3 0 0 1 1.5 5.6 3 3 0 0 1-4.5 4.4V4.5zM9 4.5a3 3 0 0 1 6 0M9 17.5a3 3 0 0 0 6 0M6 10h3M15 10h3M12 8v8"/>',
-  phone: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 6h4M11 18h2"/>',
-  chart: '<rect x="4" y="4" width="16" height="12" rx="1"/><path d="M9 13v-3M12 13V8M15 13v-5M8 20l2-4M16 20l-2-4M12 4V2"/>',
-  cursor: '<path d="M5 3l14 7-6 2-2 6z"/><path d="M13 12l5 5"/>',
-  bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
-  grid: '<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><circle cx="16.5" cy="16.5" r="3.5"/>',
-};
-
 const toolIcons = [
   ['illustrator.png', 'Adobe Photoshop'], ['figma.png', 'Figma'], ['claude.png', 'Claude Code'], ['chatgpt.png', 'ChatGPT'], ['usertesting.svg', 'UserTesting'],
   ['photoshop.webp', 'Adobe Illustrator'], ['after-effects.png', 'After Effects'], ['blender.svg', 'Blender'],
@@ -77,33 +59,8 @@ const steps = ['Research', 'Design', 'Ship', 'Measure', 'Iterate'];
     </div>
   </section>
 
-  <!-- HOW I WORK -->
-  <section class="frame section how" style="border-top:1px solid var(--line)">
-    <div class="inner">
-      <div class="how__head">
-        <div>
-          <div class="kicker" data-reveal="letters">How I Work</div>
-          <h2 class="h-lg" data-reveal="letters" style="margin-top:6px">From complex problems to thoughtful products.</h2>
-        </div>
-        <div class="how__shapes" aria-hidden="true">
-          <div class="shape shape--a" data-parallax="-0.12" data-rotate="4"><img src="/images/misc/shape-cubes.png" alt="" /></div>
-          <div class="shape shape--b" data-parallax="-0.2" data-rotate="-20"><img src="/images/misc/shape-star.png" alt="" /></div>
-        </div>
-      </div>
-      <div class="how__grid">
-        {how.map((h, i) => (
-          <div class="how__card" data-reveal="up" style={`--d:${(i % 3) * 120}ms`}>
-            <div class="icon-box"><i></i><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" set:html={icons[h.icon]} /></div>
-            <h3>{h.t}</h3>
-            <p>{h.d}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
   <!-- SELECTED WORKS -->
-  <section class="frame section works">
+  <section class="frame section works" style="border-top:1px solid var(--line)">
     <div class="works__head">
       <div class="kicker" data-reveal="letters">Portfolio</div>
       <h2 class="h-lg" data-reveal="letters">Selected Works</h2>
