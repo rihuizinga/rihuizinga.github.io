@@ -32,6 +32,10 @@ I used the same paper and stadium for the background in the game and the cards f
 
 <img src="/images/projects/gameart-retro-screens.webp" width="2000" height="1554" style="height: auto" loading="lazy" alt="Top: the Retro Leagues background, a dark stadium between two edges of torn paper. Bottom: three store cards in different sizes with the England 19-20 badge and the word Retro.">
 
+I also made the popups that tell players which Retro Leagues they can play.
+
+<img src="/images/projects/gameart-retro-popups.webp" width="2000" height="463" style="height: auto" loading="lazy" alt="Three Retro Leagues popups. Left: England 19/20, with torn paper above a stadium. Middle: six new leagues between torn paper edges. Right: six World leagues with a golden trophy.">
+
 ## World Cup jerseys for OSM
 
 **For the World Cup of 2022, I designed jerseys with the name and number on the back, so you know who the player is without a photo.** I also wanted the fonts of the real jerseys, because they look so cool and make each jersey easier to recognize. So I recreated them in Illustrator.
