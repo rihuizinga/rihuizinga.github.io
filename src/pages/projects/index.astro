@@ -7,9 +7,10 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
 const inGroup = (id: string) => projects.filter((p) => p.data.groups.includes(id));
 // Twee tabs met elk twee groepen; `groups` in elk .md-bestand verwijst naar `group`.
 const tabs = [
-  { id: 'main-quest', name: 'Main Quest', text: 'My work as a product designer at Miniclip.', parts: [
+  { id: 'main-quest', name: 'Main Quest', text: 'My work as a product designer at Miniclip, and my job before that.', parts: [
     { group: 'FHC', id: 'fhc', name: 'FHC', text: 'Current level: Football Head Coach, the game I work on now.' },
     { group: 'OSM', id: 'osm', name: 'OSM', text: 'Level cleared: Online Soccer Manager, my first four years as a designer.' },
+    { group: 'Manualise', id: 'manualise', name: 'Manualise', text: 'Earlier level: Manualise, where I wrote and illustrated product manuals.' },
   ] },
   { id: 'side-quests', name: 'Side Quests', text: "What I've made and helped with in my own time.", parts: [
     { group: 'Solo', id: 'solo', name: 'Solo', text: 'My own apps and games, and volunteer design for my local soccer club.' },
