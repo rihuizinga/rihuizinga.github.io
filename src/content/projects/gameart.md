@@ -18,7 +18,7 @@ tags: [Visual Design, Game Art, 3D, AI]
 
 I made these images for events, new features, packs and the shop.
 
-<img src="/images/projects/gameart-popups.webp" width="2000" height="2175" style="height: auto" alt="Fifteen images for OSM: Super Showdown Weekend, Halloween Rivals, National Pride Pack, Extraordinary Scout, Team of the Month, Día de los Muertos, a Boss Coins offer, Scary Switchers, Champions Cup Winners, Training Madness, Retro Leagues, World Cup jerseys, Transfer Deadline Day, Historical Champions and Re-roll your daily missions.">
+<img src="/images/projects/gameart-popups-2.webp" width="2000" height="2807" style="height: auto" alt="Fifteen images for OSM: Super Showdown Weekend, Halloween Rivals, National Pride Pack, Extraordinary Scout, Team of the Month, Día de los Muertos, a Boss Coins offer, Scary Switchers, Champions Cup Winners, Training Madness, Retro Leagues, World Cup jerseys, Transfer Deadline Day, Historical Champions and Re-roll your daily missions.">
 
 I made the characters for Halloween Rivals and Día de los Muertos with AI and existing OSM characters. A colleague designed the packs in the National Pride image, and another made the Scary Switchers monster with AI.
 
@@ -38,7 +38,7 @@ I made the art for Transfer Stars with Midjourney and finished it in Photoshop. 
 
 **I also make 3D art for OSM.** I modelled the Boss Coins and tried different materials and light on a diamond. I designed the jerseys as textures on an existing player model. The last image is a study, to learn how to make hair with particles.
 
-<img src="/images/projects/gameart-3d.webp" width="2000" height="1291" style="height: auto" loading="lazy" alt="Four 3D images: stacks of yellow Boss Coins, four football players in different jerseys, four versions of a diamond, and a football player with curly hair and a beard">
+<img src="/images/projects/gameart-3d-2.webp" width="2000" height="1578" style="height: auto" loading="lazy" alt="Four 3D images: stacks of yellow Boss Coins, four football players in different jerseys, four versions of a diamond, and a football player with curly hair and a beard">
 
 ## Player kits for FHC
 

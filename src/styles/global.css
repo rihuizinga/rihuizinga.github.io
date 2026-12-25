@@ -658,7 +658,9 @@ button { font: inherit; color: inherit; }
   .footer nav { padding: 40px 24px 0; order: 3; }
   .case-head .t { padding: 48px 24px; }
   .case-meta { grid-template-columns: 1fr; padding: 32px 24px; }
-  .case-hero { height: 50vh; }
+  /* Op telefoon: de hele cover tonen, zonder uitsnede of parallax */
+  .case-hero { height: auto; }
+  .case-hero img { display: block; height: auto; transform: none !important; }
   .about-card { grid-template-columns: 112px 1fr; height: auto; min-height: 220px; width: calc(100% - 40px); }
   .about-card .t { padding: 22px 16px; }
   .about-card .hello { font-size: 16px; }
