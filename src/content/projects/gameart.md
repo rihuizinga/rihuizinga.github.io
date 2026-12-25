@@ -38,9 +38,20 @@ I also made the popups that tell players which Retro Leagues they can play.
 
 ## World Cup jerseys for OSM
 
-**For the World Cup of 2022, I designed jerseys with the name and number on the back, so you know who the player is without a photo.** I also wanted the fonts of the real jerseys, because they look so cool and make each jersey easier to recognize. So I recreated them in Illustrator.
+**For the World Cup of 2022, I designed jerseys with the name and number on the back, so you know who the player is without a photo.** I also wanted the numbers to look like the ones on the real jerseys, because those fonts look so cool and make each jersey easier to recognize. So I recreated them in Illustrator.
 
-<img src="/images/projects/gameart-jerseys-1.webp" width="2000" height="1025" style="height: auto" loading="lazy" alt="Eight World Cup jerseys from the back, each with its own number font: Modric 10, Kane 9, Richarlison 9, Di María 11, Griezmann 7, Koulibaly 3, Rodrigo 16 and Sergej 20.">
+Left is the real shirt, right is mine.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 16px; margin: 28px 0">
+<img src="/images/projects/gameart-jersey-modric.webp" width="1000" height="500" loading="lazy" alt="Modric 10, Croatia: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-kane.webp" width="1000" height="500" loading="lazy" alt="Kane 9, England: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-richarlison.webp" width="1000" height="500" loading="lazy" alt="Richarlison 9, Brazil: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-di-maria.webp" width="1000" height="500" loading="lazy" alt="Di María 11, Argentina: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-griezmann.webp" width="1000" height="500" loading="lazy" alt="Griezmann 7, France: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-koulibaly.webp" width="1000" height="500" loading="lazy" alt="Koulibaly 3, Senegal: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-rodrigo.webp" width="1000" height="500" loading="lazy" alt="Rodrigo 16, Spain: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+<img src="/images/projects/gameart-jersey-sergej.webp" width="1000" height="500" loading="lazy" alt="Sergej 20, Serbia: the real shirt from the back, next to my jersey with the same number" style="height: auto; margin: 0; border-radius: 12px">
+</div>
 
 I used the jerseys in five inbox images that showed which players were in form.
 
