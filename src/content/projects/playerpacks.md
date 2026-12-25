@@ -7,7 +7,7 @@ cover: /images/projects/playerpacks-cover-2.jpg
 groups: [OSM]
 order: 2.8
 role: Visual Design
-tools: Photoshop
+tools: Photoshop, Midjourney
 team: OSM design team, for feedback
 tags: [Visual Design, Game Art]
 ---
@@ -20,7 +20,7 @@ The shape of the packs and cards already existed. For each theme, I designed the
 
 ## Transfer Stars
 
-**A pack with footballers who made an interesting transfer that summer.** The arrows stand for players moving between clubs. They are on the pack and come back on the cards.
+**A pack with footballers who made an interesting transfer that summer.** The arrows stand for players moving between clubs. They are on the pack and come back on the cards. I made the art with Midjourney and finished it in Photoshop.
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/packs-transfer-stars.webp" alt="Three green Transfer Stars Packs: one without a rating, one with 85+ and one with 94+" loading="lazy">
