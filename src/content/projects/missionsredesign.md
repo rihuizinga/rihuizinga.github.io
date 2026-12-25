@@ -73,7 +73,7 @@ I also tried violet tiles, to make the blue button stand out more. It made the s
 
 ## Try the prototype
 
-**I made a prototype in Figma, so the team could feel how it works.** Claim the yellow reward and the yellow mission, and then tap Replace to choose a mission you want to swap.
+**I made a prototype in Figma, so the team could feel how it works.** Claim the yellow reward and the yellow mission, and then tap Replace at the top to see which missions you can swap. The swap itself isn't in the prototype, so tap Cancel to go back.
 
 <div class="embed" data-embed="https://embed.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7855-30202&scaling=contain&content-scaling=fixed&starting-point-node-id=7855%3A30202&page-id=7728%3A4333&embed-host=share" data-title="Missions redesign prototype in Figma">
 <a class="embed-poster" href="https://www.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7855-30202&starting-point-node-id=7855%3A30202&page-id=7728%3A4333&scaling=contain&content-scaling=fixed" target="_blank" rel="noopener"><img src="/images/projects/missionsredesign-final.jpg" alt="The Missions redesign prototype" loading="lazy"><span>Play the prototype in Figma ↗</span></a>
