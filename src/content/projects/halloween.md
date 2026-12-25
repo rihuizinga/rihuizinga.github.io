@@ -61,7 +61,7 @@ A colleague also used my pack design to make a video with AI, to promote the pac
 
 For Mexico I made a separate version for Día de Muertos. Both images went to Google Play and the App Store in different sizes, to promote the event.
 
-I made the characters in both images with AI and existing OSM characters.
+I made the characters in both images with AI and existing OSM characters. Back then, I was the only one in the team who used AI for this.
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/halloween-muertos.jpg" alt="Two cartoon footballers with painted skull faces play guitar in a stadium full of orange flowers" loading="lazy">
