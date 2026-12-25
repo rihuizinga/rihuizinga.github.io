@@ -703,7 +703,12 @@ button { font: inherit; color: inherit; }
 .quotes--about { grid-template-columns: 1fr 1fr; margin: 0; }
 .quotes--about figure:first-child { grid-column: 1 / -1; }
 .quotes--about figure:first-child blockquote { font-size: 24px; }
-@media (max-width: 760px) { .quotes { grid-template-columns: 1fr; } .quotes--about figure:first-child blockquote { font-size: 20px; } }
+@media (max-width: 760px) { .quotes { grid-template-columns: 1fr; }
+  /* Op telefoon veeg je door de citaten, anders wordt de pagina te lang */
+  .quotes--about { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .quotes--about figure { flex: 0 0 88%; scroll-snap-align: start; padding: 20px; }
+  .quotes--about figure blockquote, .quotes--about figure:first-child blockquote { font-size: 17px; }
+}
 .logo-row { display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: center; margin: 32px 0 40px; }
 .prose .logo-row img { margin: 0; }
 @media (max-width: 760px) { .logo-row { grid-template-columns: 1fr; gap: 16px; } .prose .logo-row img { width: 200px; margin: 0 auto; } }

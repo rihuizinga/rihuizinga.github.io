@@ -12,11 +12,15 @@ const work = [
     { t: 'Final manual', d: 'I laid out the manuals in InDesign. Three examples for Nedis:', links: [{ text: 'Rice cooker', url: 'https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB' }, { text: 'Wildlife camera', url: 'https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB' }, { text: 'Action cam', url: 'https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB' }] },
   ] },
 ];
-// Letterlijke citaten uit feedback van collega's, zonder namen. Weggelaten tekst staat als […].
+// Letterlijke citaten uit feedback van collega's, zonder namen. Weggelaten tekst staat als […]; vertaalde citaten zijn zo gemarkeerd.
 const quotes = [
   { q: 'She has that rare combination of the creative thinker on one side and the technical structured one on the other. This literally made her the bridge between those disciplines. I believe every team should have a Rachelle.', by: 'Colleague on OSM' },
   { q: 'She’s always looking into ways to automate or simplify repetitive tasks. She has built multiple tools throughout the year to optimize our workflows. […] To me she is already a lead figure in embracing AI.', by: 'The same colleague, about my tools' },
   { q: 'You’re proactive in your tasks and want to finish everything properly, from A to Z. […] Your UX skills on top of your art skills are very welcome and make you very all-round, which adds a lot to the team.', by: 'Colleague on FHC' },
+  { q: 'She pushes us devs to always go a step further. ‘Can’t you do it like this?’ ‘Why not?’ ‘What can I do to make it happen?’ All these questions, and especially the last one (!), are what sets Rachelle apart, if you ask me.', by: 'Developer on OSM, translated from Dutch' },
+  { q: 'When I say that something in the design isn’t possible or may take longer, she immediately comes up with an alternative. […] I’ve also seen her look for solutions on her own several times, by going through the Android documentation or even sending me code.', by: 'Another developer on OSM, translated from Dutch' },
+  { q: 'She knows what she wants and can push back on decisions when necessary, always backing it up with arguments. She’s also someone who can defend the user needs.', by: 'Colleague on OSM' },
+  { q: 'Her intelligence always questions what but most importantly why she makes choices. Never is a solution found without having a proper conceptual foundation.', by: 'Colleague on OSM' },
 ];
 const volunteer = [
   {
@@ -96,8 +100,8 @@ const hobbies = [
   <section class="frame about-block">
     <div class="panel">
       <h3 data-reveal="letters">What Colleagues Say</h3>
-      <div class="quotes quotes--about">
-        {quotes.map((c, i) => <figure data-reveal="up" style={`--d:${i * 120}ms`}><blockquote>“{c.q}”</blockquote><figcaption>{c.by}</figcaption></figure>)}
+      <div class="quotes quotes--about" tabindex="0" role="group" aria-label="Quotes from colleagues">
+        {quotes.map((c) => <figure><blockquote>“{c.q}”</blockquote><figcaption>{c.by}</figcaption></figure>)}
       </div>
     </div>
   </section>
