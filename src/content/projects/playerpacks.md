@@ -1,7 +1,7 @@
 ---
 title: Player Packs for OSM
 shortTitle: Player Packs
-summary: The Diamond Pack and the Elite Pack for Online Soccer Manager, as an experiment with drawing, Procreate and Blender. Plus the versions that went live.
+summary: The Diamond Pack and the Elite Pack for Online Soccer Manager, as an experiment with drawing, Procreate and Blender. Plus the versions that went live, and the Missions Pack.
 cardSummary: The Diamond Pack and the Elite Pack, from concept to the versions that went live.
 cover: /images/projects/playerpacks-cover.jpg
 groups: [OSM]
@@ -63,3 +63,17 @@ The name is in the same place and in the same style as on the Diamond Pack, so t
 </div>
 
 These are the standard packs in the shop, and special promo packs should look more exclusive. If the standard packs already look very valuable, there is little room left to go bigger.
+
+## The Missions Pack
+
+**Players earn this pack by completing missions, so the theme is a target.**
+
+I also made a concept for matching player cards, with the same target in the background.
+
+<div class="posters" style="grid-template-columns: 1fr">
+<img src="/images/projects/playerpacks-missions.jpg" alt="My first Missions Pack in pink and purple, with a red and white target, next to matching player cards in three sizes" loading="lazy">
+</div>
+
+The pink looked too much like our Champions League pack, and too special for a pack you earn with missions. So I made the final version calmer and blue.
+
+<img src="/images/projects/playerpacks-missions-final.jpg" alt="The final Missions Pack in blue, with the same target" loading="lazy" style="display:block;width:100%;max-width:300px;margin:40px auto;border-radius:12px">
