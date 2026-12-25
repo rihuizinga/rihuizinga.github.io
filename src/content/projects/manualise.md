@@ -23,7 +23,7 @@ ribbonColor: green
 
 It was a three-month job, and I learned the whole process faster than they expected.
 
-This page shows how I worked, step by step. Most photos are from two of the wildlife cameras.
+This page shows how I worked, step by step. Most examples are from two of the wildlife cameras.
 
 ## Trying it out and measuring it
 
@@ -58,45 +58,13 @@ In the final manual the front of the camera has the right shapes, in the right p
 **An illustration only shows what you need for that step.** I used SolidWorks Composer to choose the angle, open the camera and add arrows. Then I finished the drawings in Illustrator.
 
 <div class="posters posters--wide">
-<img src="/images/projects/manualise-steps.jpg" alt="Four line drawings on my screen: the camera open, with the battery cover off, with batteries, and closed again" loading="lazy">
-<img src="/images/projects/manualise-battery.jpg" alt="Line drawing with arrows that show how to put in the batteries and the cover" loading="lazy">
-</div>
-
-*Working on the battery steps, photographed from my screen.*
-
-And these are the final drawings of that step, for both cameras:
-
-<div class="posters posters--wide">
 <img src="/images/projects/manualise-final-battery-1.png" alt="Final drawing: arrows show the batteries and the cover going into the first camera" loading="lazy">
 <img src="/images/projects/manualise-final-battery-2.png" alt="Final drawing: arrows show the grey batteries going into the second camera and the cover closing" loading="lazy">
 </div>
 
-For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part. In the first image I was still working on it, so every number is still a 1.
+For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part.
 
-![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and numbered lines to each part](/images/projects/manualise-parts.jpg)
-
-![The same drawing in the final manual, with the parts numbered from 1 to 24](/images/projects/manualise-final-parts.png)
-
-The strap that comes with the camera, as a photo and as a drawing:
-
-<div class="posters posters--wide">
-<img src="/images/projects/manualise-strap-photo.jpg" alt="Photo of the black strap" loading="lazy">
-<img src="/images/projects/manualise-strap-drawing.jpg" alt="Line drawing of the same strap" loading="lazy">
-</div>
-
-Sometimes I started with a pen. These are sketches for two action cams, to show the order of the modes: video, photo, playback and settings. The second camera also has slow motion, which is the running person.
-
-<div class="posters posters--wide">
-<img src="/images/projects/manualise-sketch-1.jpg" alt="Pen sketch of four icons in a circle with arrows between them: video, photo, playback and settings" loading="lazy">
-<img src="/images/projects/manualise-sketch-2.jpg" alt="Pen sketch of five icons in a circle: settings, video, photo, a running person and playback" loading="lazy">
-</div>
-
-In the manuals they became these icons:
-
-<div class="posters posters--wide">
-<img src="/images/projects/manualise-final-modes-1.png" alt="Final icons in a circle with arrows: video, photo, playback and settings" loading="lazy">
-<img src="/images/projects/manualise-final-modes-2.png" alt="Final icons in a circle with arrows: video, photo, slow motion, playback and settings" loading="lazy">
-</div>
+![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and 24 numbered parts](/images/projects/manualise-final-parts.png)
 
 ## Writing the steps
 
@@ -104,18 +72,12 @@ In the manuals they became these icons:
 
 <img src="/images/projects/manualise-write.jpg" alt="My desk: the text of the manual on the screen, and the opened camera in front of it" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
-The text and the illustration work together. Every number in the text is a part in the drawing. This is my draft for a Bluetooth speaker, in Word:
-
-<img src="/images/projects/manualise-speaker.jpg" alt="Page of the speaker manual: a drawing with four numbered parts, and below it three steps to charge the speaker that use the same numbers" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
-
-And this is the final manual. In the text, every number now also has the name of the part, so you don't have to look it up each time.
+The text and the illustration work together. This is the manual for a Bluetooth speaker. Every number in the text is a part in the drawing, and the name of the part is always next to it, so you don't have to look it up.
 
 <div class="posters posters--wide">
 <img src="/images/projects/manualise-speaker-drawings.png" alt="Page from the final speaker manual with two drawings: A shows all the numbered parts, B shows with arrows how to open the cap and plug in the cables" loading="lazy">
 <img src="/images/projects/manualise-speaker-steps.png" alt="Page from the final speaker manual with the steps for charging, pairing with Bluetooth and connecting an audio cable" loading="lazy">
 </div>
-
-The speaker manual is in 17 languages, and they all use the same drawings.
 
 ## The rice cooker
 
@@ -137,8 +99,6 @@ In the next version I drew the rice and the water, and added the step where you 
 
 ![New version in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.png)
 
-<img src="/images/projects/manualise-rice-detail.jpg" alt="Close-up of the drawing: grains of rice fall from the spoon into the cup" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
-
 The last drawing shows how to put the rice cooker together, and zooms in on the switch you need to start cooking.
 
 <img src="/images/projects/manualise-final-rice-cook.png" alt="Final drawing: arrows show the pans and the lid going into the cooker, with a zoomed-in circle around the switch" loading="lazy" style="display: block; width: 100%; max-width: 360px; height: auto; margin: 28px auto">
@@ -154,9 +114,12 @@ The last drawing shows how to put the rice cooker together, and zooms in on the 
 
 ## The manuals
 
-**I laid out the manuals in InDesign.** This one, for a wildlife camera, is a folded leaflet with the same text in many languages. The cover and the illustrations are only in there once, so every language uses the same drawings.
+**I laid out the manuals in InDesign.** The one for the speaker is in 17 languages. The illustrations are only in there once, so every language uses the same drawings.
 
-<img src="/images/projects/manualise-layout.jpg" alt="Both sides of the leaflet on my screen: narrow columns full of text, with the cover and the illustrations in the column at the top right" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-speaker-languages.png" alt="Contents page of the speaker manual with 17 languages" loading="lazy">
+<img src="/images/projects/manualise-speaker-dutch.png" alt="Dutch page of the speaker manual, with the same steps and numbers as the English page" loading="lazy">
+</div>
 
 Some of the drawings from the other manuals:
 
