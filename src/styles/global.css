@@ -441,6 +441,8 @@ button { font: inherit; color: inherit; }
 .prose ul { padding-left: 22px; margin: 8px 0; }
 .prose ul li { margin: 4px 0; padding-left: 4px; }
 .prose ul li::marker { content: '•  '; color: #888; }
+.prose a:not([class]):not(:has(img)) { color: #2a2c2c; font-weight: 600; text-decoration: underline; text-decoration-color: #ea6c11; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.prose a:not([class]):not(:has(img)):hover { color: #b84f05; }
 .prose ol { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 12px; counter-reset: n; }
 .prose ol li {
   counter-increment: n; position: relative; padding: 22px 24px 22px 78px; background: var(--bg-soft);
