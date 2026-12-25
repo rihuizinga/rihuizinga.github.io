@@ -3,7 +3,7 @@ title: Helping Players Catch Up on Missions
 shortTitle: Missions Redesign
 summary: Players who missed a day of Missions in OSM got stuck and gave up. I redesigned the screen so they can catch up, and improved it step by step with feedback from the team.
 cardSummary: Players who missed a day got stuck. I redesigned Missions so they can catch up, in several rounds of feedback.
-cover: /images/projects/missionsredesign-cover-3.jpg
+cover: /images/projects/missionsredesign-cover-4.jpg
 hoverImage: /images/projects/missionsredesign-v1.jpg
 groups: [OSM]
 order: 0.2
@@ -79,13 +79,11 @@ I also tried violet tiles, to make the blue button stand out more. It made the s
 <a class="embed-poster" href="https://www.figma.com/proto/hzAjN8VmAkBeJTgPlmIxse/OSM?node-id=7855-30202&starting-point-node-id=7855%3A30202&page-id=7728%3A4333&scaling=contain&content-scaling=fixed" target="_blank" rel="noopener"><img src="/images/projects/missionsredesign-final.jpg" alt="The Missions redesign prototype" loading="lazy"><span>Play the prototype in Figma ↗</span></a>
 </div>
 
-## Web and mobile web
+## Web
 
-**OSM is also played in the browser, so I designed the screen for web and mobile web too.**
+**OSM is also played in the browser, so I designed the screen for web too.**
 
 ![The redesign on web](/images/projects/missionsredesign-web.jpg)
-
-<img src="/images/projects/missionsredesign-mobile.jpg" alt="The redesign on mobile web, with larger tiles you scroll sideways" loading="lazy" style="display: block; width: 100%; max-width: 340px; height: auto; margin: 28px auto">
 
 ## What I learned
 
