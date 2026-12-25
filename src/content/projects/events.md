@@ -72,7 +72,7 @@ You tap the button, you watch a video, and you get a new mission. The manager wi
 
 **During the World Cup I made a series of images about players who were in form, with a jersey for each player.**
 
-You see each jersey from the back, with the name and number, so you know who it is without a photo.
+You see each jersey from the back, with the name and number, so you know who it is without a photo. I made the jerseys in Illustrator and Photoshop.
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/events-wc-form-3.jpg" alt="Five In Form cards with the jerseys of Kimmich, Modric, Koulibaly, Rashford and Hakimi" loading="lazy">
