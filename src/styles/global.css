@@ -671,6 +671,7 @@ button { font: inherit; color: inherit; }
   .xp { grid-template-columns: 40px 1fr; }
   .xp .date { grid-column: 2; font-size: 15px; margin-top: 4px; }
   .xp h5 { font-size: 21px; }
+  .xp img { width: 40px; height: 40px; }
   .xp .xp-icon { width: 40px; height: 40px; padding: 7px; }
 }
 

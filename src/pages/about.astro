@@ -24,7 +24,7 @@ const quotes = [
 ];
 const volunteer = [
   {
-    name: 'vv SJZ', role: 'Local soccer club', date: '', icon: 'ball',
+    name: 'vv SJZ', role: 'Local soccer club', date: '', logo: '/images/logos/sjz.png',
     text: 'I also ran surveys and suggested website improvements based on the responses, some of which were made. I updated the clubs and teams on the website for the new season.',
     roles: [
       { t: 'Sponsor committee “Samen Sterk”', date: 'Jan 2026 – Present', d: 'I designed the branding and logo, letter templates, the sponsor contracts and the images for the sponsor packages.' },
@@ -35,7 +35,6 @@ const volunteer = [
   { name: 'S.B.V. Slopend', role: 'Committee member, special activities', date: 'Nov 2017 – May 2018', icon: 'calendar', roles: [] },
 ];
 const volunteerIcons: Record<string, string> = {
-  ball: '<circle cx="12" cy="12" r="9"/><path d="m12 8 3.8 2.8-1.4 4.4H9.6l-1.4-4.4z"/><path d="M12 3v5M20.6 9.3l-4.8 1.5M17.3 19.3l-2.9-4.1M6.7 19.3l2.9-4.1M3.4 9.3l4.8 1.5"/>',
   calendar: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
 };
 const education = [
@@ -116,7 +115,7 @@ const hobbies = [
       <h3 data-reveal="letters">Volunteer Work</h3>
       {volunteer.map((v, i) => (
         <div class="xp" data-reveal="up" style={`--d:${i * 120}ms`}>
-          <svg class="xp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" set:html={volunteerIcons[v.icon]} />
+          {v.logo ? <img src={v.logo} alt="" loading="lazy" /> : <svg class="xp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" set:html={volunteerIcons[v.icon!]} />}
           <div><h5>{v.name}</h5><div class="sub">{v.role}</div></div>
           {v.date && <div class="date">{v.date}</div>}
           {v.roles.length > 0 && (
