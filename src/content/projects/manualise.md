@@ -4,7 +4,7 @@ shortTitle: Product Manuals
 summary: At Manualise I made manuals for products from cameras to a rice cooker. I tested them, measured them, checked the 3D models, and wrote and illustrated the steps.
 cardSummary: I tested and measured products, checked their 3D models, and made the text and illustrations for their manuals.
 cover: /images/projects/manualise-cover.jpg
-hoverImage: /images/projects/manualise-battery.jpg
+hoverImage: /images/projects/manualise-final-battery-1.png
 groups: [Manualise]
 order: 12
 featured: false
@@ -49,6 +49,10 @@ The lens and the sensor were too high, and some shapes were different. I drew th
 
 ![The same photo, with the correct shapes drawn in red on top of the 3D model](/images/projects/manualise-check-2.jpg)
 
+In the final manual the front of the camera has the right shapes, in the right place:
+
+<img src="/images/projects/manualise-final-wildcam.png" alt="Final drawing from the manual: the wildlife camera open, from the back and from the front, with 25 numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 520px; height: auto; margin: 28px auto">
+
 ## Making the illustrations
 
 **An illustration only shows what you need for that step.** I used SolidWorks Composer to choose the angle, open the camera and add arrows. Then I finished the drawings in Illustrator.
@@ -58,11 +62,20 @@ The lens and the sensor were too high, and some shapes were different. I drew th
 <img src="/images/projects/manualise-battery.jpg" alt="Line drawing with arrows that show how to put in the batteries and the cover" loading="lazy">
 </div>
 
-*Putting in the batteries, photographed from my screen.*
+*Working on the battery steps, photographed from my screen.*
 
-For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part. In this photo I was still working on it, so every number is still a 1.
+And these are the final drawings of that step, for both cameras:
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-final-battery-1.png" alt="Final drawing: arrows show the batteries and the cover going into the first camera" loading="lazy">
+<img src="/images/projects/manualise-final-battery-2.png" alt="Final drawing: arrows show the grey batteries going into the second camera and the cover closing" loading="lazy">
+</div>
+
+For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part. In the first image I was still working on it, so every number is still a 1.
 
 ![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and numbered lines to each part](/images/projects/manualise-parts.jpg)
+
+![The same drawing in the final manual, with the parts numbered from 1 to 24](/images/projects/manualise-final-parts.png)
 
 The strap that comes with the camera, as a photo and as a drawing:
 
@@ -71,11 +84,18 @@ The strap that comes with the camera, as a photo and as a drawing:
 <img src="/images/projects/manualise-strap-drawing.jpg" alt="Line drawing of the same strap" loading="lazy">
 </div>
 
-Sometimes I started with a pen. These are sketches for two action cams, to show the order of the modes: video, photo, playback and settings. One of the cameras has an extra mode.
+Sometimes I started with a pen. These are sketches for two action cams, to show the order of the modes: video, photo, playback and settings. The second camera also has slow motion, which is the running person.
 
 <div class="posters posters--wide">
 <img src="/images/projects/manualise-sketch-1.jpg" alt="Pen sketch of four icons in a circle with arrows between them: video, photo, playback and settings" loading="lazy">
 <img src="/images/projects/manualise-sketch-2.jpg" alt="Pen sketch of five icons in a circle: settings, video, photo, a running person and playback" loading="lazy">
+</div>
+
+In the manuals they became these icons:
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-final-modes-1.png" alt="Final icons in a circle with arrows: video, photo, playback and settings" loading="lazy">
+<img src="/images/projects/manualise-final-modes-2.png" alt="Final icons in a circle with arrows: video, photo, slow motion, playback and settings" loading="lazy">
 </div>
 
 ## Writing the steps
@@ -105,15 +125,23 @@ The speaker manual is in 17 languages, and they all use the same drawings.
 <source src="/videos/manualise-ricecooker.mp4" type="video/mp4">
 </video>
 
+That became the overview of all the parts:
+
+![Final drawing: the rice cooker taken apart, with twelve numbered parts](/images/projects/manualise-final-rice-parts.png)
+
 Then I drew how to fill it. In my first version the spoon and the cup were still empty.
 
 ![First version: an empty spoon and an empty cup above the pot, each with an arrow](/images/projects/manualise-rice-before.jpg)
 
 In the next version I drew the rice and the water, and added the step where you measure the rice with the cup. Now you can follow it without reading.
 
-![New version in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-rice.jpg)
+![New version in three steps: rice from the spoon into the cup, rice from the cup into the pot, and water from the cup into the pot](/images/projects/manualise-final-rice.png)
 
 <img src="/images/projects/manualise-rice-detail.jpg" alt="Close-up of the drawing: grains of rice fall from the spoon into the cup" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
+
+The last drawing shows how to put the rice cooker together, and zooms in on the switch you need to start cooking.
+
+<img src="/images/projects/manualise-final-rice-cook.png" alt="Final drawing: arrows show the pans and the lid going into the cooker, with a zoomed-in circle around the switch" loading="lazy" style="display: block; width: 100%; max-width: 360px; height: auto; margin: 28px auto">
 
 ## The vacuum cleaner
 
@@ -130,9 +158,13 @@ In the next version I drew the rice and the water, and added the step where you 
 
 <img src="/images/projects/manualise-layout.jpg" alt="Both sides of the leaflet on my screen: narrow columns full of text, with the cover and the illustrations in the column at the top right" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
-A small product gets a small manual. This is the one for a portable wireless charger, with the cover and the first drawing.
+Some of the drawings from the other manuals:
 
-<img src="/images/projects/manualise-charger.jpg" alt="Manual for the Nedis portable wireless charger: the cover with a line drawing, and drawing A with four numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 28px auto">
+<div class="posters" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))">
+<img src="/images/projects/manualise-final-ash.png" alt="Ash cleaner taken apart, with ten numbered parts" loading="lazy">
+<img src="/images/projects/manualise-final-actioncam.png" alt="Action cam with an arrow that shows where the memory card goes" loading="lazy">
+<img src="/images/projects/manualise-final-charger.png" alt="Wireless charger with an arrow that shows where to plug in the cable" loading="lazy">
+</div>
 
 You can still find these manuals I made for Nedis online:
 
@@ -140,7 +172,7 @@ You can still find these manuals I made for Nedis online:
 - Action cams: [ACAM11BK](https://cdn.nedis.com/manuals/html/ACAM11BK/?locale=en-GB), [ACAM21BK](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB), [ACAM41BK](https://cdn.nedis.com/manuals/html/ACAM41BK/?locale=en-GB) and [ACAM61BK](https://cdn.nedis.com/manuals/html/ACAM61BK/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
 - [Bluetooth speaker](https://www.digitalija-shop.si/assets/manualnedisbluetooth-speaker.pdf) (PDF)
-- [Portable wireless charger](https://cdn.nedis.com/manuals/html/WCHAQ5W2BK/?locale=en-GB)
+- [Wireless charger](https://cdn.nedis.com/manuals/html/WCHAQ5W2BK/?locale=en-GB)
 - [Ash cleaner](https://cdn.nedis.com/manuals/html/VCAC118BK/?locale=en-GB), a vacuum cleaner for fireplaces
 - [Industrial fan heater](https://cdn.nedis.com/manuals/html/HTIF30FYW/?locale=en-GB), together with a colleague
 
