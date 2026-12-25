@@ -13,7 +13,7 @@ team: FHC design team, for feedback
 tags: [Visual Design, Game Art, AI]
 ---
 
-## One theme, one kit
+## What is a player kit?
 
 **Football Head Coach (FHC) is our American football game. I design player kits for it.** A kit is everything one theme needs: the card, the logo, the pack, small icons and the pages in the collection book.
 
