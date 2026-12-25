@@ -43,7 +43,7 @@ This image told players about the new pack when they opened the game.
 <img src="/images/projects/halloween-promo.jpg" alt="In-game message for the Scary Switchers, with the packs on the left and three player cards on the right" loading="lazy">
 </div>
 
-A colleague also used my pack design to make a video with AI, to promote the pack. In 2026, the Scary Switchers came back for a second Halloween, with cards updated by a colleague.
+A colleague also used my pack design to make a video with AI, to promote the pack. In 2026, the Scary Switchers came back for a second Halloween, with cards updated by a colleague. Afterwards the team concluded that this second run performed quite well, even as the third promo of the month.
 
 <div class="quotes">
 <figure><blockquote>“Really high quality cards. You nail these Halloween requests every year! ✨”</blockquote><figcaption>Colleague on the design team</figcaption></figure>
