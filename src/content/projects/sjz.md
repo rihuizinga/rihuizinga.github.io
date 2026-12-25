@@ -24,18 +24,20 @@ ribbonColor: green
 
 I design the posters for the first team's games, which the club shares on Instagram. I made a template in Photoshop that I update for every game, so people recognise an SJZ game straight away, while the players, the opponent and the sponsors change each time.
 
-<div class="posters">
+<div class="posters posters--three">
 <img src="/images/projects/sjz-poster-dwo.jpg" alt="Match poster: SJZ against DWO, 12 December 2026" loading="lazy">
 <img src="/images/projects/sjz-poster-steeds.jpg" alt="Match poster: SJZ against Steeds Hooger, 28 November 2026" loading="lazy">
 <img src="/images/projects/sjz-poster-sev.jpg" alt="Match poster: SJZ against SEV, 14 November 2026" loading="lazy">
+<img src="/images/projects/sjz-poster-ppsc.jpg" alt="Match poster: SJZ against PPSC, 31 October 2026, with an announcement for the party after the match" loading="lazy">
 <img src="/images/projects/sjz-poster-zest.jpg" alt="Match poster: SJZ against Zestienhoven, 10 October 2026, with the youth team of the week" loading="lazy">
+<img src="/images/projects/sjz-poster-ariston.jpg" alt="Match poster: SJZ against Ariston'80, 19 September 2026" loading="lazy">
 </div>
 
 - **The players and logos are real:** I use photos of players from our club and the opponent, and the clubs' and sponsors' own logos.
 - **The SJZ player comes first,** larger and in front of the opponent.
 - **The practical details sit in one row:** date, time and place.
 - **Sponsors have their own strip** at the bottom, so their logos stay readable.
-- **There is room for extras,** such as the youth team of the week or a bouncy castle.
+- **There is room for extras,** such as the youth team of the week, a bouncy castle or the party after the match.
 
 I used ChatGPT mainly for ideas and for the background. It also solved a practical problem: the new season's shirts weren't in yet, so I used it to put the new shirt design on the players until they arrived.
 

@@ -723,9 +723,10 @@ button { font: inherit; color: inherit; }
 @media (max-width: 760px) { .logo-row { grid-template-columns: 1fr; gap: 16px; } .prose .logo-row img { width: 200px; margin: 0 auto; } }
 .posters--docs { grid-template-columns: repeat(3, 1fr); }
 .posters--wide { grid-template-columns: repeat(2, 1fr); }
+.posters--three { grid-template-columns: repeat(3, 1fr); }
 .prose .posters img { margin: 0; }
 .prose .posters--docs img { border: 1px solid var(--line); }
-@media (max-width: 760px) { .posters { grid-template-columns: 1fr 1fr; gap: 12px; } .posters--docs, .posters--wide { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .posters { grid-template-columns: 1fr 1fr; gap: 12px; } .posters--three { grid-template-columns: 1fr 1fr; } .posters--docs, .posters--wide { grid-template-columns: 1fr; } }
 
 /* Projecten met wachtwoord */
 .lock-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 8px 16px; background: var(--bg); color: var(--ink); font-size: 15px; white-space: nowrap; }
