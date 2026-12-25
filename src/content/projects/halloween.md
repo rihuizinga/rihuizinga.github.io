@@ -43,7 +43,15 @@ This image told players about the new pack when they opened the game.
 <img src="/images/projects/halloween-promo.jpg" alt="In-game message for the Scary Switchers, with the packs on the left and three player cards on the right" loading="lazy">
 </div>
 
-A colleague also used my pack design to make a video with AI, to promote the pack. In 2026, the Scary Switchers came back for a second Halloween, with cards updated by a colleague.
+### The video
+
+A colleague used AI to turn my pack design into a video. A footballer changes into the monster, and then the pack bursts open. It still shows my first version of the pack, with the icons in a frame.
+
+<video controls muted playsinline preload="none" width="720" height="900" poster="/images/projects/halloween-video.jpg" aria-label="Video without sound: a footballer changes into a monster, folds into the Scary Switchers pack, and the pack bursts open into three player cards with bats around them" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 28px auto; border-radius: 12px">
+<source src="/videos/halloween-pack.mp4" type="video/mp4">
+</video>
+
+In 2026, the Scary Switchers came back for a second Halloween, with cards updated by a colleague.
 
 <div class="quotes">
 <figure><blockquote>“Really high quality cards. You nail these Halloween requests every year! ✨”</blockquote><figcaption>Colleague on the design team</figcaption></figure>
