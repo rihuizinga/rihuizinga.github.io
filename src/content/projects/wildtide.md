@@ -1,7 +1,7 @@
 ---
 title: Wild Tide
 shortTitle: Wild Tide
-summary: A two-day experiment. I recreated my favorite game, Marvel Snap, as a water-themed card game with my own tilting 3D cards and art generated in ChatGPT.
+summary: A two-day experiment. I recreated my favourite game, Marvel Snap, as a water-themed card game with my own tilting 3D cards and art generated in ChatGPT.
 cardSummary: My own water-themed take on Marvel Snap, built in about two days, with sea creatures, merfolk and monsters of the deep as cards.
 cover: /images/prototypes/wildtide-cover.jpg
 hoverImage: /images/prototypes/marea-board.jpg
@@ -19,7 +19,7 @@ ribbonColor: blue
 
 ## Project Overview
 
-**Marvel Snap is my favorite game. I reached Infinite rank, and I always thought the art was so cool.**
+**Marvel Snap is my favourite game. I reached Infinite rank, and I always thought the art was so cool.**
 
 As an experiment, I wanted to see if I could make my own version: cards that tilt in 3D when you move your phone, with art I generated in ChatGPT. It took me about two days to build.
 
@@ -76,5 +76,5 @@ I wrote the game with Claude Code and generated all the card art in ChatGPT: a c
 ## What I learned
 
 1. **ChatGPT draws, Claude directs.** I used ChatGPT as my art department and Claude as my builder and art director. Claude knew from the code which pictures were still missing, so it wrote the prompts for me: exact file names, sizes and backgrounds, in batches of 16 (the most I could upload at once). I pasted them into ChatGPT, dropped the zip back to Claude, and the new art was in the game minutes later. No renaming, no cropping, no guessing.
-2. **Depth is decided in the prompt, not in the code.** The 3D tilt only works because every card was generated as three separate pictures: a background, a character on a see-through background, and a name logo, each in its own contrasting color. The code just moves them at different speeds. A single flat picture, or layers in the same color, can't be fixed later with code.
+2. **Depth is decided in the prompt, not in the code.** The 3D tilt only works because every card was generated as three separate pictures: a background, a character on a see-through background, and a name logo, each in its own contrasting colour. The code just moves them at different speeds. A single flat picture, or layers in the same colour, can't be fixed later with code.
 3. **When building is fast, my job becomes playtester and director.** Claude could build a feature in minutes and its own tests passed. But only playing on my own iPhone showed what really felt wrong: a result screen with too many choices, friend games that broke on mobile data, and getting lost after a match. The hard part was no longer building things, but noticing what feels off and saying it clearly.

@@ -48,7 +48,7 @@ Short daily lessons, games to practise what you learned, friends and a weekly le
 - **AI trainers:** talk with Tula, train task by task for the speaking exam, describe a picture, or take a short exam of six tasks with points and tips.
 - **Pronunciation:** the hard sounds like g, ui, ij, eu and oe. Listen, repeat and record yourself.
 - **Games:** play alone or with friends to practise what you learned.
-- **Motivation:** daily streaks, avatar customization and leaderboards, including a weekly league with friends.
+- **Motivation:** daily streaks, avatar customisation and leaderboards, including a weekly league with friends.
 
 ## How I built it
 

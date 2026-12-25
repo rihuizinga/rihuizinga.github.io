@@ -1,6 +1,6 @@
 ---
 title: OSM Widgets
-summary: A 3-day hackaton project featuring a companion that motivates users to return to the game
+summary: A 3-day hackathon project featuring a companion that motivates users to return to the game
 cardSummary: Keeping managers connected to OSM and giving them a reason to come back.
 cover: /images/projects/osmwidgets-cover.jpg
 hoverImage: /images/projects/osmwidgets-widgets.jpg
@@ -10,11 +10,11 @@ role: Product Designer
 duration: 3 days
 tools: Figma, Photoshop
 team: 1 Designer, 2 Android Developer, 1 iOS Developer, 1 Quality Assurance
-tags: [Hackaton, 3 Days]
-ribbons: [Winning project, Hackaton]
+tags: [Hackathon, 3 Days]
+ribbons: [Winning project, Hackathon]
 ribbonColor: purple
 impact:
-  - { value: "#1", label: "Voted Miniclip Netherlands Hackaton winner from 14 participating teams" }
+  - { value: "#1", label: "Voted Miniclip Netherlands Hackathon winner from 14 participating teams" }
   - { value: "3 days", label: "From first idea to working prototype" }
   - { value: "Design System", label: "Proved the value of component-based design for OSM's first design system" }
 ---
@@ -29,7 +29,7 @@ As the **sole Product Designer**, I designed a variety of widget concepts and wo
 
 <div class="stats">
 <div><strong>Voted #1</strong><span>From 14 teams</span></div>
-<div><strong>7</strong><span>Widget Concepts</span></div>
+<div><strong>8</strong><span>Widget Types</span></div>
 <div><strong>5</strong><span>Team Members</span></div>
 </div>
 
@@ -80,7 +80,7 @@ I built high-fidelity designs in Figma that the developers could reference in re
 
 <!-- impact -->
 
-**What started as a 3-day experiment became a winning concept and helped inspire a more modular approach to design that eventually contributed to our design system.**
+**What started as a 3-day experiment became a winning concept and helped inspire a more modular approach to design that I used for the base of our design system.**
 
 **As a bonus, we won a LEGO FIFA World Cup trophy that still lives in our office — and its clever modular construction became an unexpected source of inspiration for how we approached our design system.**
 
@@ -94,7 +94,7 @@ I built high-fidelity designs in Figma that the developers could reference in re
 
 ## What I would do next
 
-1. **Prioritize the strongest concepts.** Select three widgets with the highest potential, such as **Daily Match, Daily Login and Timers**.
+1. **Prioritise the strongest concepts.** Select three widgets with the highest potential, such as **Daily Match, Daily Login and Timers**.
 2. **Design the adoption flow.** Introduce widgets to new players after their club commitment, while encouraging existing players through in-game promotion and rewards.
 3. **Polish for implementation.** Refine the selected widgets and ensure all relevant states, scenarios and edge cases are covered.
 4. **Build the OSM design system.** Use the component-based approach validated during the hackathon as a foundation for a scalable, cross-platform design system.

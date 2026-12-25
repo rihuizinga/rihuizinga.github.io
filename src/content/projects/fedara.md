@@ -8,7 +8,7 @@ hoverImage: /images/projects/fedara-proyectos.jpg
 groups: [Co-op]
 order: 9
 role: Branding, Graphic Design, Social Media
-duration: Aug 2021 – 2024
+duration: Aug 2021 – 2024, then per project
 tools: Photoshop, Claude, Netlify
 tags: [Branding, Graphic Design, Website]
 ribbons: [Branding, Graphic Design]

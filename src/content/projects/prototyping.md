@@ -8,7 +8,7 @@ hoverImage: /images/prototypes/fhc-roster-screen.jpg
 groups: [FHC]
 order: 0
 featured: true
-role: UX/UI Designer & Prototyper
+role: Product Designer & Prototyper
 duration: Ongoing
 tools: Claude Code, Figma, Photoshop, GitHub Pages
 team: Solo, used by designers across the studio

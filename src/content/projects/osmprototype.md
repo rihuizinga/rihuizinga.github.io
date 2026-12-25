@@ -7,7 +7,7 @@ cover: /images/prototypes/osmprototype-cover.jpg
 hoverImage: /images/prototypes/osm-home.jpg
 groups: [OSM]
 order: 2.5
-role: UX/UI Designer & Prototyper
+role: Product Designer & Prototyper
 duration: 2 days
 tools: Claude Code, Figma, Photoshop, GitHub Pages
 team: Solo, used by the OSM designers
@@ -57,6 +57,8 @@ I rebuilt OSM as a clickable phone prototype in two days with Claude Code, using
 <!-- impact -->
 
 Colleagues now use the OSM base to work out new onboarding ideas and test them with users.
+
+The prototype can also help the OSM design system. I made the base for that system before I moved to FHC, and it is on hold for now. Because the prototype brings the assets from Figma and Google Drive together in one place, it is a practical starting point to continue and improve it.
 
 ## What I learned
 
