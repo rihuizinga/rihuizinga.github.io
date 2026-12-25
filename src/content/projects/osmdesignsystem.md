@@ -2,12 +2,12 @@
 title: A Design System for OSM
 shortTitle: OSM Design System
 summary: A colleague designed a new UI for OSM in Photoshop. I turned it into a design system in Figma, with colours, text styles and components the team can use again.
-cardSummary: I turned a new UI made in Photoshop into a design system in Figma, with colours, text styles and reusable components.
+cardSummary: I turned a colleague's new UI from Photoshop into a design system in Figma, with colours, text styles and reusable components.
 cover: /images/projects/osmdesignsystem-cover.jpg
 hoverImage: /images/projects/osmdesignsystem-transfers.webp
 groups: [OSM]
 order: 0.3
-featured: false
+featured: true
 role: Product Designer
 duration: "2026"
 tools: Figma, Claude
