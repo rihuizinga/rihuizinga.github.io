@@ -571,9 +571,6 @@ button { font: inherit; color: inherit; }
 .xp .date { color: var(--muted); font-size: 18px; white-space: nowrap; }
 .xp .roles { grid-column: 2 / 4; margin-top: 26px; display: grid; gap: 30px; position: relative; padding-left: 0; }
 .xp .roles::before { content: ''; position: absolute; left: -35px; top: 10px; bottom: 10px; width: 1px; background: #e0ddd5; }
-.xp .about-note { grid-column: 2 / -1; margin: 12px 0 0; font-size: 16px; color: var(--muted); }
-.xp .about-note ul { margin: 6px 0 0; padding-left: 18px; list-style: disc; }
-.xp .about-note li { margin-top: 4px; }
 .xp .role { position: relative; }
 .xp .role::before { content: ''; position: absolute; left: -40px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: var(--orange); }
 .xp .role b { display: block; font-size: 16px; color: #4a4c4c; }

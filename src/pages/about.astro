@@ -4,19 +4,12 @@ import Base from '../layouts/Base.astro';
 const work = [
   {
     logo: '/images/logos/miniclip.png', name: 'Miniclip Netherlands', role: 'UX/UI Designer', date: 'Mar 2022 – Present',
-    about: { intro: 'On OSM I also worked on:', items: [
-      'Visuals for the CRM team: events, player packs and shop offers, including the World Cup 2026',
-      'A jersey generator for designers and marketeers: upload an image, pick a name and number, and get a logo-free asset in the game’s style',
-      'A script that uploaded the assets for all World Cup 2026 teams, by recognising the file names',
-      'A Slack list with automations to manage art requests, deadlines and progress',
-      'Surveys, user tests, community management, copywriting and translations',
-    ] },
     roles: [{ t: 'Medior UX/UI Designer · FHC', d: 'Oct 2026 – Present' }, { t: 'Medior UX/UI Designer · OSM', d: 'Mar 2025 – Oct 2026' }, { t: 'Junior UX/UI Designer · OSM', d: 'Mar 2022 – Mar 2025' }],
   },
   { logo: '/images/logos/manualise.png', name: 'Manualise', role: 'Technical writer & illustrator', date: 'May 2019 – Aug 2019', roles: [
     { t: 'Testing & writing', d: 'I tried out the products myself and wrote the manuals based on that.' },
     { t: 'Illustrations', d: 'I photographed and measured each product for the 3D modeller, then made the illustrations from the 3D model with SolidWorks Composer and Illustrator.' },
-    { t: 'Final manual', d: 'I laid out the manuals in InDesign. See how I made them, or three examples for Nedis:', links: [{ text: 'My process', url: '/projects/manualise' }, { text: 'Rice cooker', url: 'https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB' }, { text: 'Wildlife camera', url: 'https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB' }, { text: 'Action cam', url: 'https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB' }] },
+    { t: 'Final manual', d: 'I laid out the manuals in InDesign. Here you can see my process and some of the manuals:', links: [{ text: 'My process', url: '/projects/manualise' }, { text: 'Rice cooker', url: 'https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB' }, { text: 'Wildlife camera', url: 'https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB' }, { text: 'Action cam', url: 'https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB' }] },
   ] },
 ];
 // Letterlijke citaten uit feedback van collega's, zonder namen. Weggelaten tekst staat als […]; vertaalde citaten zijn zo gemarkeerd.
@@ -96,7 +89,6 @@ const hobbies = [
           <img src={w.logo} alt="" loading="lazy" />
           <div><h5>{w.name}</h5><div class="sub">{w.role}</div></div>
           <div class="date">{w.date}</div>
-          {w.about && <div class="about-note"><p>{w.about.intro}</p><ul>{w.about.items.map((t) => <li>{t}</li>)}</ul></div>}
           {w.roles.length > 0 && (
             <div class="roles">
               {w.roles.map((r) => <div class="role"><b>{r.t}</b><span>{r.d}{r.links?.map((l) => <> <a href={l.url} target="_blank" rel="noopener">{l.text} ↗</a></>)}</span></div>)}
