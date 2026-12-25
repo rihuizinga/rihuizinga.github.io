@@ -45,13 +45,25 @@ The template has two formats, one for Instagram stories and one for posts.
 <img src="/images/projects/sjz-poster-dwo-feed.jpg" alt="The post format of the same poster" loading="lazy">
 </div>
 
-I also made posters for the activities around the club's 80th anniversary.
+## Event posters
+
+I also make posters for the club's events. Most of these are for the 80th anniversary in September 2025. Each one gets a look that fits its audience, while the green and the club logo keep them recognisable.
+
+<div class="posters">
+<img src="/images/projects/sjz-event-jubileum.jpg" alt="Programme for the anniversary party on 20 September, with an exhibition, children's activities, food and music" loading="lazy">
+<img src="/images/projects/sjz-event-jeugd.jpg" alt="Programme with activities for the youth: games, bingo and a disco, each with its own time" loading="lazy">
+<img src="/images/projects/sjz-event-darts.jpg" alt="Poster for a darts tournament in pairs, with two cheerful friends in front of a dartboard" loading="lazy">
+<img src="/images/projects/sjz-event-derdehelft.jpg" alt="Poster for De 3e Helft, a party with live music after the match on 1 November" loading="lazy">
+</div>
 
 ### From sketch to poster
 
-For some posters I drew the concept myself first. Then I used ChatGPT to turn my drawing into the final poster. This sketch is for a poster about "sjoelen", a Dutch shuffleboard game.
+For some posters I drew the concept myself first. Then I used ChatGPT to turn my drawing into the final poster. This one is for an evening of "sjoelen", a Dutch shuffleboard game.
 
-<img src="/images/projects/sjz-sketch-sjoelen.jpg" alt="Line drawing of a focused man with his tongue out, sliding wooden discs down a long shuffleboard on a table" loading="lazy" style="display:block;width:100%;max-width:460px;margin:40px auto;border-radius:12px">
+<div class="posters posters--pair">
+<img src="/images/projects/sjz-sketch-sjoelen.jpg" alt="Line drawing of a focused man with his tongue out, sliding wooden discs down a long shuffleboard on a table" loading="lazy">
+<img src="/images/projects/sjz-event-sjoelen.jpg" alt="The final poster: a woman concentrates on the shuffleboard while two men watch, with the date and place below" loading="lazy">
+</div>
 
 ## Sponsor committee
 
