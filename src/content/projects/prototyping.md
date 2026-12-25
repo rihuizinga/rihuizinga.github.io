@@ -86,6 +86,11 @@ Most rounds take minutes. Every prototype opens full screen with its own icon, k
 
 Several colleagues now prototype this way: they build social features on the FHC base, and onboarding ideas on the [OSM base](/projects/osmprototype). The first feature built like this is now in development.
 
+<div class="quotes">
+<figure><blockquote>“…she set up a Prototype creation kit with Figma and its asset library, so we can easily create wireframes.”</blockquote><figcaption>Colleague at Miniclip</figcaption></figure>
+<figure><blockquote>“Second this, it works really well! 🔥”</blockquote><figcaption>Another colleague, in reply</figcaption></figure>
+</div>
+
 ## What I learned
 
 1. **I'm the director, Claude is the engine.** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
