@@ -89,9 +89,8 @@ Several colleagues now prototype this way: they build social features on the FHC
 ## What I learned
 
 1. **I'm the director, Claude is the engine** Claude builds fast, but it doesn't know the game or the players. The ideas, the UX decisions and the review stay with me.
-2. **Real assets only** Screenshots are reference, never cut up as art. When assets are missing, the prototype says so instead of hiding it.
-3. **Always test on a real phone** Some issues, like overlapping tiles, only showed on a device.
-4. **Build a base first** Rebuilding the game's main screens once means every new idea starts in context, instead of from zero.
-5. **Build in layers** First the flow and structure, then states and edge cases, then the visual design. Changes are cheapest at the bottom.
-6. **New skills along the way** I learned to use tokens more efficiently, to build and publish pages with GitHub, and to create kits and plugins, and then onboard colleagues to do the same.
-7. **A visual makes the discussion easier** Having something to click through helps everyone talk about the same thing.
+2. **A phone shows problems that a computer hides** Some issues, like overlapping tiles, only showed up on a real phone. That's why I also check every prototype on my own phone.
+3. **A good base saves time with every new idea** Because I rebuilt the main screens of the game once, a new idea now starts inside the real game instead of from zero.
+4. **The flow is easier to change before the visuals are done** So I start with the flow and structure, then add the states and edge cases, and do the visual design last.
+5. **A visual makes the discussion easier** Having something to click through helps everyone talk about the same thing.
+6. **I learned more than prototyping** I now use tokens more efficiently, build and publish pages with GitHub, and make kits and plugins. I also helped colleagues get started with the same way of working.
