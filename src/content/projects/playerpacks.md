@@ -1,22 +1,22 @@
 ---
 title: Player Packs for OSM
 shortTitle: Player Packs
-summary: The Diamond Pack and the Elite Pack for Online Soccer Manager, from concept to the versions that went live.
+summary: The Diamond Pack and the Elite Pack for Online Soccer Manager, as an experiment with drawing, Procreate and Blender. Plus the versions that went live.
 cardSummary: The Diamond Pack and the Elite Pack, from concept to the versions that went live.
 cover: /images/projects/playerpacks-cover.jpg
 groups: [OSM]
 order: 2.8
 role: Character Posing & Visual Design
-tools: Blender
+tools: Drawing, Procreate, Blender
 team: OSM design team, for feedback
 tags: [Visual Design, 3D, Game Art]
 ---
 
-## The assignment
+## An experiment
 
 **Players can buy packs with new footballers for their team in OSM. Each type of pack needs its own look, so you can tell them apart at a glance.**
 
-The characters and the shape and texture of the pack already existed. For my concepts, I created the poses and the theme of each pack: the colours, the lighting, the background and the details.
+The characters and the shape and texture of the pack already existed. I was excited about drawing, Procreate and Blender, so I used these packs to experiment and learn. For my concepts, I created the poses and the theme of each pack: the colours, the lighting, the background and the details.
 
 ## The Diamond Pack
 
@@ -56,7 +56,7 @@ The name is in the same place and in the same style as on the Diamond Pack, so t
 
 ## What went live
 
-**In the end we chose more generic art. I designed the Diamond Pack and the Elite Pack in the style of the Silver and Gold Packs, which already existed.**
+**My concepts were mainly a learning exercise, and for the game we chose more generic art. I designed the Diamond Pack and the Elite Pack in the style of the Silver and Gold Packs, which already existed.**
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/playerpacks-live.jpg" alt="The Silver, Gold, Diamond and Elite Pack in the OSM shop, each with three characters standing side by side" loading="lazy">
