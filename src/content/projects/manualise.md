@@ -62,7 +62,14 @@ In the final manual the front of the camera has the right shapes, in the right p
 <img src="/images/projects/manualise-final-battery-2.png" alt="Final drawing: arrows show the grey batteries going into the second camera and the cover closing" loading="lazy">
 </div>
 
-For the parts list I made one overview of the camera, the strap and the cable, with a line and a number for each part.
+A 3D model has a lot more lines than you need. For the ash cleaner, for example, I removed many of them in Composer and Illustrator, until only the lines that help you were left.
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-final-ash.png" alt="Ash cleaner taken apart, with ten numbered parts" loading="lazy">
+<img src="/images/projects/manualise-final-ash-use.png" alt="Ash cleaner with arrows that show how to put on the lid and the hose" loading="lazy">
+</div>
+
+For the parts list of the wildlife camera I made one overview of the camera, the strap and the cable, with a line and a number for each part.
 
 ![Overview drawing of the camera from the front, back and inside, with the strap and the USB cable, and 24 numbered parts](/images/projects/manualise-final-parts.png)
 
@@ -123,8 +130,7 @@ The last drawing shows how to put the rice cooker together, and zooms in on the 
 
 Some of the drawings from the other manuals:
 
-<div class="posters" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))">
-<img src="/images/projects/manualise-final-ash.png" alt="Ash cleaner taken apart, with ten numbered parts" loading="lazy">
+<div class="posters posters--wide">
 <img src="/images/projects/manualise-final-actioncam.png" alt="Action cam with an arrow that shows where the memory card goes" loading="lazy">
 <img src="/images/projects/manualise-final-charger.png" alt="Wireless charger with an arrow that shows where to plug in the cable" loading="lazy">
 </div>
@@ -141,7 +147,8 @@ You can still find these manuals I made for Nedis online:
 
 ## What I still use as a designer
 
-1. **Designing for translations.** The same manual had to work in many languages. In my designs I still keep in mind that text will be translated.
-2. **Testing products.** I still try everything out myself, and write down the steps to reproduce a problem for QA.
-3. **Clear instructions.** I write instructions and documentation for my colleagues.
-4. **Showing instead of telling.** I make visuals to explain an idea.
+1. **Back to the essentials.** Removing the lines you don't need is still a big part of my work. In a design I also cut what isn't necessary.
+2. **Designing for translations.** The same manual had to work in many languages. In my designs I still keep in mind that text will be translated.
+3. **Testing products.** I still try everything out myself, and write down the steps to reproduce a problem for QA.
+4. **Clear instructions.** I write instructions and documentation for my colleagues.
+5. **Showing instead of telling.** I make visuals to explain an idea.
