@@ -57,7 +57,7 @@ The shape of the packs and cards already existed. For each theme, I designed the
 
 ## Diamond and Elite
 
-**I designed the Diamond Pack and the Elite Pack in the style of the Silver and Gold Packs, which already existed.**
+**I made the Diamond Pack and the Elite Pack, the two on the right.** The Silver and Gold Packs already existed and are not my work. I based my packs on them, so all four look like one family.
 
 <div class="posters" style="grid-template-columns: 1fr">
 <img src="/images/projects/playerpacks-live.jpg" alt="The Silver, Gold, Diamond and Elite Pack in the OSM shop, each with three characters standing side by side" loading="lazy">
