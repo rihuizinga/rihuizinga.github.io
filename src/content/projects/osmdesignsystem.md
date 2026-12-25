@@ -43,7 +43,7 @@ I did the same for OSM. Yellow 500 is the colour, "primary title" is its role, a
 
 ![Three colours with their role and where you see them: yellow for the title of a tile, dark blue for the title when you can claim, and blue for the border of a tile](/images/projects/osmdesignsystem-names.webp)
 
-## Where the theory got stuck
+## Not everything can be a token
 
 **A design system often has three layers of names, called tokens.** The primitive layer says what colour it is, the semantic layer says what it's for, and the component layer says where it's used. Each layer points to the one before. So if you change blue 700, every border that uses it changes too.
 
@@ -53,7 +53,11 @@ And then there were the gradients. **In Figma you can't save a gradient as a tok
 
 ![Three layers of tokens: one colour can go from primitive to semantic to component, but a gradient stops after the primitive layer and is saved as a style](/images/projects/osmdesignsystem-layers.webp)
 
-So it became a mix: **tokens for text, borders and progress bars, and styles for gradients.** It's less neat than the theory, but it fits how OSM really looks.
+**Text had the same problem.** The font, size and weight can each be a token, but a complete text style, like a bold Heading 4, works better as a style. Then you choose one thing instead of three.
+
+This was difficult, because the developer wanted everything in tokens. That makes sense for code, where one list with all the values is the easiest to work with. But Figma has its own limits, and **not everything in a design system can be saved as a token there.**
+
+So it became a mix: **tokens for single values, like colours, sizes and padding, and styles for combinations, like gradients and text.** It's less neat than the theory, but it fits how OSM really looks and what Figma can do.
 
 ## Small parts
 
