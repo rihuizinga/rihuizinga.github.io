@@ -19,7 +19,7 @@ ribbonColor: green
 
 ## The project
 
-**A good manual explains a product to someone who has never seen it before.** At Manualise I made manuals for very different products: a rice cooker, a vacuum cleaner, a speaker, action cams and wildlife cameras, which you strap to a tree to photograph animals.
+**A good manual explains a product to someone who has never seen it before.** At Manualise I made manuals for very different products: a rice cooker, a vacuum cleaner, a speaker, a wireless charger, action cams and wildlife cameras, which you strap to a tree to photograph animals.
 
 This page shows how I worked, step by step. Most photos are from two of the wildlife cameras.
 
@@ -118,6 +118,16 @@ In the next version I drew the rice and the water, and added the step where you 
 **I laid out the manuals in InDesign.** This one, for a wildlife camera, is a folded leaflet with the same text in many languages. The cover and the illustrations are only in there once, so every language uses the same drawings.
 
 <img src="/images/projects/manualise-layout.jpg" alt="Both sides of the leaflet on my screen: narrow columns full of text, with the cover and the illustrations in the column at the top right" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
+
+A small product gets a small manual. This is the one for a portable wireless charger, with the cover and the first drawing.
+
+<img src="/images/projects/manualise-charger.jpg" alt="Manual for the Nedis portable wireless charger: the cover with a line drawing, and drawing A with four numbered parts" loading="lazy" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 28px auto">
+
+In four months I also worked on the manuals for:
+
+- Four action cams
+- An ash cleaner, a vacuum cleaner for fireplaces
+- An industrial fan heater, together with a colleague
 
 You can still find three of the manuals I made for Nedis online:
 
