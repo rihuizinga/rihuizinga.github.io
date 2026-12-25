@@ -84,9 +84,18 @@ Sometimes I started with a pen. These are sketches for two action cams, to show 
 
 <img src="/images/projects/manualise-write.jpg" alt="My desk: the text of the manual on the screen, and the opened camera in front of it" loading="lazy" style="display: block; width: 100%; max-width: 560px; height: auto; margin: 28px auto">
 
-The text and the illustration work together. Every number in the text is a part in the drawing, like here for the speaker.
+The text and the illustration work together. Every number in the text is a part in the drawing. This is my draft for a Bluetooth speaker, in Word:
 
 <img src="/images/projects/manualise-speaker.jpg" alt="Page of the speaker manual: a drawing with four numbered parts, and below it three steps to charge the speaker that use the same numbers" loading="lazy" style="display: block; width: 100%; max-width: 640px; height: auto; margin: 28px auto">
+
+And this is the final manual. In the text, every number now also has the name of the part, so you don't have to look it up each time.
+
+<div class="posters posters--wide">
+<img src="/images/projects/manualise-speaker-drawings.png" alt="Page from the final speaker manual with two drawings: A shows all the numbered parts, B shows with arrows how to open the cap and plug in the cables" loading="lazy">
+<img src="/images/projects/manualise-speaker-steps.png" alt="Page from the final speaker manual with the steps for charging, pairing with Bluetooth and connecting an audio cable" loading="lazy">
+</div>
+
+The speaker manual is in 17 languages, and they all use the same drawings.
 
 ## The rice cooker
 
@@ -130,6 +139,7 @@ You can still find these manuals I made for Nedis online:
 - Wildlife cameras: [WCAM130GN](https://cdn.nedis.com/manuals/html/WCAM130GN/?locale=en-GB) and [WCAM150GN](https://cdn.nedis.com/manuals/html/WCAM150GN/?locale=en-GB)
 - Action cams: [ACAM11BK](https://cdn.nedis.com/manuals/html/ACAM11BK/?locale=en-GB), [ACAM21BK](https://cdn.nedis.com/manuals/html/ACAM21BK/?locale=en-GB), [ACAM41BK](https://cdn.nedis.com/manuals/html/ACAM41BK/?locale=en-GB) and [ACAM61BK](https://cdn.nedis.com/manuals/html/ACAM61BK/?locale=en-GB)
 - [Rice cooker](https://cdn.nedis.com/manuals/html/KARC06WT/?locale=en-GB)
+- [Bluetooth speaker](https://www.digitalija-shop.si/assets/manualnedisbluetooth-speaker.pdf) (PDF)
 - [Portable wireless charger](https://cdn.nedis.com/manuals/html/WCHAQ5W2BK/?locale=en-GB)
 - [Ash cleaner](https://cdn.nedis.com/manuals/html/VCAC118BK/?locale=en-GB), a vacuum cleaner for fireplaces
 - [Industrial fan heater](https://cdn.nedis.com/manuals/html/HTIF30FYW/?locale=en-GB), together with a colleague
